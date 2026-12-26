@@ -1,0 +1,181 @@
+地方 | 巴刹 | 巴刹|\bpasar\b(?! ?malam) | 菜市场 | wet market | 菜市场 | Malay | daily | all | 妈妈每天早上去巴刹买菜。
+地方 | pasar malam | pasar ?malam | 夜市 | night market | 夜市 | Malay | daily | all | 礼拜五晚上去 pasar malam 吃东西。
+地方 | 茶室 | 茶室|茶餐室 | 有很多摊位的老咖啡店 | old-style coffee shop with stalls | 小吃店 | Local | daily | all | 楼下那间茶室的面很好吃。
+地方 | kopitiam | \bkopi ?tiam\b | 传统咖啡店，不是 Starbucks 那种 | traditional coffee shop | 小餐馆 | Hokkien, Malay | daily | all | 早上在 kopitiam 吃面包和半生熟蛋。
+地方 | 嘛嘛档 | 嘛嘛档|嘛嘛|妈妈档|\bmamak\b | 印度穆斯林开的档口，很多开到半夜 | Indian Muslim eatery, open late | 大排档 | Malay | daily | all | 看完球去嘛嘛档喝茶。
+地方 | 档口 | 档口|摊口 | 摊位，小店 | stall | 摊位 | Cantonese | daily | all | 他在巴刹有一个档口。
+地方 | 美食中心 | 美食中心|食阁|food ?court|饮食中心 | 很多摊位的吃饭地方 | food court | 美食广场 | Local | daily | all | 那个美食中心有三十多档。
+地方 | 组屋 | 组屋 | 政府盖的平价楼房 | low-cost flats | 经济适用房 | Local | daily | all | 他从小住组屋。
+地方 | condo | \bcondo(?:minium)?s?\b|共管公寓 | 有保安和泳池的公寓 | condominium | 小区公寓 | English | daily | all | 那间 condo 有泳池。
+地方 | 排屋 | 排屋 | 一整排连在一起的有地房子 | terrace house | 联排别墅 | Local | daily | all | 双层排屋现在起到很贵。
+地方 | 半独立 | 半独立|semi-? ?d\b | 两间连在一起的房子 | semi-detached house | 双拼别墅 | English | daily | all | 赚到钱就换半独立。
+地方 | 店屋 | 店屋|shop ?lots? | 楼下做生意、楼上住人或者出租的楼 | shophouse | 商铺 | Local | daily | all | 他租了一间店屋开诊所。
+地方 | 屋子 | 屋子(?!里)|厝 | 房子 | house | 房子 | South, Hokkien | daily | all | 他们的屋子在路口第一间。
+地方 | taman（花园） | \btaman\b|花园(?:区|住宅) | 住宅区，中文写「花园」 | housing estate | 小区 | Malay | daily | all | 我们住同一个 taman。
+地方 | 甘榜 | 甘榜|甘邦|\bkampung\b|\bkampong\b | 乡村，多数讲马来村 | village | 村子 | Malay | daily | all | 他在甘榜长大。
+地方 | 新村 | 新村 | 英国人在紧急状态时设的华人村 | Chinese new village | 无 | Local | daily | all | 婆婆还住在新村。
+地方 | 五脚基 | 五脚基|kaki ?lima|骑楼 | 店屋前面有遮的走廊 | five-foot way | 骑楼 | Malay | old | all | 下雨就走五脚基。
+地方 | 油站 | 油站 | 加油的地方 | petrol station | 加油站 | Cantonese | daily | all | 前面油站停一下。
+地方 | mall | \bmalls?\b|shopping ?(?:mall|centre|center) | 购物中心 | shopping mall | 商场 | English | daily | all | 周末 mall 很多人。
+地方 | 霸级市场 | 霸级市场|霸市|hypermarket | 大型超市 | hypermarket | 大卖场 | Local | formal | all | 霸级市场的鸡蛋比较便宜。
+地方 | 迷你市场 | 迷你市场|mini ?mar(?:ket|t) | 住宅区的小超市 | mini market | 便利店 | English | daily | all | 楼下迷你市场有卖冰。
+地方 | 戏院 | 戏院 | 电影院 | cinema | 电影院 | Cantonese | daily | all | 那间戏院有情侣座位。
+地方 | clinic | \bclinics?\b|\bklinik\b|药剂行 | 诊所 | clinic | 诊所, 社区医院 | English | daily | all | 发烧就去 clinic 拿 MC。
+地方 | tandas | \btandas\b | 厕所 | toilet | 卫生间 | Malay | daily | all | Tandas 在后面，要给三角。
+地方 | 幼稚园 | 幼稚园|\btadika\b | 上小学之前读的 | kindergarten | 幼儿园 | South | daily | all | 孩子读幼稚园了。
+地方 | 园丘 | 园丘|园坵 | 种油棕或橡胶的大片地 | plantation, estate | 种植园 | Local | daily | all | 他爸爸以前在园丘做工。
+地方 | 芭 / 烧芭 | 烧芭|芭场|大芭|入芭|开芭|芭里 | 没有开发的树林 | jungle; open burning | 林子 | Malay | old | all | 旁边烧芭，整屋都是烟。
+地方 | KL | \bkl\b | 吉隆坡 | Kuala Lumpur | 吉隆坡 | Malay | daily | all | 我在 KL 做工。
+地方 | JB | \bjb\b(?=[\u4e00-\u9fff ,，]) | 新山（Johor Bahru），在大马不是骂人的话 | Johor Bahru | 新山 | Malay | daily | south | 周末 JB 很多新加坡人。
+地方 | 东马 / 西马 | 东马|西马 | 东马是沙巴砂拉越，西马是半岛 | East and West Malaysia | 无 | Local | daily | all | 东马人讲话跟西马不一样。
+地方 | 南马 / 北马 | (?<!越)南马(?!来|拉)|(?<![台河湖东西])北马(?!来|里|其) | 马来半岛的南部和北部 | south and north of the peninsula | 无 | Local | daily | all | 北马的福建话跟南马不同。
+地方 | 大马 | 大马(?![路力戏哈车]) | 马来西亚 | Malaysia | 马来西亚 | Local | daily | all | 大马人什么都可以配辣椒。
+地方 | 狮城 | 狮城|新国(?!家|际|民|产|会|籍|策)|坡国 | 新加坡 | Singapore | 新加坡 | Local | formal | all | 他在狮城做了十年。
+地方 | 外州 | 外州|outstation | 别的州 | another state | 外省, 外地 | Local | daily | all | 外州的朋友来就带去吃这间。
+地方 | 州属 | 州属|每个州|哪一州|别的州|其他州 | 马来西亚分成十三个州 | state | 省 | Local | formal | all | 每个州属的公假不一样。
+地方 | 神台 | 神台|神龛|安神 | 家里放神像拜拜的地方 | home altar | 供桌 | Cantonese | daily | all | 神台要面向门口。
+交通 | 塞车 | 塞车|塞到|很塞|会塞 | 车多走不动 | traffic jam | 堵车 | Cantonese | daily | all | 放工时间一定塞车。
+交通 | jam | \bjam\b(?=了|到|死|的|很|在|车|咯|啊|，)|(?:很|大|塞|路|超|不|会|又|在|没有) ?jam\b | 塞车 | jammed | 堵 | English | casual | all | 今天 LDP 很 jam。
+交通 | 打油 | 打油(?!诗) | 给车加汽油 | fill petrol | 加油 | Local | daily | all | 打油先，等下起价。
+交通 | 添油 | 添油 | 给车加汽油 | fill petrol | 加油 | Local | daily | all | 添油五十块。
+交通 | 驾车 | 驾车|驾(?:去|到|回|来|很|的|一|了|走|过|得|快|慢|着|我|他|这|出|进|上|货|罗里|grab|myvi) | 开车 | drive | 开车 | South | daily | all | 他驾车去新山。
+交通 | 载 | (?<![下记转加装连承刊重满运])载(?:你|我|他|她|去|到|回|送|孩子|妈|老|朋友|小) | 用车送人 | give a lift | 送, 捎 | South | daily | all | 等下我载你回家。
+交通 | 电单车 | (?<!享)电单车 | 摩托车 | motorcycle | 摩托车 | Cantonese | daily | all | 他骑电单车送餐。
+交通 | 摩哆 / 摩多 | 摩哆|摩多(?!纳) | 摩托车 | motorbike | 摩托车 | Malay, English | daily | all | 摩哆不用给 tol。
+交通 | 脚车 | 脚车 | 自行车 | bicycle | 自行车 | Hokkien | daily | all | 小时候骑脚车去学校。
+交通 | 脚踏车 | 脚踏车 | 自行车 | bicycle | 自行车 | South | daily | all | 我会修理脚踏车。
+交通 | 德士 | 德士|\bteksi\b | 出租车 | taxi | 出租车, 的士 | English | daily | all | 以前去机场都坐德士。
+交通 | 巴士 | 巴士|\bbas\b | 公交车，长途车也叫巴士 | bus | 公交车, 大巴 | English | daily | all | 从 KL 搭巴士去槟城。
+交通 | 罗里 | 罗里|罗厘|\blorry\b|\blori\b | 货车 | lorry, truck | 卡车, 货车 | English | daily | all | 前面罗里很慢。
+交通 | 搭 | 搭(?:巴士|车|德士|飞机|mrt|lrt|火车|船|grab|地铁|轻快铁|捷运|电梯|长途|顺风|早|晚|夜|几) | 坐交通工具 | take (a bus, train) | 坐 | South | daily | all | 搭 MRT 去比较快。
+交通 | 泊车 | (?<![停湖漂])泊(?:车|在|位|到|好|住) | 停车 | park | 停车 | Cantonese | daily | all | 泊车泊很远，要走十分钟。
+交通 | parking | \bparking\b|\bpark(?=车|在|好|那|不|很|位) | 停车；车位 | parking | 停车, 停车位 | English | daily | all | 这边 parking 很难找。
+交通 | license / lesen | \blesen\b|\blicen[cs]es?\b | 驾照；执照 | licence | 驾照, 执照 | Malay | daily | all | 还没有 lesen 不可以驾车。
+交通 | 路税 | 路税|road ?tax | 车子每年要还的税 | road tax | 车船税 | English | daily | all | 路税下个月到期。
+交通 | saman | \bsaman\b|三万(?=啦|单|来|！) | 罚单 | fine, ticket | 罚单 | Malay | daily | all | 泊在那边会吃 saman。
+交通 | roadblock | road ?block | 警察在路上检查 | police roadblock | 查车, 设卡 | English | daily | all | 前面有 roadblock，慢一点。
+交通 | 轻快铁 | 轻快铁|\blrt\b | 城市里的火车 | LRT | 轻轨 | Local | daily | central | 搭轻快铁到 KL Sentral。
+交通 | highway | \bhigh ?ways?\b | 高速公路 | highway | 高速 | English | daily | all | 上 highway 就不塞了。
+交通 | tol | \btol\b|\btoll\b | 高速公路的过路费 | toll | 过路费 | Malay | daily | all | 去一趟 tol 要十多块。
+交通 | 圆环 | 圆环|round ?about|大圆圈 | 路口中间的圆圈 | roundabout | 环岛 | English | daily | all | 圆环转第三条路出。
+交通 | 转左 / 转右 | 转左|转右 | 左转、右转 | turn left, turn right | 左转, 右转 | Cantonese | daily | all | 前面转左就到。
+交通 | U-turn | \bu-? ?turn\b | 掉头；也讲主意或者政策突然改变 | U-turn | 掉头 | English | daily | all | 过头了，前面 U-turn。
+交通 | gostan | \bgo-? ?stan\b|\bgohsetan\b | 车子往后退 | reverse | 倒车 | English, Malay | casual | all | Gostan 一点，后面还有位。
+交通 | 割车 | 割车|割我|割他|\bovertake\b|\bcut ?(?:车|线|我) | 超车 | overtake | 超车 | Local | daily | all | 前面很慢，我割车先。
+交通 | 落车 | 落车 | 下车 | get out of the car | 下车 | Cantonese | casual | central | 到了，落车。
+交通 | 死火 | 死火|死引擎|\benjin\b|引擎死 | 车子熄火；事情坏了 | stall; trouble | 熄火 | Cantonese | casual | all | 在红灯前面死火，很丢脸。
+交通 | pancit | \bpancit\b|\bponcet\b | 轮胎漏风；没有力 | flat tyre | 爆胎 | Malay | casual | all | 车子 pancit，迟半个钟。
+交通 | 车厂 | 修车厂|(?:去|到|进|回|送|间)车厂 | 修车的地方 | car workshop | 修理厂 | Local | daily | all | 冷气坏了，驾去车厂。
+交通 | service 车 | \bservice(?=车|了|一次|到|费)|(?:做|送|去|拿去|车|要)service | 车子保养 | car service | 保养 | English | daily | all | 五千公里要 service 车。
+交通 | 国产车 | 国产车|宝腾|普腾|第二国产 | 指 Proton 和 Perodua | Malaysian-made cars | 马来西亚国产车（在中国，国产车是指中国品牌） | Local | daily | all | 第一架车买国产车就好。
+交通 | 长堤 | 长堤|\bcauseway\b|新马关卡 | 连接新山和新加坡的路 | the Johor-Singapore causeway | 无 | Local | daily | south | 假期过长堤要三个钟。
+交通 | 救伤车 | 救伤车|\bambulance\b | 送病人的车 | ambulance | 救护车 | Cantonese | daily | all | 听到救伤车要让路。
+吃喝 | tapau | \bta? ?pau\b|\bta ?pao\b|\bdabao\b | 打包，外带 | take away | 打包, 外带 | Cantonese | casual | all | 帮我 tapau 一包面。
+吃喝 | 杂饭 | 杂饭|杂菜饭|chap ?fan | 自己选菜，加在白饭上 | mixed rice | 快餐, 盒饭 | Local | daily | all | 中午吃杂饭，两菜一肉八块。
+吃喝 | 经济饭 | 经济饭|经济米粉|economy ?rice | 便宜的杂饭 | economy rice | 盒饭 | Local | daily | north, south | 经济饭也起价了。
+吃喝 | 拉茶 | 拉茶|teh ?tarik | 拉出泡沫的奶茶 | pulled milk tea | 奶茶 | Malay | daily | all | 一杯拉茶，少甜。
+吃喝 | 美禄 | 美禄|\bmilo\b | 巧克力麦芽饮料 | Milo | 无（同样叫美禄） | English | daily | all | 小时候运动会有美禄喝。
+吃喝 | kopi | \bkopi\b(?! ?(?:o|tiam)\b)|咖啡乌|kopi ?o\b | 本地咖啡，kopi O 是没有奶的 | local coffee | 咖啡 | Malay | daily | all | 早上没有 kopi 不可以做工。
+吃喝 | teh | \bteh (?:o|c|ais|peng|halia)\b|\bteh\b(?= ?[一两三]杯)|\bkopi ?/ ?teh\b | 奶茶，teh O 是没有奶的 | tea with milk | 奶茶 | Malay | daily | all | Teh 一杯，不要太甜。
+吃喝 | 茶冰 | 茶冰|咖啡冰|美禄冰|\b(?:teh|kopi|milo) ?(?:o )?(?:ice|ais|peng)\b | 冷饮，「冰」放在后面 | iced drink, with 冰 at the end | 冰茶 | Hokkien | daily | all | 天气热，来一杯茶冰。
+吃喝 | kosong | \bkosong\b | 什么都不加；零 | plain; zero | 原味, 空的 | Malay | daily | all | 咖啡乌 kosong，不要糖。
+吃喝 | 少甜 | 少甜|少糖|\bkurang ?manis\b|半糖 | 糖放少一点 | less sugar | 少糖, 三分糖 | Local | daily | all | 全部少甜，谢谢。
+吃喝 | 椰浆饭 | 椰浆饭|nasi ?lemak|辣死你妈 | 椰奶煮的饭，配参巴 | coconut rice with sambal | 无 | Malay | daily | all | 早餐一包椰浆饭。
+吃喝 | roti canai | roti ?canai|印度煎饼 | 嘛嘛档的印度煎饼，配咖喱汁 | flatbread | 印度飞饼 | Malay | daily | all | 两片 roti canai，要 dhal。
+吃喝 | 沙爹 | 沙爹|沙嗲|\bsatay\b|\bsate\b | 炭烤肉串配花生酱 | satay | 沙嗲, 马来烤肉串 | Malay | daily | all | 加影沙爹最出名。
+吃喝 | 叻沙 | 叻沙|喇沙|\blaksa\b | 汤底很浓的米粉或面，槟城的酸，南马的有椰奶 | laksa | 无 | Malay | daily | all | 槟城叻沙是酸的。
+吃喝 | 参巴 | 参巴|叁巴|三巴|\bsambal\b | 辣椒酱 | sambal | 辣椒酱 | Malay | daily | all | 参巴另外放。
+吃喝 | 峇拉煎 | 峇拉煎|马拉煎|马来煎|马拉盏|巴拉煎|\bbelacan\b | 虾膏 | shrimp paste | 虾酱 | Malay | daily | all | 炒通菜要下峇拉煎。
+吃喝 | 粿条 | 粿条|贵刁|k[uw]e?[yh]? ?te[oa]w|koay ?teow | 米做的扁面 | flat rice noodles | 河粉 | Hokkien, Teochew | daily | all | 炒粿条要有镬气。
+吃喝 | 肉骨茶 | 肉骨茶|bak ?kut ?teh?|\bbkt\b | 药材煮的排骨汤 | pork rib herbal soup | 无（同样叫肉骨茶） | Hokkien | daily | all | 去巴生一定吃肉骨茶。
+吃喝 | 福建面 | 福建面|福建炒|hokkien ?mee | KL 是黑酱油炒面，槟城是虾面 | Hokkien noodles | 无 | Hokkien | daily | all | 宵夜吃福建面加猪油渣。
+吃喝 | 云吞面 | 云吞面|\bwan ?tan ?mee\b | 馄饨面，常常吃干的 | wonton noodles | 馄饨面 | Cantonese | daily | all | 云吞面要干的。
+吃喝 | 板面 | (?<![模地样黑平])板面(?!对|积)|pan ?mee | 手工面配江鱼仔 | handmade noodles | 手擀面（不是安徽板面） | Hakka | daily | all | 辣椒板面很过瘾。
+吃喝 | 煎蕊 | 煎蕊|珍多|\bcendol\b|\bchendul\b | 椰奶、椰糖、绿色粉条加冰 | shaved ice dessert | 无 | Malay | daily | all | 天气热去吃煎蕊。
+吃喝 | 红豆冰 / ABC | 红豆冰|ais ?kacang | 刨冰，下面有红豆玉米 | shaved ice with beans | 刨冰 | Local | daily | all | 一碗红豆冰两个人吃。
+吃喝 | 娘惹 | 娘惹|峇峇|\bnyonya\b | 土生华人（峇峇娘惹）的女性；也讲他们的菜和糕点 | Nyonya, Peranakan woman; Peranakan food | 无 | Malay | daily | all | 马六甲的娘惹糕很有名。
+吃喝 | rojak | 罗惹|啰惹|\brojak\b | 水果沙拉；也比喻混在一起 | fruit salad; a mix | 大杂烩 | Malay | casual | all | 我们讲话很 rojak，几种语言一起来。
+吃喝 | 榴梿 | 榴梿|榴槤|榴櫣 | 大马写「榴梿」，猫山王是最出名的品种 | durian, written 榴梿 here | 榴莲 | Malay | daily | all | 榴梿季节到了。
+吃喝 | 猫山王 | 猫山王|musang ?king|黑刺|\bd24\b | 榴梿的品种 | Musang King durian | 无 | Local | daily | all | 猫山王一公斤几多钱？
+吃喝 | 黄梨 | 黄梨 | 菠萝 | pineapple | 菠萝 | Hokkien | daily | all | 过年要买黄梨，旺来。
+吃喝 | 马铃薯 | 马铃薯|薯仔 | 土豆 | potato | 土豆 | South | daily | all | 咖喱鸡要放马铃薯。
+吃喝 | 番薯 | 番薯 | 红薯 | sweet potato | 红薯 | Cantonese, Hokkien | daily | all | 番薯糖水要放姜。
+吃喝 | 番茄 | 番茄 | 西红柿 | tomato | 西红柿 | South | daily | all | 买两粒番茄。
+吃喝 | 椰糖 | 椰糖|gula ?melaka | 椰子花汁煮的糖 | palm sugar | 棕榈糖 | Malay | daily | all | 煎蕊好不好吃看椰糖。
+吃喝 | 班兰 / 斑斓 | 班兰|香兰|(?<![彩色])斑斓(?!多|的色|夺)|斑兰|\bpandan\b | 有香味的绿色叶子 | pandan | 斑斓, 香兰叶 | Malay | daily | all | 班兰蛋糕是绿色的。
+吃喝 | 咖央 | 咖央|加央|咖椰|\bkaya\b | 椰奶和蛋做的面包酱 | coconut egg jam | 咖椰酱 | Malay | daily | all | 面包烤脆一点，涂咖央。
+吃喝 | 江鱼仔 | 江鱼仔|ikan ?bilis | 小鱼干 | dried anchovies | 小鱼干 | Hokkien, Cantonese | daily | all | 板面没有江鱼仔不香。
+吃喝 | 白咖啡 | 白咖啡|white ?coffee | 怡保出名的咖啡 | Ipoh white coffee | 无 | Local | daily | all | 怡保白咖啡要在老街喝。
+吃喝 | 猪肠粉 | 猪肠粉|chee ?cheong ?fun | 肠粉，里面多数没有料 | rice noodle rolls | 肠粉 | Cantonese | daily | all | 早餐吃猪肠粉，要甜酱。
+吃喝 | 酿豆腐 | 酿豆腐|yong ?tau ?f[ou]{1,2} | 豆腐和菜里面塞鱼滑 | stuffed tofu | 客家酿豆腐 | Hakka | daily | all | 安邦酿豆腐很出名。
+吃喝 | 曼煎糕 | 曼煎|慢煎|面煎糕|apam ?balik | 包花生和糖的煎饼 | peanut pancake | 无 | Hokkien | daily | all | 夜市的曼煎糕要吃薄脆的。
+吃喝 | 糖水 | (?<!血)糖水(?!平|橘) | 甜汤 | sweet soup dessert | 甜品 | Cantonese | daily | all | 吃饱去喝糖水。
+吃喝 | 烧肉 | 烧肉|\bsiu yuk\b | 脆皮的烤猪肉，不是烤肉 | crispy roast pork | 脆皮五花肉 | Cantonese | daily | all | 烧肉的皮要脆。
+吃喝 | 雪糕 | 雪糕 | 冰淇淋 | ice cream | 冰淇淋 | Cantonese | daily | all | 请孩子吃雪糕。
+吃喝 | 快熟面 | 快熟面|\bmaggi\b | 方便面 | instant noodles | 方便面 | Local | daily | all | 半夜煮快熟面。
+吃喝 | 生熟蛋 / 半生熟蛋 | 半生熟|生熟蛋 | 烫半熟的鸡蛋，加酱油胡椒粉 | soft-boiled eggs | 溏心蛋 | Cantonese | daily | all | 两粒半生熟蛋，一杯 kopi。
+吃喝 | 汤匙 | 汤匙|汤羹 | 勺子 | spoon | 勺子 | South | daily | all | 拿多一支汤匙。
+吃喝 | steamboat | \bsteam ?boat\b | 火锅 | hot pot | 火锅 | English | daily | all | 下雨天吃 steamboat 最爽。
+吃喝 | 碌碌 | (?<![滑骨忙庸劳])碌碌(?!无)|lok ?lok | 自己拿串来煮的宵夜 | skewers cooked in boiling soup | 串串香 | Cantonese | daily | all | 宵夜去吃碌碌。
+吃喝 | 啦啦 | 啦啦(?=煲|米粉|汤|蛤|粉)|\blala\b(?=煲|米粉|汤|粉|，) | 蛤蜊；也讲衣着夸张的年轻人 | clams | 花甲, 蛤蜊 | Malay | daily | all | 上汤啦啦很鲜。
+吃喝 | 苏东 | 苏东(?!坡)|\bsotong\b | 鱿鱼 | squid | 鱿鱼 | Malay | daily | all | 炸苏东一份。
+吃喝 | 宵夜 | 宵夜 | 夜宵 | supper | 夜宵 | South | daily | all | 半夜还去吃宵夜。
+吃喝 | yam cha | yum? ?cha|饮茶|出来喝茶|去喝茶|一起喝茶 | 出来坐坐聊天，不一定真的喝茶 | hang out over drinks | 聚聚 | Cantonese | daily | all | 几时得空出来 yam cha？
+吃喝 | 烧水 | 烧水|烧的水|喝烧|水很烧|烧烧的 | 热水；「烧」就是「热」 | hot water | 热水 | Hokkien, Cantonese | daily | all | 喉咙痛就喝烧水。
+吃喝 | 吃饱了吗 | 吃饱(?:了吗|没|了没|没有|未)(?= *(?:$|[，,。！!？?/~])) | 打招呼 | have you eaten? | 吃了吗 | Hokkien | daily | all | 安娣，吃饱了吗？
+吃喝 | 镬气 | 镬气|wok ?he[iy] | 大火炒出来的香味 | breath of the wok | 锅气 | Cantonese | daily | all | 炭炒的比较有镬气。
+吃喝 | 古早味 | 古早味|古早 | 以前的味道 | old-time taste | 老味道 | Hokkien | daily | all | 这间面包很古早味。
+吃喝 | 好料 | 好料 | 好吃的东西；好东西 | good stuff | 好吃的 | Hokkien, Cantonese | casual | all | 今晚有好料。
+吃喝 | shiok | \bshiok\b|\bsyok\b | 很过瘾 | so satisfying | 过瘾 | Malay | casual | all | 冷气开十六度，shiok。
+吃喝 | 叫（点菜） | 叫(?:东西(?:吃|喝)|一碗|一盘|一份|一杯|两碗|两杯|两份|酒喝|饭吃|面吃|来吃|吃的|kopi) | 点菜、点饮料 | order food | 点 | Cantonese | daily | all | 你们叫东西吃了吗？
+吃喝 | 埋单 | 埋单 | 结账 | get the bill | 买单 | Cantonese | daily | all | 老板，埋单。
+吃喝 | halal | \bhalal\b | 穆斯林可以吃的，清真 | halal | 清真 | Malay | daily | all | 有马来同事就找 halal 的。
+吃喝 | nasi goreng | nasi ?goreng|mee ?goreng | 马来炒饭、炒面 | fried rice, fried noodles | 炒饭 | Malay | daily | all | Nasi goreng 加一粒蛋。
+吃喝 | 肉脞面 | 肉脞|肉碎面|肉挫|肉燥面 | 肉碎干面 | minced pork noodles | 肉末面 | Teochew | daily | south | 早餐吃肉脞面。
+生活 | 冷气 | 冷气|\bair-?con(?:d)?\b | 空调 | air conditioner | 空调 | South | daily | all | 太热了，开冷气。
+生活 | 冲凉 | 冲凉 | 洗澡 | take a shower | 洗澡 | Cantonese | daily | all | 我先冲凉，等下打给你。
+生活 | 得空 | 得空|得闲 | 有空 | free, available | 有空 | Cantonese | daily | all | 你得空来坐啦。
+生活 | 礼拜 | 礼拜[一二三四五六天日几]?|拜[一二三四五六](?!师|天公|下|拜|位|个|尊) | 星期 | week, weekday | 周, 星期 | South | daily | all | 礼拜六要补习。
+生活 | 粒（量词） | [一两三四五六七八九十几每这那半0-9]粒(?!子) | 圆的东西用「粒」 | counter for round things | 个, 颗 | Hokkien, Cantonese | daily | all | 买三粒橙。
+生活 | 个钟 | 个钟(?!头)|粒钟|个半钟 | 小时 | hour | 小时 | Cantonese | daily | all | 等了两个钟。
+生活 | 几个字（时间） | 点(?:零|过)?[一二两三四五六七八九十0-9]+个字 | 一个字是五分钟 | five-minute marks | 几分 | Cantonese | old | central | 现在九点三个字。
+生活 | 间（量词） | [一两二三四五六七八九十几每这那另0-9]间(?:店|餐厅|公司|学校|酒店|医院|银行|餐馆|咖啡|茶室|酒楼|档|分行|店面|美食|屋|mall|cafe|kopi|面|饭|很|是|的|不|也|就|都|好|真|吃|有) | 店、公司、学校都用「间」 | counter for shops, companies, schools | 家, 所 | Cantonese | daily | all | 这间店开了二十年。
+生活 | 架（量词） | [一两二三四几每这那]架(?!构|子|空|飞机|民航|客机|战机|直升)|架(?:车|电单车|巴士|罗里|myvi|vios) | 机器和车用「架」；车讲「辆」的人比较多 | counter for machines, also vehicles | 辆, 台 | Cantonese | daily | all | 他买了两架冷气。
+生活 | 电话（手机） | (?:我的|拿|换|买|新|玩|看|滑|修|只|丢了)电话(?!号|卡) | 手机也叫「电话」 | mobile phone | 手机 | South | daily | all | 我的电话没有电了。
+生活 | handphone | hand ?phone | 手机 | mobile phone | 手机 | English | daily | all | 忘记带 handphone。
+生活 | 打给 | 打给|打来(?=问|找|讲|给) | 打电话给某人 | call someone | 给……打电话 | Hokkien | daily | all | 到了打给我。
+生活 | call | \bcall(?=我|你|他|她|人|了|一|去|过|回|不|来|老|grab)|(?:再|要|先|会|去|就|来|直接|有|我|你|他|没)call\b | 打电话 | call | 打电话 | English | daily | all | 我等下 call 你。
+生活 | 听电话 | (?<!接)听电话 | 接电话 | answer the phone | 接电话 | Cantonese | daily | all | 他在开会，不可以听电话。
+生活 | 简讯 | 简讯|\bsms\b | 短信 | text message | 短信 | South | daily | all | 银行有发简讯。
+生活 | 屋主 | 屋主|包租[婆公] | 房子的主人 | landlord | 房东, 业主 | Cantonese | daily | all | 屋主又要起租。
+生活 | reno | (?<!oppo )\breno(?:vation)?\b(?! ?[0-9]) | 装修 | renovation | 装修 | English | daily | all | 新屋 reno 花了八万。
+生活 | on / off（开关） | (?:\bon|\boff)(?=灯|冷气|着|起来|掉|了|那个|电|机|火)|(?:要|去|先|不|没|再|来|直接|就)(?:on|off)\b | 开、关，当动词用 | switch on, switch off | 开, 关 | English | daily | all | 出门记得 off 掉冷气。
+生活 | 关火（关灯） | 关火(?!焖|收) | 有些长辈叫关灯做「关火」 | turn off the light | 关灯 | Hokkien, Cantonese | old | all | 妈妈叫我关火，原来是关灯。
+生活 | 丢（代替「扔」） | 丢(?:掉|进|垃圾|去|出去|在|到|来|东西|石|给|下) | 扔 | throw | 扔 | South | daily | all | 帮我丢垃圾。
+生活 | 抹 | 抹(?:桌|地|布|干|车|手|一下|掉|窗) | 擦 | wipe | 擦 | Cantonese | daily | all | 吃完要抹桌子。
+生活 | 肥 | 肥仔|肥佬|(?:会|太|很|变|好)肥(?!沃|美|厚) | 胖（当面讲人肥会伤人） | fat, also about people | 胖 | Cantonese | daily | all | 过年吃到肥了三公斤。
+生活 | gym | \bgym\b|keep ?fit | 健身 | gym, work out | 健身 | English | daily | all | 他每天放工去 gym。
+生活 | 夹（合得来） | 很夹|不夹|夹得来|夹不来|夹到来|八字夹 | 两个人合得来 | get along | 合得来 | Cantonese | daily | all | 我跟他很夹，一起做工很顺。
+生活 | 全部人 | 全部人 | 所有人 | everyone | 所有人, 大家 | Local | daily | all | 全部人上车了吗？
+生活 | 水喉 | 水喉|\bpaip\b | 水龙头、水管 | tap, water pipe | 水龙头 | Cantonese | daily | all | 水喉漏水，叫人来修。
+生活 | 塑胶 | 塑胶(?!圈|带|袋) | 塑料 | plastic | 塑料 | South | daily | all | 不要用塑胶盒装热汤。
+生活 | 塑胶袋 | 塑胶袋 | 塑料袋，有人也叫「纸袋」 | plastic bag | 塑料袋 | South | daily | all | 塑胶袋要加两角。
+生活 | 橡胶圈 | 塑胶圈|橡胶圈|树胶圈|塑胶带|树胶带|胶圈|rubber ?band|橡皮圈 | 橡皮筋，每个地方叫法不同 | rubber band | 橡皮筋 | Local | daily | all | 用橡胶圈绑住就不会漏。
+生活 | 胶擦 | 胶擦|擦字胶|擦胶|树胶擦|擦纸胶 | 橡皮 | eraser | 橡皮 | Cantonese | daily | all | 借我胶擦。
+生活 | 遮（雨伞） | (?:拿|带|开|把|一支|买|有|用|撑)遮(?!住|挡|盖|阳|羞|丑) | 雨伞 | umbrella | 雨伞 | Cantonese | daily | central | 出门带遮，等下落雨。
+生活 | 落雨 | 落雨|落大雨 | 下雨 | rain | 下雨 | Cantonese | casual | central | 又落雨，衣服还没收。
+生活 | 制水 | 制水|水供 | 停水 | water cut | 停水 | Local | daily | all | 明天制水，今晚先装水。
+生活 | 烟霾 | 烟霾|烟雾天|\bhaze\b | 烧芭引起的烟 | haze | 雾霾 | Local | daily | all | 烟霾很严重，学校停课。
+生活 | 雪柜 | 雪柜|冰橱|雪橱|\bpeti ?(?:ais|sejuk)\b | 冰箱 | refrigerator | 冰箱 | Cantonese, Hokkien | daily | all | 剩菜放雪柜。
+生活 | 衫 | (?:件|买|穿|洗|换|新|晾|脱|红)衫 | 衣服 | clothes, shirt | 衣服 | Cantonese | daily | all | 新年要买新衫。
+生活 | 锁匙 | 锁匙 | 钥匙 | key | 钥匙 | Cantonese | daily | all | 锁匙放在门口。
+生活 | lift / 升降机 | \blift\b|升降机 | 电梯 | lift, elevator | 电梯 | English | daily | all | Lift 坏了，走楼梯。
+生活 | 影片 | 影片 | 视频 | video | 视频 | South | daily | all | 看完影片记得留言。
+生活 | 医药卡 | 医药卡|medical ?card|医疗卡 | 住院不用先付钱的保险卡 | medical card | 医疗险 | Local | daily | all | 有医药卡，住院不用先给钱。
+生活 | 拜神 | 拜神(?!明)|拜天公|拜祖先|拜拿督 | 上香祭拜 | pray to the gods | 上香, 祭拜 | Cantonese | daily | all | 妈妈初一十五都会拜神。
+生活 | 拜山 | 拜山 | 清明扫墓 | visit graves | 扫墓 | Cantonese | daily | central | 清明要一早去拜山。
+生活 | 金纸 | 金纸|冥纸|神料 | 拜神用的纸 | joss paper | 纸钱 | Hokkien | daily | all | 拜祖先要买金纸。
+生活 | selipar | \bselipar\b|\bslippers?\b|日本拖 | 拖鞋 | slippers | 拖鞋 | Malay | daily | all | 穿 selipar 就出门了。
+交通 | motor | \bmotor\b(?! ?show) | 摩托车 | motorbike | 摩托车 | English | daily | all | 塞车的时候 motor 最快。
+交通 | 大道 | (?:南北|联邦|高速|东海岸|新街场|沙亚南|精明|南北高速)大道|上大道|大道(?:真的|很|上|过路|收费) | 高速公路 | expressway | 高速 | Local | daily | all | 南北大道过年一定塞。
+交通 | MRT / KTM | \bmrt\b|\bktm\b(?! ?(?:duke|bike|race|rc)) | 捷运；慢一点的火车 | MRT, commuter train | 地铁, 城铁 | English | daily | central | 搭 KTM 要等很久。

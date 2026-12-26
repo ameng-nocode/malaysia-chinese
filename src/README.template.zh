@@ -1,0 +1,47 @@
+# 大马华语词库
+
+大马人讲华语，用的是哪些字。左边是中国的讲法，右边是大马的讲法。有几种讲法的，放在一起。
+
+还有一个 skill：贴你的 script，它改成大马人会讲的话。
+
+**直接看：** [词库](#词库)　[怎样用 skill](#怎样用-skill)　[English](README.en.md)
+
+## 怎样用 skill
+
+**Claude Code：** 贴这一句给它，它自己会装。
+
+```
+帮我装这个 skill：https://github.com/ameng-nocode/malaysia-chinese
+```
+
+装好了，贴你的 script，讲「改成大马华语」就可以。
+
+**ChatGPT、Gemini、其他 AI：** 打开 [SKILL.md](skill/malaysia-chinese/SKILL.md)，全部 copy 进去，再贴你的 script。
+
+| 原本的 script | 改好了 |
+|:-|:-|
+| 今天堵车，我晚点到。 | 今天塞车，我迟点到。 |
+| 这款空调性价比超高，安装师傅半小时就搞定。 | 这架冷气很值得，师傅半个小时就 settle。 |
+| 你什么时候下班？一起去吃夜宵吧。 | 你几时放工？一起去吃宵夜啦。 |
+
+要多本地，你跟它讲：
+
+- **轻：** 公司介绍、课程、报价单，不加「啦」「咯」
+- **正常：** 短片、贴文、旁白
+- **重：** 搞笑短片、朋友聊天
+
+## 词库
+
+越多大马频道讲的，排越前面。中国的讲法很多大马人也听得懂，也会讲，不是讲错。
+
+{{WORDS}}
+
+## 你有别的讲法？
+
+漏掉的，或者你那边不是这样讲，[开一个 issue](https://github.com/ameng-nocode/malaysia-chinese/issues) 告诉我：中国怎样讲，你们怎样讲，你是哪一州的。
+
+这些字怎样找来的，哪里还很弱，写在 [ABOUT.md](ABOUT.md)。要拿去做 app，用 [data/words.json](data/words.json)。
+
+## License
+
+[MIT](LICENSE)，免费拿去用。这个 project 跟 YouTube、Anthropic、OpenAI、Google 和词库里提到的品牌、频道都没有关系。

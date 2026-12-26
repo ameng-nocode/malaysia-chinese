@@ -1,0 +1,5125 @@
+[
+ {
+  "china": "聚聚",
+  "ways": [
+   {
+    "say": "yam cha",
+    "library": true,
+    "channels": 6,
+    "own_channels": 3
+   },
+   {
+    "say": "饮茶",
+    "library": false,
+    "spelling_of": "yam cha",
+    "channels": 6,
+    "own_channels": 3
+   },
+   {
+    "say": "喝茶",
+    "library": false,
+    "channels": 11,
+    "own_channels": 6
+   }
+  ]
+ },
+ {
+  "china": "而已",
+  "ways": [
+   {
+    "say": "罢了",
+    "library": true,
+    "channels": 36,
+    "own_channels": 17
+   },
+   {
+    "say": "吧了",
+    "library": true,
+    "channels": 7,
+    "own_channels": 1
+   }
+  ]
+ },
+ {
+  "china": "呗、喽",
+  "ways": [
+   {
+    "say": "咯",
+    "library": true,
+    "channels": 45,
+    "own_channels": 35
+   },
+   {
+    "say": "lor",
+    "library": true,
+    "channels": 2,
+    "own_channels": 0
+   }
+  ]
+ },
+ {
+  "china": "啦",
+  "ways": [
+   {
+    "say": "lah",
+    "library": true,
+    "channels": 12,
+    "own_channels": 2
+   }
+  ]
+ },
+ {
+  "china": "吗、难道",
+  "ways": [
+   {
+    "say": "咩",
+    "library": true,
+    "channels": 31,
+    "own_channels": 17
+   },
+   {
+    "say": "meh",
+    "library": true,
+    "channels": 12,
+    "own_channels": 2
+   }
+  ]
+ },
+ {
+  "china": "呢、呀",
+  "ways": [
+   {
+    "say": "咧",
+    "library": true,
+    "channels": 30,
+    "own_channels": 19
+   },
+   {
+    "say": "leh",
+    "library": true,
+    "channels": 14,
+    "own_channels": 2
+   }
+  ]
+ },
+ {
+  "china": "这样",
+  "ways": [
+   {
+    "say": "酱",
+    "library": true,
+    "channels": 26,
+    "own_channels": 13
+   },
+   {
+    "say": "这样子",
+    "library": false,
+    "channels": 34,
+    "own_channels": 29
+   }
+  ]
+ },
+ {
+  "china": "对啊",
+  "ways": [
+   {
+    "say": "对咯",
+    "library": true,
+    "channels": 18,
+    "own_channels": 4
+   },
+   {
+    "say": "是咯",
+    "library": false,
+    "channels": 13,
+    "own_channels": 2
+   }
+  ]
+ },
+ {
+  "china": "好吧",
+  "ways": [
+   {
+    "say": "好咯",
+    "library": true,
+    "channels": 11,
+    "own_channels": 3
+   },
+   {
+    "say": "好啦",
+    "library": false,
+    "channels": 24,
+    "own_channels": 15
+   },
+   {
+    "say": "ok 咯",
+    "library": false,
+    "channels": 3,
+    "own_channels": 1
+   }
+  ]
+ },
+ {
+  "china": "还行",
+  "ways": [
+   {
+    "say": "OK 啦",
+    "library": true,
+    "channels": 7,
+    "own_channels": 6
+   },
+   {
+    "say": "还可以",
+    "library": false,
+    "channels": 36,
+    "own_channels": 20
+   },
+   {
+    "say": "不错",
+    "library": false,
+    "channels": 41,
+    "own_channels": 17
+   }
+  ]
+ },
+ {
+  "china": "我去、天哪",
+  "ways": [
+   {
+    "say": "walao",
+    "library": true,
+    "channels": 14,
+    "own_channels": 1
+   },
+   {
+    "say": "OMG",
+    "library": true,
+    "channels": 13,
+    "own_channels": 5
+   },
+   {
+    "say": "我的天",
+    "library": false,
+    "channels": 10,
+    "own_channels": 3
+   }
+  ]
+ },
+ {
+  "china": "糟了",
+  "ways": [
+   {
+    "say": "alamak",
+    "library": true,
+    "channels": 3,
+    "own_channels": 0
+   },
+   {
+    "say": "hailat",
+    "library": true,
+    "channels": 3,
+    "own_channels": 0
+   },
+   {
+    "say": "惨了",
+    "library": false,
+    "channels": 10,
+    "own_channels": 5
+   }
+  ]
+ },
+ {
+  "china": "对吧",
+  "ways": [
+   {
+    "say": "hor",
+    "library": true,
+    "channels": 3,
+    "own_channels": 0
+   },
+   {
+    "say": "对不对",
+    "library": false,
+    "channels": 20,
+    "own_channels": 15
+   },
+   {
+    "say": "是不是",
+    "library": false,
+    "channels": 43,
+    "own_channels": 34
+   }
+  ]
+ },
+ {
+  "china": "马来西亚",
+  "ways": [
+   {
+    "say": "大马",
+    "library": true,
+    "channels": 47,
+    "own_channels": 41
+   }
+  ]
+ },
+ {
+  "china": "吉隆坡",
+  "ways": [
+   {
+    "say": "KL",
+    "library": true,
+    "channels": 36,
+    "own_channels": 25
+   }
+  ]
+ },
+ {
+  "china": "房子",
+  "ways": [
+   {
+    "say": "屋子",
+    "library": true,
+    "channels": 21,
+    "own_channels": 11
+   }
+  ]
+ },
+ {
+  "china": "新山",
+  "ways": [
+   {
+    "say": "JB",
+    "library": true,
+    "channels": 19,
+    "own_channels": 10
+   }
+  ]
+ },
+ {
+  "china": "菜市场",
+  "ways": [
+   {
+    "say": "巴刹",
+    "library": true,
+    "channels": 16,
+    "own_channels": 11
+   },
+   {
+    "say": "pasar pagi",
+    "library": false,
+    "channels": 3,
+    "own_channels": 1
+   }
+  ]
+ },
+ {
+  "china": "村子",
+  "ways": [
+   {
+    "say": "甘榜",
+    "library": true,
+    "channels": 16,
+    "own_channels": 7
+   },
+   {
+    "say": "kampung",
+    "library": false,
+    "channels": 11,
+    "own_channels": 3
+   },
+   {
+    "say": "乡村",
+    "library": false,
+    "channels": 10,
+    "own_channels": 5
+   }
+  ]
+ },
+ {
+  "china": "小吃店",
+  "ways": [
+   {
+    "say": "茶室",
+    "library": true,
+    "channels": 15,
+    "own_channels": 12
+   },
+   {
+    "say": "kopitiam",
+    "library": true,
+    "channels": 11,
+    "own_channels": 5
+   },
+   {
+    "say": "咖啡店",
+    "library": false,
+    "channels": 16,
+    "own_channels": 12
+   },
+   {
+    "say": "茶餐室",
+    "library": false,
+    "channels": 8,
+    "own_channels": 6
+   }
+  ]
+ },
+ {
+  "china": "商场",
+  "ways": [
+   {
+    "say": "mall",
+    "library": true,
+    "channels": 14,
+    "own_channels": 7
+   },
+   {
+    "say": "购物中心",
+    "library": false,
+    "channels": 3,
+    "own_channels": 1
+   },
+   {
+    "say": "广场",
+    "library": false,
+    "channels": 10,
+    "own_channels": 8
+   }
+  ]
+ },
+ {
+  "china": "加油站",
+  "ways": [
+   {
+    "say": "油站",
+    "library": true,
+    "channels": 11,
+    "own_channels": 8
+   }
+  ]
+ },
+ {
+  "china": "夜市",
+  "ways": [
+   {
+    "say": "pasar malam",
+    "library": true,
+    "channels": 10,
+    "own_channels": 3
+   }
+  ]
+ },
+ {
+  "china": "公寓",
+  "ways": [
+   {
+    "say": "condo",
+    "library": true,
+    "channels": 10,
+    "own_channels": 3
+   }
+  ]
+ },
+ {
+  "china": "美食广场",
+  "ways": [
+   {
+    "say": "美食中心",
+    "library": true,
+    "channels": 9,
+    "own_channels": 6
+   },
+   {
+    "say": "food court",
+    "library": false,
+    "channels": 7,
+    "own_channels": 2
+   }
+  ]
+ },
+ {
+  "china": "新加坡",
+  "ways": [
+   {
+    "say": "狮城",
+    "library": true,
+    "channels": 9,
+    "own_channels": 7
+   },
+   {
+    "say": "Singapore",
+    "library": false,
+    "channels": 3,
+    "own_channels": 2
+   }
+  ]
+ },
+ {
+  "china": "大排档",
+  "ways": [
+   {
+    "say": "嘛嘛档",
+    "library": true,
+    "channels": 8,
+    "own_channels": 8
+   },
+   {
+    "say": "mamak",
+    "library": false,
+    "channels": 7,
+    "own_channels": 7
+   }
+  ]
+ },
+ {
+  "china": "商铺",
+  "ways": [
+   {
+    "say": "店屋",
+    "library": true,
+    "channels": 8,
+    "own_channels": 2
+   },
+   {
+    "say": "店面",
+    "library": false,
+    "channels": 5,
+    "own_channels": 3
+   }
+  ]
+ },
+ {
+  "china": "小区",
+  "ways": [
+   {
+    "say": "taman（花园）",
+    "library": true,
+    "channels": 8,
+    "own_channels": 4
+   },
+   {
+    "say": "住宅区",
+    "library": false,
+    "channels": 8,
+    "own_channels": 6
+   }
+  ]
+ },
+ {
+  "china": "联排别墅",
+  "ways": [
+   {
+    "say": "排屋",
+    "library": true,
+    "channels": 7,
+    "own_channels": 3
+   }
+  ]
+ },
+ {
+  "china": "双拼别墅",
+  "ways": [
+   {
+    "say": "半独立",
+    "library": true,
+    "channels": 4,
+    "own_channels": 3
+   }
+  ]
+ },
+ {
+  "china": "别墅",
+  "ways": [
+   {
+    "say": "独立式洋房 / 半独立",
+    "library": true,
+    "channels": 6,
+    "own_channels": 3
+   },
+   {
+    "say": "洋房",
+    "library": false,
+    "channels": 5,
+    "own_channels": 3
+   }
+  ]
+ },
+ {
+  "china": "经济适用房、保障房",
+  "ways": [
+   {
+    "say": "组屋",
+    "library": true,
+    "channels": 7,
+    "own_channels": 4
+   },
+   {
+    "say": "组屋 / 廉价屋",
+    "library": true,
+    "channels": 7,
+    "own_channels": 4
+   },
+   {
+    "say": "flat",
+    "library": false,
+    "channels": 4,
+    "own_channels": 0
+   }
+  ]
+ },
+ {
+  "china": "电影院",
+  "ways": [
+   {
+    "say": "戏院",
+    "library": true,
+    "channels": 7,
+    "own_channels": 5
+   }
+  ]
+ },
+ {
+  "china": "幼儿园",
+  "ways": [
+   {
+    "say": "幼稚园",
+    "library": true,
+    "channels": 5,
+    "own_channels": 4
+   }
+  ]
+ },
+ {
+  "china": "大卖场",
+  "ways": [
+   {
+    "say": "霸级市场",
+    "library": true,
+    "channels": 3,
+    "own_channels": 2
+   },
+   {
+    "say": "超市",
+    "library": false,
+    "channels": 11,
+    "own_channels": 9
+   }
+  ]
+ },
+ {
+  "china": "诊所",
+  "ways": [
+   {
+    "say": "clinic",
+    "library": true,
+    "channels": 2,
+    "own_channels": 2
+   }
+  ]
+ },
+ {
+  "china": "省",
+  "ways": [
+   {
+    "say": "州属",
+    "library": true,
+    "channels": 8,
+    "own_channels": 3
+   },
+   {
+    "say": "州",
+    "library": false,
+    "channels": 6,
+    "own_channels": 3
+   }
+  ]
+ },
+ {
+  "china": "视频",
+  "ways": [
+   {
+    "say": "影片",
+    "library": true,
+    "channels": 46,
+    "own_channels": 35
+   },
+   {
+    "say": "video",
+    "library": true,
+    "channels": 27,
+    "own_channels": 7
+   }
+  ]
+ },
+ {
+  "china": "空调",
+  "ways": [
+   {
+    "say": "冷气",
+    "library": true,
+    "channels": 26,
+    "own_channels": 13
+   },
+   {
+    "say": "aircon",
+    "library": false,
+    "channels": 5,
+    "own_channels": 1
+   }
+  ]
+ },
+ {
+  "china": "周、星期",
+  "ways": [
+   {
+    "say": "礼拜",
+    "library": true,
+    "channels": 23,
+    "own_channels": 10
+   }
+  ]
+ },
+ {
+  "china": "所有人、大家",
+  "ways": [
+   {
+    "say": "全部人",
+    "library": true,
+    "channels": 18,
+    "own_channels": 12
+   }
+  ]
+ },
+ {
+  "china": "房东、业主",
+  "ways": [
+   {
+    "say": "屋主",
+    "library": true,
+    "channels": 12,
+    "own_channels": 8
+   }
+  ]
+ },
+ {
+  "china": "有空",
+  "ways": [
+   {
+    "say": "得空",
+    "library": true,
+    "channels": 11,
+    "own_channels": 3
+   },
+   {
+    "say": "free",
+    "library": true,
+    "channels": 10,
+    "own_channels": 1
+   }
+  ]
+ },
+ {
+  "china": "手机",
+  "ways": [
+   {
+    "say": "电话（手机）",
+    "library": true,
+    "channels": 10,
+    "own_channels": 2
+   }
+  ]
+ },
+ {
+  "china": "雾霾",
+  "ways": [
+   {
+    "say": "烟霾",
+    "library": true,
+    "channels": 9,
+    "own_channels": 8
+   }
+  ]
+ },
+ {
+  "china": "洗澡",
+  "ways": [
+   {
+    "say": "冲凉",
+    "library": true,
+    "channels": 8,
+    "own_channels": 3
+   }
+  ]
+ },
+ {
+  "china": "小时",
+  "ways": [
+   {
+    "say": "个钟",
+    "library": true,
+    "channels": 8,
+    "own_channels": 4
+   }
+  ]
+ },
+ {
+  "china": "健身、健身房",
+  "ways": [
+   {
+    "say": "gym",
+    "library": true,
+    "channels": 7,
+    "own_channels": 2
+   }
+  ]
+ },
+ {
+  "china": "钱包",
+  "ways": [
+   {
+    "say": "荷包",
+    "library": true,
+    "channels": 7,
+    "own_channels": 2
+   }
+  ]
+ },
+ {
+  "china": "擦",
+  "ways": [
+   {
+    "say": "抹",
+    "library": true,
+    "channels": 6,
+    "own_channels": 3
+   }
+  ]
+ },
+ {
+  "china": "电梯",
+  "ways": [
+   {
+    "say": "lift / 升降机",
+    "library": true,
+    "channels": 6,
+    "own_channels": 2
+   }
+  ]
+ },
+ {
+  "china": "打电话",
+  "ways": [
+   {
+    "say": "打给",
+    "library": true,
+    "channels": 5,
+    "own_channels": 2
+   },
+   {
+    "say": "call",
+    "library": true,
+    "channels": 4,
+    "own_channels": 3
+   }
+  ]
+ },
+ {
+  "china": "胖",
+  "ways": [
+   {
+    "say": "肥",
+    "library": true,
+    "channels": 5,
+    "own_channels": 4
+   }
+  ]
+ },
+ {
+  "china": "钥匙",
+  "ways": [
+   {
+    "say": "锁匙",
+    "library": true,
+    "channels": 5,
+    "own_channels": 1
+   }
+  ]
+ },
+ {
+  "china": "家具",
+  "ways": [
+   {
+    "say": "家私",
+    "library": true,
+    "channels": 4,
+    "own_channels": 2
+   }
+  ]
+ },
+ {
+  "china": "主卧",
+  "ways": [
+   {
+    "say": "主人房",
+    "library": true,
+    "channels": 3,
+    "own_channels": 1
+   }
+  ]
+ },
+ {
+  "china": "塑料袋",
+  "ways": [
+   {
+    "say": "塑胶袋",
+    "library": true,
+    "channels": 2,
+    "own_channels": 0
+   }
+  ]
+ },
+ {
+  "china": "纸钱",
+  "ways": [
+   {
+    "say": "金纸",
+    "library": true,
+    "channels": 2,
+    "own_channels": 1
+   }
+  ]
+ },
+ {
+  "china": "长队、排长队",
+  "ways": [
+   {
+    "say": "人龙",
+    "library": true,
+    "channels": 2,
+    "own_channels": 2
+   },
+   {
+    "say": "排长龙",
+    "library": true,
+    "channels": 11,
+    "own_channels": 9
+   },
+   {
+    "say": "大排长龙",
+    "library": false,
+    "channels": 5,
+    "own_channels": 5
+   }
+  ]
+ },
+ {
+  "china": "上香、祭拜",
+  "ways": [
+   {
+    "say": "拜神",
+    "library": true,
+    "channels": 11,
+    "own_channels": 8
+   }
+  ]
+ },
+ {
+  "china": "说普通话",
+  "ways": [
+   {
+    "say": "讲华语",
+    "library": true,
+    "channels": 28,
+    "own_channels": 10
+   },
+   {
+    "say": "讲中文",
+    "library": false,
+    "channels": 7,
+    "own_channels": 2
+   }
+  ]
+ },
+ {
+  "china": "普通话",
+  "ways": [
+   {
+    "say": "华语",
+    "library": true,
+    "channels": 36,
+    "own_channels": 22
+   },
+   {
+    "say": "中文",
+    "library": false,
+    "channels": 38,
+    "own_channels": 21
+   }
+  ]
+ },
+ {
+  "china": "信息",
+  "ways": [
+   {
+    "say": "资讯",
+    "library": true,
+    "channels": 20,
+    "own_channels": 10
+   },
+   {
+    "say": "讯息",
+    "library": false,
+    "channels": 6,
+    "own_channels": 1
+   }
+  ]
+ },
+ {
+  "china": "春节",
+  "ways": [
+   {
+    "say": "新年（春节）",
+    "library": true,
+    "channels": 19,
+    "own_channels": 17
+   },
+   {
+    "say": "农历新年",
+    "library": false,
+    "channels": 10,
+    "own_channels": 8
+   },
+   {
+    "say": "华人新年",
+    "library": false,
+    "channels": 4,
+    "own_channels": 3
+   },
+   {
+    "say": "CNY",
+    "library": false,
+    "channels": 5,
+    "own_channels": 3
+   }
+  ]
+ },
+ {
+  "china": "提前",
+  "ways": [
+   {
+    "say": "提早",
+    "library": true,
+    "channels": 19,
+    "own_channels": 12
+   }
+  ]
+ },
+ {
+  "china": "质量",
+  "ways": [
+   {
+    "say": "品质",
+    "library": true,
+    "channels": 19,
+    "own_channels": 4
+   },
+   {
+    "say": "quality",
+    "library": true,
+    "channels": 12,
+    "own_channels": 2
+   }
+  ]
+ },
+ {
+  "china": "水平",
+  "ways": [
+   {
+    "say": "水准",
+    "library": true,
+    "channels": 16,
+    "own_channels": 6
+   },
+   {
+    "say": "level",
+    "library": true,
+    "channels": 12,
+    "own_channels": 7
+   }
+  ]
+ },
+ {
+  "china": "突然",
+  "ways": [
+   {
+    "say": "突然间",
+    "library": true,
+    "channels": 15,
+    "own_channels": 10
+   }
+  ]
+ },
+ {
+  "china": "丢人",
+  "ways": [
+   {
+    "say": "丢脸",
+    "library": true,
+    "channels": 14,
+    "own_channels": 6
+   },
+   {
+    "say": "xia suay",
+    "library": true,
+    "channels": 2,
+    "own_channels": 1
+   }
+  ]
+ },
+ {
+  "china": "区别、差别",
+  "ways": [
+   {
+    "say": "分别（区别）",
+    "library": true,
+    "channels": 14,
+    "own_channels": 4
+   }
+  ]
+ },
+ {
+  "china": "新加坡元",
+  "ways": [
+   {
+    "say": "新币",
+    "library": true,
+    "channels": 12,
+    "own_channels": 7
+   },
+   {
+    "say": "SGD",
+    "library": false,
+    "channels": 3,
+    "own_channels": 0
+   }
+  ]
+ },
+ {
+  "china": "发布、推荐",
+  "ways": [
+   {
+    "say": "推介",
+    "library": true,
+    "channels": 8,
+    "own_channels": 8
+   }
+  ]
+ },
+ {
+  "china": "没事、没关系",
+  "ways": [
+   {
+    "say": "不要紧",
+    "library": true,
+    "channels": 7,
+    "own_channels": 3
+   },
+   {
+    "say": "不用紧",
+    "library": true,
+    "channels": 8,
+    "own_channels": 7
+   }
+  ]
+ },
+ {
+  "china": "脏话",
+  "ways": [
+   {
+    "say": "粗口",
+    "library": true,
+    "channels": 9,
+    "own_channels": 4
+   },
+   {
+    "say": "讲粗话 / 骂粗口",
+    "library": true,
+    "channels": 6,
+    "own_channels": 4
+   }
+  ]
+ },
+ {
+  "china": "抓",
+  "ways": [
+   {
+    "say": "捉",
+    "library": true,
+    "channels": 5,
+    "own_channels": 3
+   }
+  ]
+ },
+ {
+  "china": "板着脸、摆臭脸",
+  "ways": [
+   {
+    "say": "黑脸",
+    "library": true,
+    "channels": 4,
+    "own_channels": 1
+   }
+  ]
+ },
+ {
+  "china": "看(孩子)、照看",
+  "ways": [
+   {
+    "say": "顾",
+    "library": true,
+    "channels": 3,
+    "own_channels": 1
+   },
+   {
+    "say": "照顾",
+    "library": false,
+    "channels": 22,
+    "own_channels": 12
+   }
+  ]
+ },
+ {
+  "china": "门路",
+  "ways": [
+   {
+    "say": "lobang",
+    "library": true,
+    "channels": 3,
+    "own_channels": 2
+   },
+   {
+    "say": "康头",
+    "library": true,
+    "channels": 2,
+    "own_channels": 1
+   }
+  ]
+ },
+ {
+  "china": "福利、好处",
+  "ways": [
+   {
+    "say": "好康",
+    "library": true,
+    "channels": 6,
+    "own_channels": 4
+   }
+  ]
+ },
+ {
+  "china": "反了、颠倒",
+  "ways": [
+   {
+    "say": "terbalik",
+    "library": true,
+    "channels": 2,
+    "own_channels": 1
+   },
+   {
+    "say": "反过来",
+    "library": false,
+    "channels": 4,
+    "own_channels": 1
+   }
+  ]
+ },
+ {
+  "china": "不见了、丢了",
+  "ways": [
+   {
+    "say": "不见掉",
+    "library": true,
+    "channels": 3,
+    "own_channels": 2
+   }
+  ]
+ },
+ {
+  "china": "打工人、上班族",
+  "ways": [
+   {
+    "say": "打工族",
+    "library": true,
+    "channels": 7,
+    "own_channels": 5
+   },
+   {
+    "say": "打工仔",
+    "library": true,
+    "channels": 8,
+    "own_channels": 3
+   }
+  ]
+ },
+ {
+  "china": "评论",
+  "ways": [
+   {
+    "say": "留言",
+    "library": true,
+    "channels": 39,
+    "own_channels": 24
+   },
+   {
+    "say": "comment",
+    "library": true,
+    "channels": 15,
+    "own_channels": 3
+   }
+  ]
+ },
+ {
+  "china": "关注",
+  "ways": [
+   {
+    "say": "follow",
+    "library": true,
+    "channels": 11,
+    "own_channels": 5
+   },
+   {
+    "say": "订阅",
+    "library": true,
+    "channels": 34,
+    "own_channels": 26
+   },
+   {
+    "say": "subscribe",
+    "library": true,
+    "channels": 9,
+    "own_channels": 3
+   }
+  ]
+ },
+ {
+  "china": "ins",
+  "ways": [
+   {
+    "say": "IG",
+    "library": true,
+    "channels": 23,
+    "own_channels": 12
+   },
+   {
+    "say": "Instagram",
+    "library": false,
+    "channels": 6,
+    "own_channels": 5
+   }
+  ]
+ },
+ {
+  "china": "大爷、叔叔",
+  "ways": [
+   {
+    "say": "uncle",
+    "library": true,
+    "channels": 23,
+    "own_channels": 11
+   },
+   {
+    "say": "安哥",
+    "library": false,
+    "channels": 8,
+    "own_channels": 2
+   }
+  ]
+ },
+ {
+  "china": "大妈、阿姨",
+  "ways": [
+   {
+    "say": "auntie（安娣）",
+    "library": true,
+    "channels": 18,
+    "own_channels": 10
+   },
+   {
+    "say": "安娣",
+    "library": false,
+    "channels": 8,
+    "own_channels": 4
+   }
+  ]
+ },
+ {
+  "china": "但是",
+  "ways": [
+   {
+    "say": "可是",
+    "library": false,
+    "channels": 40,
+    "own_channels": 30
+   },
+   {
+    "say": "不过",
+    "library": false,
+    "channels": 45,
+    "own_channels": 30
+   },
+   {
+    "say": "but",
+    "library": true,
+    "channels": 18,
+    "own_channels": 5
+   },
+   {
+    "say": "tapi",
+    "library": true,
+    "channels": 2,
+    "own_channels": 0
+   }
+  ]
+ },
+ {
+  "china": "脸书",
+  "ways": [
+   {
+    "say": "面子书 / FB",
+    "library": true,
+    "channels": 17,
+    "own_channels": 5
+   },
+   {
+    "say": "Facebook",
+    "library": false,
+    "channels": 12,
+    "own_channels": 7
+   }
+  ]
+ },
+ {
+  "china": "点赞",
+  "ways": [
+   {
+    "say": "按赞",
+    "library": true,
+    "channels": 16,
+    "own_channels": 4
+   },
+   {
+    "say": "like（按赞）",
+    "library": true,
+    "channels": 7,
+    "own_channels": 0
+   }
+  ]
+ },
+ {
+  "china": "哥们、朋友",
+  "ways": [
+   {
+    "say": "bro",
+    "library": true,
+    "channels": 16,
+    "own_channels": 7
+   },
+   {
+    "say": "friend",
+    "library": true,
+    "channels": 3,
+    "own_channels": 2
+   },
+   {
+    "say": "兄弟",
+    "library": false,
+    "channels": 25,
+    "own_channels": 19
+   }
+  ]
+ },
+ {
+  "china": "账号、频道",
+  "ways": [
+   {
+    "say": "channel",
+    "library": true,
+    "channels": 14,
+    "own_channels": 5
+   },
+   {
+    "say": "account",
+    "library": false,
+    "channels": 8,
+    "own_channels": 4
+   }
+  ]
+ },
+ {
+  "china": "酒店、宾馆",
+  "ways": [
+   {
+    "say": "hotel",
+    "library": true,
+    "channels": 14,
+    "own_channels": 6
+   }
+  ]
+ },
+ {
+  "china": "咖啡馆",
+  "ways": [
+   {
+    "say": "cafe",
+    "library": true,
+    "channels": 14,
+    "own_channels": 12
+   },
+   {
+    "say": "咖啡厅",
+    "library": false,
+    "channels": 4,
+    "own_channels": 3
+   }
+  ]
+ },
+ {
+  "china": "满了",
+  "ways": [
+   {
+    "say": "full",
+    "library": true,
+    "channels": 14,
+    "own_channels": 6
+   },
+   {
+    "say": "爆满",
+    "library": false,
+    "channels": 9,
+    "own_channels": 7
+   }
+  ]
+ },
+ {
+  "china": "不错、绝了",
+  "ways": [
+   {
+    "say": "nice",
+    "library": true,
+    "channels": 13,
+    "own_channels": 2
+   },
+   {
+    "say": "best",
+    "library": true,
+    "channels": 12,
+    "own_channels": 5
+   }
+  ]
+ },
+ {
+  "china": "银行",
+  "ways": [
+   {
+    "say": "bank",
+    "library": true,
+    "channels": 13,
+    "own_channels": 5
+   }
+  ]
+ },
+ {
+  "china": "内容",
+  "ways": [
+   {
+    "say": "content",
+    "library": true,
+    "channels": 12,
+    "own_channels": 2
+   }
+  ]
+ },
+ {
+  "china": "发帖、帖子",
+  "ways": [
+   {
+    "say": "post",
+    "library": true,
+    "channels": 12,
+    "own_channels": 5
+   },
+   {
+    "say": "贴文",
+    "library": false,
+    "channels": 3,
+    "own_channels": 3
+   }
+  ]
+ },
+ {
+  "china": "支持",
+  "ways": [
+   {
+    "say": "support",
+    "library": true,
+    "channels": 12,
+    "own_channels": 2
+   }
+  ]
+ },
+ {
+  "china": "宝宝",
+  "ways": [
+   {
+    "say": "baby",
+    "library": true,
+    "channels": 12,
+    "own_channels": 7
+   },
+   {
+    "say": "婴儿",
+    "library": false,
+    "channels": 6,
+    "own_channels": 3
+   }
+  ]
+ },
+ {
+  "china": "试试",
+  "ways": [
+   {
+    "say": "试下",
+    "library": true,
+    "channels": 10,
+    "own_channels": 2
+   },
+   {
+    "say": "try",
+    "library": true,
+    "channels": 11,
+    "own_channels": 3
+   },
+   {
+    "say": "试试看",
+    "library": false,
+    "channels": 19,
+    "own_channels": 7
+   }
+  ]
+ },
+ {
+  "china": "看看",
+  "ways": [
+   {
+    "say": "看下",
+    "library": true,
+    "channels": 16,
+    "own_channels": 8
+   }
+  ]
+ },
+ {
+  "china": "大牌、品牌",
+  "ways": [
+   {
+    "say": "brand",
+    "library": true,
+    "channels": 11,
+    "own_channels": 4
+   },
+   {
+    "say": "牌子",
+    "library": false,
+    "channels": 17,
+    "own_channels": 3
+   }
+  ]
+ },
+ {
+  "china": "游戏",
+  "ways": [
+   {
+    "say": "game",
+    "library": true,
+    "channels": 11,
+    "own_channels": 10
+   }
+  ]
+ },
+ {
+  "china": "链接",
+  "ways": [
+   {
+    "say": "link",
+    "library": true,
+    "channels": 10,
+    "own_channels": 4
+   },
+   {
+    "say": "连接",
+    "library": false,
+    "channels": 14,
+    "own_channels": 7
+   }
+  ]
+ },
+ {
+  "china": "点子",
+  "ways": [
+   {
+    "say": "idea",
+    "library": true,
+    "channels": 10,
+    "own_channels": 6
+   },
+   {
+    "say": "主意",
+    "library": false,
+    "channels": 7,
+    "own_channels": 2
+   }
+  ]
+ },
+ {
+  "china": "旅行",
+  "ways": [
+   {
+    "say": "trip",
+    "library": true,
+    "channels": 10,
+    "own_channels": 10
+   },
+   {
+    "say": "旅游",
+    "library": false,
+    "channels": 36,
+    "own_channels": 29
+   }
+  ]
+ },
+ {
+  "china": "电动车、新能源车",
+  "ways": [
+   {
+    "say": "EV",
+    "library": true,
+    "channels": 10,
+    "own_channels": 8
+   },
+   {
+    "say": "电车",
+    "library": false,
+    "channels": 11,
+    "own_channels": 9
+   }
+  ]
+ },
+ {
+  "china": "直播",
+  "ways": [
+   {
+    "say": "live",
+    "library": true,
+    "channels": 9,
+    "own_channels": 3
+   }
+  ]
+ },
+ {
+  "china": "开心",
+  "ways": [
+   {
+    "say": "happy",
+    "library": true,
+    "channels": 9,
+    "own_channels": 9
+   },
+   {
+    "say": "高兴",
+    "library": false,
+    "channels": 22,
+    "own_channels": 6
+   }
+  ]
+ },
+ {
+  "china": "不好意思",
+  "ways": [
+   {
+    "say": "paiseh",
+    "library": true,
+    "channels": 6,
+    "own_channels": 1
+   },
+   {
+    "say": "sorry",
+    "library": true,
+    "channels": 8,
+    "own_channels": 3
+   }
+  ]
+ },
+ {
+  "china": "麻烦、拜托",
+  "ways": [
+   {
+    "say": "please",
+    "library": true,
+    "channels": 8,
+    "own_channels": 1
+   },
+   {
+    "say": "tolong",
+    "library": true,
+    "channels": 2,
+    "own_channels": 0
+   },
+   {
+    "say": "麻烦你",
+    "library": false,
+    "channels": 5,
+    "own_channels": 0
+   }
+  ]
+ },
+ {
+  "china": "放松",
+  "ways": [
+   {
+    "say": "relax",
+    "library": true,
+    "channels": 3,
+    "own_channels": 0
+   },
+   {
+    "say": "chill",
+    "library": true,
+    "channels": 8,
+    "own_channels": 5
+   }
+  ]
+ },
+ {
+  "china": "生意、创业",
+  "ways": [
+   {
+    "say": "business",
+    "library": true,
+    "channels": 8,
+    "own_channels": 6
+   }
+  ]
+ },
+ {
+  "china": "活动",
+  "ways": [
+   {
+    "say": "event",
+    "library": true,
+    "channels": 8,
+    "own_channels": 3
+   }
+  ]
+ },
+ {
+  "china": "谢谢",
+  "ways": [
+   {
+    "say": "thank you / tq",
+    "library": true,
+    "channels": 7,
+    "own_channels": 2
+   },
+   {
+    "say": "多谢",
+    "library": false,
+    "channels": 11,
+    "own_channels": 1
+   },
+   {
+    "say": "感恩",
+    "library": false,
+    "channels": 25,
+    "own_channels": 5
+   }
+  ]
+ },
+ {
+  "china": "粉丝",
+  "ways": [
+   {
+    "say": "fans",
+    "library": true,
+    "channels": 7,
+    "own_channels": 0
+   }
+  ]
+ },
+ {
+  "china": "家里人",
+  "ways": [
+   {
+    "say": "family",
+    "library": true,
+    "channels": 6,
+    "own_channels": 6
+   },
+   {
+    "say": "家人",
+    "library": false,
+    "channels": 42,
+    "own_channels": 29
+   }
+  ]
+ },
+ {
+  "china": "逛街、购物",
+  "ways": [
+   {
+    "say": "shopping",
+    "library": true,
+    "channels": 6,
+    "own_channels": 6
+   },
+   {
+    "say": "走街",
+    "library": false,
+    "channels": 2,
+    "own_channels": 2
+   }
+  ]
+ },
+ {
+  "china": "派对、聚会",
+  "ways": [
+   {
+    "say": "party",
+    "library": true,
+    "channels": 6,
+    "own_channels": 3
+   }
+  ]
+ },
+ {
+  "china": "所以",
+  "ways": [
+   {
+    "say": "so",
+    "library": true,
+    "channels": 5,
+    "own_channels": 4
+   }
+  ]
+ },
+ {
+  "china": "午饭、晚饭",
+  "ways": [
+   {
+    "say": "lunch / dinner",
+    "library": true,
+    "channels": 5,
+    "own_channels": 4
+   },
+   {
+    "say": "午餐",
+    "library": false,
+    "channels": 18,
+    "own_channels": 11
+   },
+   {
+    "say": "晚餐",
+    "library": false,
+    "channels": 16,
+    "own_channels": 11
+   }
+  ]
+ },
+ {
+  "china": "自助餐",
+  "ways": [
+   {
+    "say": "buffet",
+    "library": true,
+    "channels": 5,
+    "own_channels": 5
+   }
+  ]
+ },
+ {
+  "china": "本地",
+  "ways": [
+   {
+    "say": "local",
+    "library": true,
+    "channels": 5,
+    "own_channels": 3
+   }
+  ]
+ },
+ {
+  "china": "可爱",
+  "ways": [
+   {
+    "say": "cute",
+    "library": true,
+    "channels": 4,
+    "own_channels": 2
+   }
+  ]
+ },
+ {
+  "china": "正版、原装",
+  "ways": [
+   {
+    "say": "original",
+    "library": true,
+    "channels": 4,
+    "own_channels": 1
+   }
+  ]
+ },
+ {
+  "china": "私信",
+  "ways": [
+   {
+    "say": "PM（私下发讯息）",
+    "library": true,
+    "channels": 4,
+    "own_channels": 2
+   }
+  ]
+ },
+ {
+  "china": "正常",
+  "ways": [
+   {
+    "say": "normal",
+    "library": true,
+    "channels": 3,
+    "own_channels": 1
+   }
+  ]
+ },
+ {
+  "china": "惊喜",
+  "ways": [
+   {
+    "say": "surprise",
+    "library": true,
+    "channels": 3,
+    "own_channels": 1
+   }
+  ]
+ },
+ {
+  "china": "厉害、牛",
+  "ways": [
+   {
+    "say": "geng",
+    "library": true,
+    "channels": 6,
+    "own_channels": 1
+   },
+   {
+    "say": "power",
+    "library": true,
+    "channels": 3,
+    "own_channels": 0
+   },
+   {
+    "say": "够力",
+    "library": true,
+    "channels": 29,
+    "own_channels": 12
+   },
+   {
+    "say": "强",
+    "library": false,
+    "channels": 50,
+    "own_channels": 43
+   }
+  ]
+ },
+ {
+  "china": "经验、体验",
+  "ways": [
+   {
+    "say": "experience",
+    "library": true,
+    "channels": 3,
+    "own_channels": 1
+   }
+  ]
+ },
+ {
+  "china": "店",
+  "ways": [
+   {
+    "say": "shop",
+    "library": true,
+    "channels": 3,
+    "own_channels": 2
+   }
+  ]
+ },
+ {
+  "china": "菜单",
+  "ways": [
+   {
+    "say": "menu",
+    "library": true,
+    "channels": 3,
+    "own_channels": 1
+   }
+  ]
+ },
+ {
+  "china": "压力大",
+  "ways": [
+   {
+    "say": "stress",
+    "library": true,
+    "channels": 2,
+    "own_channels": 1
+   },
+   {
+    "say": "压力",
+    "library": false,
+    "channels": 27,
+    "own_channels": 18
+   }
+  ]
+ },
+ {
+  "china": "参加、加入",
+  "ways": [
+   {
+    "say": "join",
+    "library": true,
+    "channels": 2,
+    "own_channels": 1
+   }
+  ]
+ },
+ {
+  "china": "线上、网上",
+  "ways": [
+   {
+    "say": "online",
+    "library": true,
+    "channels": 2,
+    "own_channels": 2
+   },
+   {
+    "say": "上网",
+    "library": false,
+    "channels": 15,
+    "own_channels": 5
+   }
+  ]
+ },
+ {
+  "china": "照片、自拍",
+  "ways": [
+   {
+    "say": "photo",
+    "library": true,
+    "channels": 2,
+    "own_channels": 2
+   },
+   {
+    "say": "相片",
+    "library": false,
+    "channels": 3,
+    "own_channels": 3
+   }
+  ]
+ },
+ {
+  "china": "问题、毛病",
+  "ways": [
+   {
+    "say": "problem",
+    "library": true,
+    "channels": 2,
+    "own_channels": 2
+   }
+  ]
+ },
+ {
+  "china": "震惊",
+  "ways": [
+   {
+    "say": "shock",
+    "library": true,
+    "channels": 2,
+    "own_channels": 2
+   },
+   {
+    "say": "吓到",
+    "library": false,
+    "channels": 22,
+    "own_channels": 13
+   },
+   {
+    "say": "惊讶",
+    "library": false,
+    "channels": 15,
+    "own_channels": 7
+   }
+  ]
+ },
+ {
+  "china": "疯狂、有病",
+  "ways": [
+   {
+    "say": "siao",
+    "library": true,
+    "channels": 5,
+    "own_channels": 2
+   },
+   {
+    "say": "crazy",
+    "library": true,
+    "channels": 2,
+    "own_channels": 0
+   },
+   {
+    "say": "疯",
+    "library": false,
+    "channels": 30,
+    "own_channels": 24
+   },
+   {
+    "say": "神经病",
+    "library": false,
+    "channels": 6,
+    "own_channels": 1
+   }
+  ]
+ },
+ {
+  "china": "新鲜",
+  "ways": [
+   {
+    "say": "fresh",
+    "library": true,
+    "channels": 2,
+    "own_channels": 2
+   }
+  ]
+ },
+ {
+  "china": "试驾",
+  "ways": [
+   {
+    "say": "test drive",
+    "library": true,
+    "channels": 2,
+    "own_channels": 0
+   },
+   {
+    "say": "试车",
+    "library": false,
+    "channels": 5,
+    "own_channels": 4
+   }
+  ]
+ },
+ {
+  "china": "申请",
+  "ways": [
+   {
+    "say": "apply",
+    "library": true,
+    "channels": 2,
+    "own_channels": 2
+   }
+  ]
+ },
+ {
+  "china": "马来语",
+  "ways": [
+   {
+    "say": "马来文 / BM",
+    "library": true,
+    "channels": 23,
+    "own_channels": 15
+   },
+   {
+    "say": "马来话",
+    "library": false,
+    "channels": 7,
+    "own_channels": 0
+   }
+  ]
+ },
+ {
+  "china": "语文、中文",
+  "ways": [
+   {
+    "say": "华文",
+    "library": true,
+    "channels": 22,
+    "own_channels": 9
+   }
+  ]
+ },
+ {
+  "china": "封城",
+  "ways": [
+   {
+    "say": "MCO（行管令）",
+    "library": true,
+    "channels": 19,
+    "own_channels": 11
+   }
+  ]
+ },
+ {
+  "china": "选举",
+  "ways": [
+   {
+    "say": "大选",
+    "library": true,
+    "channels": 18,
+    "own_channels": 13
+   },
+   {
+    "say": "投票",
+    "library": false,
+    "channels": 15,
+    "own_channels": 9
+   }
+  ]
+ },
+ {
+  "china": "总理",
+  "ways": [
+   {
+    "say": "首相",
+    "library": true,
+    "channels": 16,
+    "own_channels": 12
+   }
+  ]
+ },
+ {
+  "china": "议员",
+  "ways": [
+   {
+    "say": "YB",
+    "library": true,
+    "channels": 13,
+    "own_channels": 9
+   }
+  ]
+ },
+ {
+  "china": "补课、辅导班",
+  "ways": [
+   {
+    "say": "补习",
+    "library": true,
+    "channels": 13,
+    "own_channels": 8
+   }
+  ]
+ },
+ {
+  "china": "养老金",
+  "ways": [
+   {
+    "say": "EPF",
+    "library": true,
+    "channels": 8,
+    "own_channels": 5
+   },
+   {
+    "say": "公积金",
+    "library": false,
+    "channels": 5,
+    "own_channels": 3
+   },
+   {
+    "say": "KWSP",
+    "library": false,
+    "channels": 3,
+    "own_channels": 2
+   }
+  ]
+ },
+ {
+  "china": "内涝、被淹",
+  "ways": [
+   {
+    "say": "淹水",
+    "library": true,
+    "channels": 8,
+    "own_channels": 7
+   },
+   {
+    "say": "水灾",
+    "library": false,
+    "channels": 10,
+    "own_channels": 9
+   }
+  ]
+ },
+ {
+  "china": "身份证",
+  "ways": [
+   {
+    "say": "IC",
+    "library": true,
+    "channels": 7,
+    "own_channels": 5
+   }
+  ]
+ },
+ {
+  "china": "车管所",
+  "ways": [
+   {
+    "say": "JPJ",
+    "library": true,
+    "channels": 7,
+    "own_channels": 7
+   }
+  ]
+ },
+ {
+  "china": "国庆节",
+  "ways": [
+   {
+    "say": "Merdeka",
+    "library": true,
+    "channels": 7,
+    "own_channels": 6
+   },
+   {
+    "say": "国庆日",
+    "library": false,
+    "channels": 8,
+    "own_channels": 6
+   },
+   {
+    "say": "国庆",
+    "library": false,
+    "channels": 11,
+    "own_channels": 9
+   }
+  ]
+ },
+ {
+  "china": "消防队",
+  "ways": [
+   {
+    "say": "bomba / 消拯局",
+    "library": true,
+    "channels": 7,
+    "own_channels": 5
+   },
+   {
+    "say": "消防员",
+    "library": false,
+    "channels": 3,
+    "own_channels": 3
+   }
+  ]
+ },
+ {
+  "china": "国王",
+  "ways": [
+   {
+    "say": "国家元首",
+    "library": true,
+    "channels": 7,
+    "own_channels": 6
+   },
+   {
+    "say": "Agong",
+    "library": false,
+    "channels": 3,
+    "own_channels": 1
+   },
+   {
+    "say": "元首",
+    "library": false,
+    "channels": 10,
+    "own_channels": 9
+   }
+  ]
+ },
+ {
+  "china": "市政府",
+  "ways": [
+   {
+    "say": "市议会 / 市政厅",
+    "library": true,
+    "channels": 6,
+    "own_channels": 4
+   }
+  ]
+ },
+ {
+  "china": "举报、投诉",
+  "ways": [
+   {
+    "say": "投报",
+    "library": true,
+    "channels": 6,
+    "own_channels": 5
+   },
+   {
+    "say": "报案",
+    "library": false,
+    "channels": 6,
+    "own_channels": 4
+   }
+  ]
+ },
+ {
+  "china": "作业",
+  "ways": [
+   {
+    "say": "功课",
+    "library": true,
+    "channels": 5,
+    "own_channels": 2
+   }
+  ]
+ },
+ {
+  "china": "工伤保险",
+  "ways": [
+   {
+    "say": "SOCSO",
+    "library": true,
+    "channels": 5,
+    "own_channels": 4
+   },
+   {
+    "say": "社险",
+    "library": false,
+    "channels": 3,
+    "own_channels": 3
+   }
+  ]
+ },
+ {
+  "china": "法定节假日",
+  "ways": [
+   {
+    "say": "公假",
+    "library": true,
+    "channels": 4,
+    "own_channels": 2
+   }
+  ]
+ },
+ {
+  "china": "名额",
+  "ways": [
+   {
+    "say": "固打",
+    "library": true,
+    "channels": 4,
+    "own_channels": 1
+   }
+  ]
+ },
+ {
+  "china": "税务局、个税",
+  "ways": [
+   {
+    "say": "LHDN / 所得税",
+    "library": true,
+    "channels": 2,
+    "own_channels": 1
+   }
+  ]
+ },
+ {
+  "china": "老年人",
+  "ways": [
+   {
+    "say": "乐龄",
+    "library": true,
+    "channels": 2,
+    "own_channels": 2
+   },
+   {
+    "say": "老人家",
+    "library": false,
+    "channels": 13,
+    "own_channels": 4
+   },
+   {
+    "say": "老人",
+    "library": false,
+    "channels": 27,
+    "own_channels": 13
+   }
+  ]
+ },
+ {
+  "china": "警察",
+  "ways": [
+   {
+    "say": "mata（警察）",
+    "library": true,
+    "channels": 4,
+    "own_channels": 2
+   }
+  ]
+ },
+ {
+  "china": "开车",
+  "ways": [
+   {
+    "say": "驾车",
+    "library": true,
+    "channels": 30,
+    "own_channels": 22
+   },
+   {
+    "say": "drive",
+    "library": false,
+    "channels": 3,
+    "own_channels": 2
+   }
+  ]
+ },
+ {
+  "china": "堵车",
+  "ways": [
+   {
+    "say": "塞车",
+    "library": true,
+    "channels": 20,
+    "own_channels": 11
+   }
+  ]
+ },
+ {
+  "china": "公交车、大巴",
+  "ways": [
+   {
+    "say": "巴士",
+    "library": true,
+    "channels": 19,
+    "own_channels": 15
+   },
+   {
+    "say": "bus",
+    "library": false,
+    "channels": 8,
+    "own_channels": 4
+   }
+  ]
+ },
+ {
+  "china": "卡车、货车",
+  "ways": [
+   {
+    "say": "罗里",
+    "library": true,
+    "channels": 16,
+    "own_channels": 8
+   },
+   {
+    "say": "lorry",
+    "library": false,
+    "channels": 3,
+    "own_channels": 0
+   }
+  ]
+ },
+ {
+  "china": "停车",
+  "ways": [
+   {
+    "say": "parking",
+    "library": true,
+    "channels": 13,
+    "own_channels": 5
+   },
+   {
+    "say": "泊车",
+    "library": true,
+    "channels": 4,
+    "own_channels": 0
+   }
+  ]
+ },
+ {
+  "china": "加油",
+  "ways": [
+   {
+    "say": "打油",
+    "library": true,
+    "channels": 11,
+    "own_channels": 7
+   },
+   {
+    "say": "添油",
+    "library": true,
+    "channels": 3,
+    "own_channels": 2
+   }
+  ]
+ },
+ {
+  "china": "地铁、城铁、轻轨",
+  "ways": [
+   {
+    "say": "MRT / KTM",
+    "library": true,
+    "channels": 11,
+    "own_channels": 6
+   },
+   {
+    "say": "轻快铁",
+    "library": true,
+    "channels": 4,
+    "own_channels": 4
+   },
+   {
+    "say": "LRT",
+    "library": false,
+    "channels": 2,
+    "own_channels": 2
+   },
+   {
+    "say": "捷运",
+    "library": false,
+    "channels": 5,
+    "own_channels": 5
+   }
+  ]
+ },
+ {
+  "china": "摩托车",
+  "ways": [
+   {
+    "say": "摩哆 / 摩多",
+    "library": true,
+    "channels": 10,
+    "own_channels": 5
+   },
+   {
+    "say": "motor",
+    "library": true,
+    "channels": 10,
+    "own_channels": 2
+   },
+   {
+    "say": "摩托",
+    "library": false,
+    "channels": 22,
+    "own_channels": 12
+   }
+  ]
+ },
+ {
+  "china": "高速",
+  "ways": [
+   {
+    "say": "highway",
+    "library": true,
+    "channels": 10,
+    "own_channels": 4
+   },
+   {
+    "say": "大道",
+    "library": true,
+    "channels": 6,
+    "own_channels": 2
+   },
+   {
+    "say": "高速公路",
+    "library": false,
+    "channels": 8,
+    "own_channels": 5
+   }
+  ]
+ },
+ {
+  "china": "自行车",
+  "ways": [
+   {
+    "say": "脚车",
+    "library": true,
+    "channels": 9,
+    "own_channels": 6
+   },
+   {
+    "say": "脚踏车",
+    "library": true,
+    "channels": 3,
+    "own_channels": 0
+   }
+  ]
+ },
+ {
+  "china": "掉头",
+  "ways": [
+   {
+    "say": "U-turn",
+    "library": true,
+    "channels": 6,
+    "own_channels": 2
+   }
+  ]
+ },
+ {
+  "china": "超车",
+  "ways": [
+   {
+    "say": "割车",
+    "library": true,
+    "channels": 6,
+    "own_channels": 2
+   }
+  ]
+ },
+ {
+  "china": "车船税",
+  "ways": [
+   {
+    "say": "路税",
+    "library": true,
+    "channels": 5,
+    "own_channels": 2
+   },
+   {
+    "say": "roadtax",
+    "library": false,
+    "channels": 5,
+    "own_channels": 0
+   }
+  ]
+ },
+ {
+  "china": "罚单",
+  "ways": [
+   {
+    "say": "saman",
+    "library": true,
+    "channels": 5,
+    "own_channels": 1
+   }
+  ]
+ },
+ {
+  "china": "刹车",
+  "ways": [
+   {
+    "say": "煞车",
+    "library": true,
+    "channels": 5,
+    "own_channels": 4
+   },
+   {
+    "say": "brake",
+    "library": false,
+    "channels": 6,
+    "own_channels": 3
+   }
+  ]
+ },
+ {
+  "china": "出租车、的士",
+  "ways": [
+   {
+    "say": "德士",
+    "library": true,
+    "channels": 4,
+    "own_channels": 4
+   },
+   {
+    "say": "taxi",
+    "library": false,
+    "channels": 6,
+    "own_channels": 2
+   }
+  ]
+ },
+ {
+  "china": "过路费",
+  "ways": [
+   {
+    "say": "tol",
+    "library": true,
+    "channels": 4,
+    "own_channels": 1
+   },
+   {
+    "say": "toll",
+    "library": false,
+    "channels": 4,
+    "own_channels": 1
+   }
+  ]
+ },
+ {
+  "china": "驾照、执照",
+  "ways": [
+   {
+    "say": "license / lesen",
+    "library": true,
+    "channels": 3,
+    "own_channels": 1
+   }
+  ]
+ },
+ {
+  "china": "保养",
+  "ways": [
+   {
+    "say": "service 车",
+    "library": true,
+    "channels": 2,
+    "own_channels": 0
+   }
+  ]
+ },
+ {
+  "china": "救护车",
+  "ways": [
+   {
+    "say": "救伤车",
+    "library": true,
+    "channels": 2,
+    "own_channels": 1
+   }
+  ]
+ },
+ {
+  "china": "聊天、吹牛",
+  "ways": [
+   {
+    "say": "吹水",
+    "library": true,
+    "channels": 11,
+    "own_channels": 3
+   }
+  ]
+ },
+ {
+  "china": "大哥",
+  "ways": [
+   {
+    "say": "大佬",
+    "library": true,
+    "channels": 10,
+    "own_channels": 4
+   }
+  ]
+ },
+ {
+  "china": "帅哥、美女",
+  "ways": [
+   {
+    "say": "靓仔 / 靓女",
+    "library": true,
+    "channels": 9,
+    "own_channels": 3
+   }
+  ]
+ },
+ {
+  "china": "受不了",
+  "ways": [
+   {
+    "say": "顶不顺",
+    "library": true,
+    "channels": 8,
+    "own_channels": 4
+   },
+   {
+    "say": "不 tahan",
+    "library": true,
+    "channels": 13,
+    "own_channels": 6
+   },
+   {
+    "say": "忍不住",
+    "library": false,
+    "channels": 18,
+    "own_channels": 6
+   }
+  ]
+ },
+ {
+  "china": "漂亮",
+  "ways": [
+   {
+    "say": "靓",
+    "library": true,
+    "channels": 8,
+    "own_channels": 6
+   },
+   {
+    "say": "美",
+    "library": false,
+    "channels": 26,
+    "own_channels": 13
+   }
+  ]
+ },
+ {
+  "china": "谈恋爱、处对象",
+  "ways": [
+   {
+    "say": "拍拖",
+    "library": true,
+    "channels": 7,
+    "own_channels": 5
+   }
+  ]
+ },
+ {
+  "china": "幸亏、还好",
+  "ways": [
+   {
+    "say": "好彩",
+    "library": true,
+    "channels": 7,
+    "own_channels": 0
+   },
+   {
+    "say": "heng",
+    "library": true,
+    "channels": 3,
+    "own_channels": 1
+   },
+   {
+    "say": "好在",
+    "library": false,
+    "channels": 12,
+    "own_channels": 3
+   },
+   {
+    "say": "幸好",
+    "library": false,
+    "channels": 19,
+    "own_channels": 6
+   }
+  ]
+ },
+ {
+  "china": "倒霉",
+  "ways": [
+   {
+    "say": "衰",
+    "library": true,
+    "channels": 4,
+    "own_channels": 1
+   }
+  ]
+ },
+ {
+  "china": "做梦",
+  "ways": [
+   {
+    "say": "发梦",
+    "library": true,
+    "channels": 4,
+    "own_channels": 2
+   }
+  ]
+ },
+ {
+  "china": "特产、伴手礼",
+  "ways": [
+   {
+    "say": "手信",
+    "library": true,
+    "channels": 4,
+    "own_channels": 4
+   }
+  ]
+ },
+ {
+  "china": "老朋友",
+  "ways": [
+   {
+    "say": "老友",
+    "library": true,
+    "channels": 3,
+    "own_channels": 2
+   }
+  ]
+ },
+ {
+  "china": "一大堆",
+  "ways": [
+   {
+    "say": "大把",
+    "library": true,
+    "channels": 3,
+    "own_channels": 2
+   },
+   {
+    "say": "很多",
+    "library": false,
+    "channels": 50,
+    "own_channels": 43
+   }
+  ]
+ },
+ {
+  "china": "完蛋",
+  "ways": [
+   {
+    "say": "仆街",
+    "library": true,
+    "channels": 3,
+    "own_channels": 0
+   },
+   {
+    "say": "pokai",
+    "library": false,
+    "channels": 4,
+    "own_channels": 0
+   },
+   {
+    "say": "死定",
+    "library": false,
+    "channels": 3,
+    "own_channels": 0
+   }
+  ]
+ },
+ {
+  "china": "宰客",
+  "ways": [
+   {
+    "say": "potong / 斩",
+    "library": true,
+    "channels": 3,
+    "own_channels": 1
+   }
+  ]
+ },
+ {
+  "china": "放鸽子",
+  "ways": [
+   {
+    "say": "放飞机",
+    "library": true,
+    "channels": 2,
+    "own_channels": 1
+   }
+  ]
+ },
+ {
+  "china": "老是",
+  "ways": [
+   {
+    "say": "成日",
+    "library": true,
+    "channels": 2,
+    "own_channels": 1
+   },
+   {
+    "say": "整天",
+    "library": false,
+    "channels": 22,
+    "own_channels": 11
+   },
+   {
+    "say": "常常",
+    "library": false,
+    "channels": 23,
+    "own_channels": 9
+   },
+   {
+    "say": "一直",
+    "library": false,
+    "channels": 46,
+    "own_channels": 32
+   }
+  ]
+ },
+ {
+  "china": "价格",
+  "ways": [
+   {
+    "say": "价钱",
+    "library": true,
+    "channels": 27,
+    "own_channels": 16
+   }
+  ]
+ },
+ {
+  "china": "林吉特",
+  "ways": [
+   {
+    "say": "马币",
+    "library": true,
+    "channels": 23,
+    "own_channels": 16
+   },
+   {
+    "say": "令吉",
+    "library": true,
+    "channels": 18,
+    "own_channels": 16
+   },
+   {
+    "say": "RM",
+    "library": false,
+    "channels": 38,
+    "own_channels": 35
+   },
+   {
+    "say": "块（钱）",
+    "library": false,
+    "channels": 41,
+    "own_channels": 32
+   }
+  ]
+ },
+ {
+  "china": "账户",
+  "ways": [
+   {
+    "say": "户口",
+    "library": true,
+    "channels": 16,
+    "own_channels": 11
+   },
+   {
+    "say": "account",
+    "library": false,
+    "channels": 8,
+    "own_channels": 4
+   }
+  ]
+ },
+ {
+  "china": "现金",
+  "ways": [
+   {
+    "say": "cash",
+    "library": true,
+    "channels": 11,
+    "own_channels": 6
+   },
+   {
+    "say": "现钱",
+    "library": false,
+    "channels": 5,
+    "own_channels": 0
+   }
+  ]
+ },
+ {
+  "china": "打折",
+  "ways": [
+   {
+    "say": "discount",
+    "library": true,
+    "channels": 10,
+    "own_channels": 6
+   },
+   {
+    "say": "折扣",
+    "library": false,
+    "channels": 20,
+    "own_channels": 13
+   },
+   {
+    "say": "扣",
+    "library": false,
+    "channels": 4,
+    "own_channels": 3
+   }
+  ]
+ },
+ {
+  "china": "免费",
+  "ways": [
+   {
+    "say": "free",
+    "library": true,
+    "channels": 10,
+    "own_channels": 1
+   }
+  ]
+ },
+ {
+  "china": "放高利贷的",
+  "ways": [
+   {
+    "say": "大耳窿",
+    "library": true,
+    "channels": 10,
+    "own_channels": 8
+   },
+   {
+    "say": "阿窿",
+    "library": false,
+    "channels": 5,
+    "own_channels": 3
+   }
+  ]
+ },
+ {
+  "china": "开发商",
+  "ways": [
+   {
+    "say": "发展商",
+    "library": true,
+    "channels": 10,
+    "own_channels": 5
+   }
+  ]
+ },
+ {
+  "china": "百分之",
+  "ways": [
+   {
+    "say": "巴仙",
+    "library": true,
+    "channels": 8,
+    "own_channels": 1
+   }
+  ]
+ },
+ {
+  "china": "骗子",
+  "ways": [
+   {
+    "say": "老千",
+    "library": true,
+    "channels": 7,
+    "own_channels": 4
+   }
+  ]
+ },
+ {
+  "china": "发（东西、钱）",
+  "ways": [
+   {
+    "say": "派",
+    "library": true,
+    "channels": 7,
+    "own_channels": 5
+   },
+   {
+    "say": "分给",
+    "library": false,
+    "channels": 6,
+    "own_channels": 1
+   }
+  ]
+ },
+ {
+  "china": "贷款",
+  "ways": [
+   {
+    "say": "loan",
+    "library": true,
+    "channels": 6,
+    "own_channels": 2
+   }
+  ]
+ },
+ {
+  "china": "收费",
+  "ways": [
+   {
+    "say": "charge",
+    "library": true,
+    "channels": 6,
+    "own_channels": 0
+   }
+  ]
+ },
+ {
+  "china": "分",
+  "ways": [
+   {
+    "say": "仙",
+    "library": true,
+    "channels": 5,
+    "own_channels": 3
+   }
+  ]
+ },
+ {
+  "china": "促销",
+  "ways": [
+   {
+    "say": "promotion",
+    "library": true,
+    "channels": 5,
+    "own_channels": 2
+   }
+  ]
+ },
+ {
+  "china": "移动支付",
+  "ways": [
+   {
+    "say": "e-wallet",
+    "library": true,
+    "channels": 5,
+    "own_channels": 3
+   },
+   {
+    "say": "电子钱包",
+    "library": false,
+    "channels": 3,
+    "own_channels": 2
+   },
+   {
+    "say": "TNG",
+    "library": true,
+    "channels": 10,
+    "own_channels": 7
+   }
+  ]
+ },
+ {
+  "china": "首付",
+  "ways": [
+   {
+    "say": "头期 / 首期",
+    "library": true,
+    "channels": 5,
+    "own_channels": 3
+   }
+  ]
+ },
+ {
+  "china": "取钱",
+  "ways": [
+   {
+    "say": "按钱",
+    "library": true,
+    "channels": 4,
+    "own_channels": 0
+   },
+   {
+    "say": "提款",
+    "library": false,
+    "channels": 5,
+    "own_channels": 2
+   }
+  ]
+ },
+ {
+  "china": "信用卡",
+  "ways": [
+   {
+    "say": "credit card",
+    "library": true,
+    "channels": 4,
+    "own_channels": 2
+   }
+  ]
+ },
+ {
+  "china": "房价",
+  "ways": [
+   {
+    "say": "屋价",
+    "library": true,
+    "channels": 4,
+    "own_channels": 0
+   }
+  ]
+ },
+ {
+  "china": "扫码",
+  "ways": [
+   {
+    "say": "QR",
+    "library": true,
+    "channels": 3,
+    "own_channels": 2
+   },
+   {
+    "say": "scan",
+    "library": false,
+    "channels": 6,
+    "own_channels": 3
+   }
+  ]
+ },
+ {
+  "china": "押金、定金",
+  "ways": [
+   {
+    "say": "deposit",
+    "library": true,
+    "channels": 3,
+    "own_channels": 1
+   },
+   {
+    "say": "订金",
+    "library": false,
+    "channels": 3,
+    "own_channels": 1
+   }
+  ]
+ },
+ {
+  "china": "分期",
+  "ways": [
+   {
+    "say": "installment",
+    "library": true,
+    "channels": 3,
+    "own_channels": 0
+   }
+  ]
+ },
+ {
+  "china": "钱",
+  "ways": [
+   {
+    "say": "lui / duit",
+    "library": true,
+    "channels": 2,
+    "own_channels": 0
+   }
+  ]
+ },
+ {
+  "china": "便宜",
+  "ways": [
+   {
+    "say": "平（便宜）",
+    "library": true,
+    "channels": 2,
+    "own_channels": 1
+   },
+   {
+    "say": "cheap",
+    "library": false,
+    "channels": 3,
+    "own_channels": 1
+   }
+  ]
+ },
+ {
+  "china": "转账",
+  "ways": [
+   {
+    "say": "transfer",
+    "library": true,
+    "channels": 2,
+    "own_channels": 1
+   }
+  ]
+ },
+ {
+  "china": "划算",
+  "ways": [
+   {
+    "say": "抵",
+    "library": true,
+    "channels": 2,
+    "own_channels": 2
+   },
+   {
+    "say": "值得",
+    "library": false,
+    "channels": 42,
+    "own_channels": 31
+   }
+  ]
+ },
+ {
+  "china": "上班",
+  "ways": [
+   {
+    "say": "做工",
+    "library": true,
+    "channels": 24,
+    "own_channels": 11
+   },
+   {
+    "say": "工作",
+    "library": false,
+    "channels": 15,
+    "own_channels": 6
+   }
+  ]
+ },
+ {
+  "china": "工资",
+  "ways": [
+   {
+    "say": "薪水",
+    "library": true,
+    "channels": 19,
+    "own_channels": 14
+   },
+   {
+    "say": "薪资",
+    "library": false,
+    "channels": 12,
+    "own_channels": 6
+   }
+  ]
+ },
+ {
+  "china": "分享",
+  "ways": [
+   {
+    "say": "share",
+    "library": true,
+    "channels": 16,
+    "own_channels": 7
+   }
+  ]
+ },
+ {
+  "china": "办公室",
+  "ways": [
+   {
+    "say": "office",
+    "library": true,
+    "channels": 16,
+    "own_channels": 7
+   }
+  ]
+ },
+ {
+  "china": "套餐（旅行、电话）",
+  "ways": [
+   {
+    "say": "配套",
+    "library": true,
+    "channels": 13,
+    "own_channels": 9
+   },
+   {
+    "say": "package",
+    "library": true,
+    "channels": 2,
+    "own_channels": 0
+   }
+  ]
+ },
+ {
+  "china": "查、核对",
+  "ways": [
+   {
+    "say": "check",
+    "library": true,
+    "channels": 12,
+    "own_channels": 7
+   },
+   {
+    "say": "检查",
+    "library": false,
+    "channels": 20,
+    "own_channels": 11
+   }
+  ]
+ },
+ {
+  "china": "下班",
+  "ways": [
+   {
+    "say": "放工",
+    "library": true,
+    "channels": 10,
+    "own_channels": 3
+   },
+   {
+    "say": "收工",
+    "library": false,
+    "channels": 5,
+    "own_channels": 3
+   }
+  ]
+ },
+ {
+  "china": "中介",
+  "ways": [
+   {
+    "say": "agent",
+    "library": true,
+    "channels": 10,
+    "own_channels": 6
+   },
+   {
+    "say": "经纪",
+    "library": false,
+    "channels": 8,
+    "own_channels": 7
+   },
+   {
+    "say": "代理",
+    "library": false,
+    "channels": 10,
+    "own_channels": 5
+   }
+  ]
+ },
+ {
+  "china": "预算",
+  "ways": [
+   {
+    "say": "budget",
+    "library": true,
+    "channels": 10,
+    "own_channels": 3
+   }
+  ]
+ },
+ {
+  "china": "老板",
+  "ways": [
+   {
+    "say": "boss",
+    "library": true,
+    "channels": 9,
+    "own_channels": 5
+   },
+   {
+    "say": "头家",
+    "library": true,
+    "channels": 2,
+    "own_channels": 1
+   }
+  ]
+ },
+ {
+  "china": "更新",
+  "ways": [
+   {
+    "say": "update",
+    "library": true,
+    "channels": 9,
+    "own_channels": 2
+   }
+  ]
+ },
+ {
+  "china": "搞定",
+  "ways": [
+   {
+    "say": "settle",
+    "library": true,
+    "channels": 9,
+    "own_channels": 4
+   }
+  ]
+ },
+ {
+  "china": "合同",
+  "ways": [
+   {
+    "say": "合约",
+    "library": true,
+    "channels": 9,
+    "own_channels": 4
+   },
+   {
+    "say": "contract",
+    "library": false,
+    "channels": 3,
+    "own_channels": 2
+   }
+  ]
+ },
+ {
+  "china": "点单、下单",
+  "ways": [
+   {
+    "say": "order",
+    "library": true,
+    "channels": 8,
+    "own_channels": 4
+   },
+   {
+    "say": "叫（点菜）",
+    "library": true,
+    "channels": 2,
+    "own_channels": 1
+   },
+   {
+    "say": "点餐",
+    "library": false,
+    "channels": 5,
+    "own_channels": 5
+   }
+  ]
+ },
+ {
+  "china": "年终奖",
+  "ways": [
+   {
+    "say": "bonus",
+    "library": true,
+    "channels": 5,
+    "own_channels": 2
+   },
+   {
+    "say": "花红",
+    "library": true,
+    "channels": 7,
+    "own_channels": 6
+   }
+  ]
+ },
+ {
+  "china": "面试",
+  "ways": [
+   {
+    "say": "interview",
+    "library": true,
+    "channels": 7,
+    "own_channels": 5
+   }
+  ]
+ },
+ {
+  "china": "项目",
+  "ways": [
+   {
+    "say": "project",
+    "library": true,
+    "channels": 7,
+    "own_channels": 4
+   },
+   {
+    "say": "工程",
+    "library": false,
+    "channels": 25,
+    "own_channels": 13
+   }
+  ]
+ },
+ {
+  "china": "确认、肯定",
+  "ways": [
+   {
+    "say": "confirm",
+    "library": true,
+    "channels": 6,
+    "own_channels": 3
+   },
+   {
+    "say": "确定",
+    "library": false,
+    "channels": 26,
+    "own_channels": 13
+   },
+   {
+    "say": "一定",
+    "library": false,
+    "channels": 50,
+    "own_channels": 43
+   }
+  ]
+ },
+ {
+  "china": "经理",
+  "ways": [
+   {
+    "say": "manager",
+    "library": true,
+    "channels": 6,
+    "own_channels": 3
+   }
+  ]
+ },
+ {
+  "china": "发工资",
+  "ways": [
+   {
+    "say": "出粮",
+    "library": true,
+    "channels": 5,
+    "own_channels": 1
+   }
+  ]
+ },
+ {
+  "china": "加班",
+  "ways": [
+   {
+    "say": "OT",
+    "library": true,
+    "channels": 5,
+    "own_channels": 3
+   }
+  ]
+ },
+ {
+  "china": "取消",
+  "ways": [
+   {
+    "say": "cancel",
+    "library": true,
+    "channels": 5,
+    "own_channels": 0
+   }
+  ]
+ },
+ {
+  "china": "客户",
+  "ways": [
+   {
+    "say": "customer",
+    "library": true,
+    "channels": 5,
+    "own_channels": 2
+   },
+   {
+    "say": "顾客",
+    "library": false,
+    "channels": 23,
+    "own_channels": 14
+   },
+   {
+    "say": "客人",
+    "library": false,
+    "channels": 15,
+    "own_channels": 9
+   }
+  ]
+ },
+ {
+  "china": "提成",
+  "ways": [
+   {
+    "say": "commission",
+    "library": true,
+    "channels": 5,
+    "own_channels": 0
+   },
+   {
+    "say": "佣金",
+    "library": false,
+    "channels": 6,
+    "own_channels": 3
+   }
+  ]
+ },
+ {
+  "china": "兼职",
+  "ways": [
+   {
+    "say": "part time",
+    "library": true,
+    "channels": 4,
+    "own_channels": 1
+   }
+  ]
+ },
+ {
+  "china": "预订",
+  "ways": [
+   {
+    "say": "book",
+    "library": true,
+    "channels": 3,
+    "own_channels": 1
+   }
+  ]
+ },
+ {
+  "china": "发、寄",
+  "ways": [
+   {
+    "say": "send",
+    "library": true,
+    "channels": 3,
+    "own_channels": 2
+   }
+  ]
+ },
+ {
+  "china": "样品",
+  "ways": [
+   {
+    "say": "sample",
+    "library": true,
+    "channels": 3,
+    "own_channels": 0
+   }
+  ]
+ },
+ {
+  "china": "目标",
+  "ways": [
+   {
+    "say": "target",
+    "library": true,
+    "channels": 3,
+    "own_channels": 0
+   }
+  ]
+ },
+ {
+  "china": "库存、货",
+  "ways": [
+   {
+    "say": "stock",
+    "library": true,
+    "channels": 3,
+    "own_channels": 0
+   }
+  ]
+ },
+ {
+  "china": "配送",
+  "ways": [
+   {
+    "say": "delivery",
+    "library": true,
+    "channels": 3,
+    "own_channels": 2
+   },
+   {
+    "say": "送货",
+    "library": false,
+    "channels": 5,
+    "own_channels": 3
+   },
+   {
+    "say": "外送",
+    "library": false,
+    "channels": 5,
+    "own_channels": 4
+   },
+   {
+    "say": "送餐",
+    "library": false,
+    "channels": 3,
+    "own_channels": 2
+   }
+  ]
+ },
+ {
+  "china": "表格",
+  "ways": [
+   {
+    "say": "form / borang",
+    "library": true,
+    "channels": 3,
+    "own_channels": 2
+   }
+  ]
+ },
+ {
+  "china": "员工",
+  "ways": [
+   {
+    "say": "staff",
+    "library": true,
+    "channels": 2,
+    "own_channels": 2
+   }
+  ]
+ },
+ {
+  "china": "开会、会议",
+  "ways": [
+   {
+    "say": "meeting",
+    "library": true,
+    "channels": 2,
+    "own_channels": 2
+   }
+  ]
+ },
+ {
+  "china": "发票、账单",
+  "ways": [
+   {
+    "say": "invoice",
+    "library": true,
+    "channels": 2,
+    "own_channels": 1
+   }
+  ]
+ },
+ {
+  "china": "服务",
+  "ways": [
+   {
+    "say": "service（服务）",
+    "library": true,
+    "channels": 2,
+    "own_channels": 0
+   }
+  ]
+ },
+ {
+  "china": "中国没有（椰浆饭）",
+  "ways": [
+   {
+    "say": "椰浆饭",
+    "library": true,
+    "channels": 16,
+    "own_channels": 13
+   },
+   {
+    "say": "nasi lemak",
+    "library": false,
+    "channels": 14,
+    "own_channels": 10
+   }
+  ]
+ },
+ {
+  "china": "中国没有（猫山王）",
+  "ways": [
+   {
+    "say": "猫山王",
+    "library": true,
+    "channels": 13,
+    "own_channels": 10
+   },
+   {
+    "say": "musang king",
+    "library": false,
+    "channels": 3,
+    "own_channels": 0
+   }
+  ]
+ },
+ {
+  "china": "西红柿",
+  "ways": [
+   {
+    "say": "番茄",
+    "library": true,
+    "channels": 13,
+    "own_channels": 7
+   },
+   {
+    "say": "tomato",
+    "library": false,
+    "channels": 7,
+    "own_channels": 5
+   }
+  ]
+ },
+ {
+  "china": "中国没有（叻沙）",
+  "ways": [
+   {
+    "say": "叻沙",
+    "library": true,
+    "channels": 11,
+    "own_channels": 10
+   },
+   {
+    "say": "laksa",
+    "library": false,
+    "channels": 10,
+    "own_channels": 9
+   }
+  ]
+ },
+ {
+  "china": "夜宵",
+  "ways": [
+   {
+    "say": "宵夜",
+    "library": true,
+    "channels": 10,
+    "own_channels": 7
+   }
+  ]
+ },
+ {
+  "china": "咖啡",
+  "ways": [
+   {
+    "say": "kopi",
+    "library": true,
+    "channels": 9,
+    "own_channels": 5
+   },
+   {
+    "say": "coffee",
+    "library": false,
+    "channels": 11,
+    "own_channels": 8
+   }
+  ]
+ },
+ {
+  "china": "沙嗲、马来烤肉串",
+  "ways": [
+   {
+    "say": "沙爹",
+    "library": true,
+    "channels": 9,
+    "own_channels": 8
+   },
+   {
+    "say": "satay",
+    "library": false,
+    "channels": 5,
+    "own_channels": 5
+   }
+  ]
+ },
+ {
+  "china": "咖椰酱",
+  "ways": [
+   {
+    "say": "咖央",
+    "library": true,
+    "channels": 8,
+    "own_channels": 6
+   },
+   {
+    "say": "kaya",
+    "library": false,
+    "channels": 6,
+    "own_channels": 3
+   }
+  ]
+ },
+ {
+  "china": "印度飞饼",
+  "ways": [
+   {
+    "say": "roti canai",
+    "library": true,
+    "channels": 7,
+    "own_channels": 4
+   },
+   {
+    "say": "印度煎饼",
+    "library": false,
+    "channels": 2,
+    "own_channels": 2
+   },
+   {
+    "say": "煎饼",
+    "library": false,
+    "channels": 4,
+    "own_channels": 4
+   },
+   {
+    "say": "roti",
+    "library": false,
+    "channels": 9,
+    "own_channels": 6
+   }
+  ]
+ },
+ {
+  "china": "榴莲",
+  "ways": [
+   {
+    "say": "榴梿",
+    "library": true,
+    "channels": 6,
+    "own_channels": 6
+   }
+  ]
+ },
+ {
+  "china": "盒饭、快餐",
+  "ways": [
+   {
+    "say": "杂饭",
+    "library": true,
+    "channels": 13,
+    "own_channels": 8
+   },
+   {
+    "say": "经济饭",
+    "library": true,
+    "channels": 5,
+    "own_channels": 5
+   },
+   {
+    "say": "菜饭",
+    "library": false,
+    "channels": 9,
+    "own_channels": 5
+   },
+   {
+    "say": "杂菜饭",
+    "library": false,
+    "channels": 6,
+    "own_channels": 2
+   }
+  ]
+ },
+ {
+  "china": "中国没有（煎蕊）",
+  "ways": [
+   {
+    "say": "煎蕊",
+    "library": true,
+    "channels": 5,
+    "own_channels": 4
+   },
+   {
+    "say": "cendol",
+    "library": false,
+    "channels": 3,
+    "own_channels": 2
+   }
+  ]
+ },
+ {
+  "china": "土豆",
+  "ways": [
+   {
+    "say": "马铃薯",
+    "library": true,
+    "channels": 5,
+    "own_channels": 2
+   }
+  ]
+ },
+ {
+  "china": "斑斓、香兰叶",
+  "ways": [
+   {
+    "say": "班兰 / 斑斓",
+    "library": true,
+    "channels": 5,
+    "own_channels": 4
+   },
+   {
+    "say": "pandan",
+    "library": false,
+    "channels": 5,
+    "own_channels": 2
+   }
+  ]
+ },
+ {
+  "china": "鱿鱼",
+  "ways": [
+   {
+    "say": "苏东",
+    "library": true,
+    "channels": 5,
+    "own_channels": 4
+   },
+   {
+    "say": "sotong",
+    "library": false,
+    "channels": 3,
+    "own_channels": 2
+   }
+  ]
+ },
+ {
+  "china": "清真",
+  "ways": [
+   {
+    "say": "halal",
+    "library": true,
+    "channels": 5,
+    "own_channels": 0
+   }
+  ]
+ },
+ {
+  "china": "豆腐脑",
+  "ways": [
+   {
+    "say": "豆腐花",
+    "library": true,
+    "channels": 5,
+    "own_channels": 4
+   },
+   {
+    "say": "豆花",
+    "library": false,
+    "channels": 5,
+    "own_channels": 3
+   }
+  ]
+ },
+ {
+  "china": "辣椒酱",
+  "ways": [
+   {
+    "say": "参巴",
+    "library": true,
+    "channels": 4,
+    "own_channels": 4
+   },
+   {
+    "say": "辣椒",
+    "library": false,
+    "channels": 16,
+    "own_channels": 12
+   }
+  ]
+ },
+ {
+  "china": "冰淇淋",
+  "ways": [
+   {
+    "say": "雪糕",
+    "library": true,
+    "channels": 4,
+    "own_channels": 4
+   },
+   {
+    "say": "ice cream",
+    "library": false,
+    "channels": 5,
+    "own_channels": 1
+   }
+  ]
+ },
+ {
+  "china": "勺子",
+  "ways": [
+   {
+    "say": "汤匙",
+    "library": true,
+    "channels": 4,
+    "own_channels": 1
+   }
+  ]
+ },
+ {
+  "china": "吸管",
+  "ways": [
+   {
+    "say": "水草（吸管）",
+    "library": true,
+    "channels": 4,
+    "own_channels": 1
+   }
+  ]
+ },
+ {
+  "china": "奶茶",
+  "ways": [
+   {
+    "say": "拉茶",
+    "library": true,
+    "channels": 3,
+    "own_channels": 2
+   },
+   {
+    "say": "teh tarik",
+    "library": false,
+    "channels": 4,
+    "own_channels": 3
+   }
+  ]
+ },
+ {
+  "china": "小鱼干",
+  "ways": [
+   {
+    "say": "江鱼仔",
+    "library": true,
+    "channels": 3,
+    "own_channels": 1
+   },
+   {
+    "say": "江鱼",
+    "library": false,
+    "channels": 3,
+    "own_channels": 1
+   }
+  ]
+ },
+ {
+  "china": "方便面",
+  "ways": [
+   {
+    "say": "快熟面",
+    "library": true,
+    "channels": 3,
+    "own_channels": 2
+   },
+   {
+    "say": "Maggi",
+    "library": false,
+    "channels": 2,
+    "own_channels": 2
+   },
+   {
+    "say": "泡面",
+    "library": false,
+    "channels": 6,
+    "own_channels": 2
+   }
+  ]
+ },
+ {
+  "china": "火锅",
+  "ways": [
+   {
+    "say": "steamboat",
+    "library": true,
+    "channels": 3,
+    "own_channels": 2
+   }
+  ]
+ },
+ {
+  "china": "花甲、蛤蜊",
+  "ways": [
+   {
+    "say": "啦啦",
+    "library": true,
+    "channels": 3,
+    "own_channels": 3
+   }
+  ]
+ },
+ {
+  "china": "虾酱",
+  "ways": [
+   {
+    "say": "峇拉煎",
+    "library": true,
+    "channels": 2,
+    "own_channels": 0
+   }
+  ]
+ },
+ {
+  "china": "甜品",
+  "ways": [
+   {
+    "say": "糖水",
+    "library": true,
+    "channels": 2,
+    "own_channels": 2
+   },
+   {
+    "say": "甜点",
+    "library": false,
+    "channels": 7,
+    "own_channels": 5
+   }
+  ]
+ },
+ {
+  "china": "串串香",
+  "ways": [
+   {
+    "say": "碌碌",
+    "library": true,
+    "channels": 2,
+    "own_channels": 1
+   }
+  ]
+ },
+ {
+  "china": "爷爷、姥爷",
+  "ways": [
+   {
+    "say": "阿公",
+    "library": true,
+    "channels": 16,
+    "own_channels": 7
+   },
+   {
+    "say": "公公",
+    "library": false,
+    "channels": 9,
+    "own_channels": 1
+   }
+  ]
+ },
+ {
+  "china": "奶奶、姥姥",
+  "ways": [
+   {
+    "say": "阿嫲",
+    "library": true,
+    "channels": 14,
+    "own_channels": 11
+   },
+   {
+    "say": "婆婆",
+    "library": false,
+    "channels": 16,
+    "own_channels": 4
+   },
+   {
+    "say": "外婆",
+    "library": false,
+    "channels": 10,
+    "own_channels": 6
+   },
+   {
+    "say": "阿嬷",
+    "library": false,
+    "channels": 13,
+    "own_channels": 10
+   }
+  ]
+ },
+ {
+  "china": "随便",
+  "ways": [
+   {
+    "say": "cincai",
+    "library": true,
+    "channels": 6,
+    "own_channels": 0
+   }
+  ]
+ },
+ {
+  "china": "发财",
+  "ways": [
+   {
+    "say": "huat",
+    "library": true,
+    "channels": 8,
+    "own_channels": 2
+   },
+   {
+    "say": "发达",
+    "library": false,
+    "channels": 11,
+    "own_channels": 4
+   }
+  ]
+ },
+ {
+  "china": "烦死了、窝火",
+  "ways": [
+   {
+    "say": "pekcek",
+    "library": true,
+    "channels": 5,
+    "own_channels": 0
+   },
+   {
+    "say": "很烦",
+    "library": false,
+    "channels": 11,
+    "own_channels": 2
+   }
+  ]
+ },
+ {
+  "china": "没劲、无聊",
+  "ways": [
+   {
+    "say": "sian",
+    "library": true,
+    "channels": 3,
+    "own_channels": 0
+   }
+  ]
+ },
+ {
+  "china": "高大上",
+  "ways": [
+   {
+    "say": "atas",
+    "library": true,
+    "channels": 3,
+    "own_channels": 0
+   },
+   {
+    "say": "高级",
+    "library": false,
+    "channels": 30,
+    "own_channels": 21
+   },
+   {
+    "say": "高档",
+    "library": false,
+    "channels": 7,
+    "own_channels": 5
+   }
+  ]
+ },
+ {
+  "china": "多管闲事",
+  "ways": [
+   {
+    "say": "kaypoh",
+    "library": true,
+    "channels": 2,
+    "own_channels": 1
+   },
+   {
+    "say": "八卦",
+    "library": false,
+    "channels": 8,
+    "own_channels": 5
+   }
+  ]
+ },
+ {
+  "china": "老外",
+  "ways": [
+   {
+    "say": "ang moh",
+    "library": true,
+    "channels": 2,
+    "own_channels": 1
+   },
+   {
+    "say": "外国人",
+    "library": false,
+    "channels": 17,
+    "own_channels": 10
+   },
+   {
+    "say": "洋人",
+    "library": false,
+    "channels": 3,
+    "own_channels": 0
+   }
+  ]
+ },
+ {
+  "china": "土包子",
+  "ways": [
+   {
+    "say": "suaku",
+    "library": true,
+    "channels": 2,
+    "own_channels": 0
+   }
+  ]
+ },
+ {
+  "china": "行、可以",
+  "ways": [
+   {
+    "say": "boleh",
+    "library": true,
+    "channels": 5,
+    "own_channels": 0
+   },
+   {
+    "say": "can",
+    "library": false,
+    "channels": 3,
+    "own_channels": 0
+   }
+  ]
+ },
+ {
+  "china": "闭嘴、安静",
+  "ways": [
+   {
+    "say": "diam",
+    "library": true,
+    "channels": 5,
+    "own_channels": 2
+   },
+   {
+    "say": "不要吵",
+    "library": false,
+    "channels": 3,
+    "own_channels": 1
+   }
+  ]
+ },
+ {
+  "china": "全部",
+  "ways": [
+   {
+    "say": "semua",
+    "library": true,
+    "channels": 4,
+    "own_channels": 0
+   }
+  ]
+ },
+ {
+  "china": "糕点",
+  "ways": [
+   {
+    "say": "kuih",
+    "library": true,
+    "channels": 4,
+    "own_channels": 3
+   },
+   {
+    "say": "娘惹糕",
+    "library": false,
+    "channels": 2,
+    "own_channels": 2
+   }
+  ]
+ },
+ {
+  "china": "甩卖、拍卖",
+  "ways": [
+   {
+    "say": "lelong",
+    "library": true,
+    "channels": 4,
+    "own_channels": 0
+   }
+  ]
+ },
+ {
+  "china": "捣乱",
+  "ways": [
+   {
+    "say": "kacau",
+    "library": true,
+    "channels": 3,
+    "own_channels": 0
+   },
+   {
+    "say": "捣蛋",
+    "library": false,
+    "channels": 3,
+    "own_channels": 1
+   },
+   {
+    "say": "搞破坏",
+    "library": false,
+    "channels": 3,
+    "own_channels": 1
+   },
+   {
+    "say": "搅局",
+    "library": false,
+    "channels": 2,
+    "own_channels": 2
+   }
+  ]
+ },
+ {
+  "china": "下水道、水沟",
+  "ways": [
+   {
+    "say": "longkang / 龙沟",
+    "library": true,
+    "channels": 3,
+    "own_channels": 2
+   },
+   {
+    "say": "沟渠",
+    "library": false,
+    "channels": 3,
+    "own_channels": 2
+   }
+  ]
+ },
+ {
+  "china": "不行",
+  "ways": [
+   {
+    "say": "tak boleh",
+    "library": true,
+    "channels": 2,
+    "own_channels": 0
+   },
+   {
+    "say": "不可以",
+    "library": false,
+    "channels": 35,
+    "own_channels": 22
+   },
+   {
+    "say": "不能",
+    "library": false,
+    "channels": 43,
+    "own_channels": 36
+   }
+  ]
+ },
+ {
+  "china": "哪儿",
+  "ways": [
+   {
+    "say": "哪里",
+    "library": false,
+    "channels": 46,
+    "own_channels": 32
+   },
+   {
+    "say": "哪边",
+    "library": false,
+    "channels": 3,
+    "own_channels": 2
+   },
+   {
+    "say": "mana",
+    "library": true,
+    "channels": 2,
+    "own_channels": 0
+   }
+  ]
+ },
+ {
+  "china": "什么",
+  "ways": [
+   {
+    "say": "apa",
+    "library": true,
+    "channels": 2,
+    "own_channels": 0
+   }
+  ]
+ },
+ {
+  "china": "那个",
+  "ways": [
+   {
+    "say": "tu（那个）",
+    "library": true,
+    "channels": 2,
+    "own_channels": 0
+   }
+  ]
+ },
+ {
+  "china": "什么时候",
+  "ways": [
+   {
+    "say": "几时",
+    "library": true,
+    "channels": 28,
+    "own_channels": 7
+   }
+  ]
+ },
+ {
+  "china": "待会儿",
+  "ways": [
+   {
+    "say": "等下",
+    "library": true,
+    "channels": 25,
+    "own_channels": 11
+   },
+   {
+    "say": "等一下",
+    "library": false,
+    "channels": 23,
+    "own_channels": 22
+   },
+   {
+    "say": "待会",
+    "library": false,
+    "channels": 3,
+    "own_channels": 2
+   }
+  ]
+ },
+ {
+  "china": "怎么",
+  "ways": [
+   {
+    "say": "怎样（代替「怎么」）",
+    "library": true,
+    "channels": 24,
+    "own_channels": 21
+   }
+  ]
+ },
+ {
+  "china": "为什么、干嘛",
+  "ways": [
+   {
+    "say": "做么",
+    "library": true,
+    "channels": 21,
+    "own_channels": 3
+   },
+   {
+    "say": "做什么",
+    "library": false,
+    "channels": 31,
+    "own_channels": 22
+   }
+  ]
+ },
+ {
+  "china": "不知道",
+  "ways": [
+   {
+    "say": "不懂（不知道）",
+    "library": true,
+    "channels": 34,
+    "own_channels": 13
+   },
+   {
+    "say": "鬼懂",
+    "library": true,
+    "channels": 5,
+    "own_channels": 1
+   }
+  ]
+ },
+ {
+  "china": "挺、很",
+  "ways": [
+   {
+    "say": "蛮",
+    "library": true,
+    "channels": 35,
+    "own_channels": 18
+   },
+   {
+    "say": "几（挺）",
+    "library": true,
+    "channels": 3,
+    "own_channels": 0
+   }
+  ]
+ },
+ {
+  "china": "之后、然后",
+  "ways": [
+   {
+    "say": "过后",
+    "library": true,
+    "channels": 36,
+    "own_channels": 28
+   },
+   {
+    "say": "接下来",
+    "library": false,
+    "channels": 31,
+    "own_channels": 21
+   }
+  ]
+ },
+ {
+  "china": "说实话",
+  "ways": [
+   {
+    "say": "老实讲",
+    "library": true,
+    "channels": 6,
+    "own_channels": 2
+   },
+   {
+    "say": "讲真的",
+    "library": true,
+    "channels": 20,
+    "own_channels": 10
+   },
+   {
+    "say": "说真的",
+    "library": false,
+    "channels": 20,
+    "own_channels": 4
+   },
+   {
+    "say": "坦白讲",
+    "library": false,
+    "channels": 3,
+    "own_channels": 1
+   }
+  ]
+ },
+ {
+  "china": "一次性、一口气",
+  "ways": [
+   {
+    "say": "一次过",
+    "library": true,
+    "channels": 21,
+    "own_channels": 12
+   }
+  ]
+ },
+ {
+  "china": "一会儿",
+  "ways": [
+   {
+    "say": "一下下",
+    "library": true,
+    "channels": 8,
+    "own_channels": 3
+   },
+   {
+    "say": "一阵子",
+    "library": false,
+    "channels": 7,
+    "own_channels": 0
+   },
+   {
+    "say": "一下",
+    "library": false,
+    "channels": 24,
+    "own_channels": 22
+   }
+  ]
+ },
+ {
+  "china": "听说",
+  "ways": [
+   {
+    "say": "听讲",
+    "library": true,
+    "channels": 8,
+    "own_channels": 4
+   }
+  ]
+ },
+ {
+  "china": "多少",
+  "ways": [
+   {
+    "say": "几多",
+    "library": true,
+    "channels": 4,
+    "own_channels": 2
+   }
+  ]
+ },
+ {
+  "china": "被",
+  "ways": [
+   {
+    "say": "给（代替「被」）",
+    "library": true,
+    "channels": 5,
+    "own_channels": 0
+   }
+  ]
+ },
+ {
+  "china": "真够",
+  "ways": [
+   {
+    "say": "有够",
+    "library": true,
+    "channels": 7,
+    "own_channels": 3
+   },
+   {
+    "say": "真的很",
+    "library": false,
+    "channels": 40,
+    "own_channels": 28
+   }
+  ]
+ },
+ {
+  "china": "说话",
+  "ways": [
+   {
+    "say": "讲话",
+    "library": true,
+    "channels": 36,
+    "own_channels": 14
+   }
+  ]
+ }
+]

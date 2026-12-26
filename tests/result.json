@@ -1,0 +1,158 @@
+{
+ "date": "2026-12-26",
+ "how": "A new AI agent that saw only the skill rewrote each script. A different agent judged it. No human has checked these.",
+ "scripts": [
+  {
+   "no": 1,
+   "pass": true,
+   "reason": "",
+   "first_try": true
+  },
+  {
+   "no": 2,
+   "pass": true,
+   "reason": "",
+   "first_try": true
+  },
+  {
+   "no": 3,
+   "pass": true,
+   "reason": "",
+   "first_try": true
+  },
+  {
+   "no": 4,
+   "pass": true,
+   "reason": "",
+   "first_try": true
+  },
+  {
+   "no": 5,
+   "pass": true,
+   "reason": "",
+   "first_try": true
+  },
+  {
+   "no": 6,
+   "pass": true,
+   "reason": "",
+   "first_try": true
+  },
+  {
+   "no": 7,
+   "pass": true,
+   "reason": "",
+   "first_try": true
+  },
+  {
+   "no": 8,
+   "pass": true,
+   "reason": "",
+   "first_try": true
+  },
+  {
+   "no": 9,
+   "pass": true,
+   "reason": "",
+   "first_try": true
+  },
+  {
+   "no": 10,
+   "pass": true,
+   "reason": "",
+   "first_try": true
+  },
+  {
+   "no": 11,
+   "pass": true,
+   "reason": "",
+   "first_try": true
+  },
+  {
+   "no": 12,
+   "pass": true,
+   "reason": "",
+   "first_try": true
+  },
+  {
+   "no": 13,
+   "pass": true,
+   "reason": "",
+   "first_try": true
+  },
+  {
+   "no": 14,
+   "pass": true,
+   "reason": "",
+   "first_try": false,
+   "first_try_reason": "「前 100 名办卡的朋友，月卡只要 88，原价 168。」 办卡 and 月卡 are mainland gym sales words, left as they were and not flagged to the user, so the main selling line still sounds like a mainland ad.",
+   "note": "failed first, the rule was fixed, a new agent rewrote it and a new checker judged it again"
+  },
+  {
+   "no": 15,
+   "pass": true,
+   "reason": "",
+   "first_try": true
+  },
+  {
+   "no": 16,
+   "pass": true,
+   "reason": "",
+   "first_try": true
+  },
+  {
+   "no": 17,
+   "pass": true,
+   "reason": "",
+   "first_try": true
+  },
+  {
+   "no": 18,
+   "pass": true,
+   "reason": "",
+   "first_try": true
+  },
+  {
+   "no": 19,
+   "pass": true,
+   "reason": "",
+   "first_try": true
+  },
+  {
+   "no": 20,
+   "pass": true,
+   "reason": "",
+   "first_try": true
+  },
+  {
+   "no": 21,
+   "pass": true,
+   "reason": "",
+   "first_try": true
+  },
+  {
+   "no": 22,
+   "pass": true,
+   "reason": "",
+   "first_try": true
+  },
+  {
+   "no": 23,
+   "pass": true,
+   "reason": "",
+   "first_try": true
+  },
+  {
+   "no": 24,
+   "pass": true,
+   "reason": "",
+   "first_try": true
+  },
+  {
+   "no": 25,
+   "pass": true,
+   "reason": "",
+   "first_try": true
+  }
+ ]
+}

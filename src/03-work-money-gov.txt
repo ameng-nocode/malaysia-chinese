@@ -1,0 +1,158 @@
+工作 | 做工 | 做工(?!精|程|艺|业|很细) | 上班、工作 | work | 上班 | Cantonese, Hokkien | daily | all | 他在新加坡做工。
+工作 | 放工 | 放工(?!作) | 下班 | get off work | 下班 | Cantonese | daily | all | 放工一起去吃饭。
+工作 | 出粮 | 出粮|出薪水 | 发工资 | payday | 发工资 | Cantonese | daily | all | 月尾才出粮。
+工作 | 薪水 | 薪水 | 工资 | salary | 工资 | South | daily | all | 薪水追不上物价。
+工作 | gaji | \bgaji\b | 薪水 | salary | 工资 | Malay | casual | all | Gaji 还没有进，先忍一下。
+工作 | 人工 | 人工(?:高|低|多少|很|贵|又|钱|几|酱|这样|那么|起|少)|出人工|起人工|加人工 | 工资；也指请人的成本 | wages; labour cost | 工资 | Cantonese | daily | central | 现在人工很贵，请不到人。
+工作 | 花红 | 花红 | 年终奖金 | bonus | 年终奖 | Cantonese | daily | all | 今年花红两个月。
+工作 | 起薪水 | 起薪水|加薪水|起人工 | 加工资 | get a raise | 涨工资 | Local | daily | all | 三年没有起薪水了。
+工作 | OT | \bot\b | 加班 | overtime | 加班 | English | daily | all | 这个礼拜天天 OT。
+工作 | MC | \bmc\b(?=[一两三]天|单|纸|咯|啦|假)|(?:拿|请|放|出|开|没有) ?mc\b | 医生开的病假单 | medical certificate | 病假条 | English | daily | all | 他昨天拿 MC。
+工作 | 拿假 | 拿假(?!期)|拿 ?(?:annual ?)?leave|拿了?[一二两三四五六七]天假 | 请假 | take leave | 请假 | Local | daily | all | 过年前拿假，机票比较便宜。
+工作 | boss | \bboss\b | 老板；也用来叫陌生的男生 | boss; friendly address | 老板 | English | casual | all | Boss，一杯 kopi。
+工作 | 头家 | 头家|\btowkay\b|\btauke\b | 老板 | boss, owner | 老板 | Hokkien | old | all | 头家今天心情很好。
+工作 | 打工仔 | 打工仔|打工一族 | 上班的人 | employee | 打工人 | Cantonese | daily | all | 打工仔最怕星期一。
+工作 | staff | \bstaffs?\b | 员工 | staff | 员工 | English | daily | all | 我们请多两个 staff。
+工作 | colleague | \bcolleagues?\b | 同事 | colleague | 同事 | English | daily | all | 跟 colleague 去吃午餐。
+工作 | interview | \binterviews?\b | 面试；采访 | interview | 面试, 采访 | English | daily | all | 明天去 interview。
+工作 | 见工 | 见工 | 去面试 | go for a job interview | 面试 | Cantonese | daily | all | 见工要早到。
+工作 | resign | \bresign(?:ed)?\b | 辞职 | resign | 离职 | English | daily | all | 他上个月 resign 了。
+工作 | 吃蛇 | (?<!贪)吃蛇|\bcurl?i tulang\b | 上班偷懒 | skive off | 摸鱼 | Cantonese | casual | all | 老板不在就吃蛇。
+工作 | 外劳 | 外劳 | 外籍工人（正式场合讲外籍员工或客工比较有礼貌） | foreign workers | 外籍劳工 | South | daily | all | 工厂请了很多外劳。
+工作 | meeting | \bmeetings?\b | 开会 | meeting | 开会, 会议 | English | daily | all | 早上有 meeting。
+工作 | deadline | \bdeadlines?\b | 截止日期 | deadline | 截止日期 | English | daily | all | Deadline 是礼拜五。
+工作 | follow up | \bfollow ?-?up\b | 继续跟进 | follow up | 跟进 | English | daily | all | 这个 case 你 follow up 一下。
+工作 | update | \bupdates?d?\b | 告诉最新情况；更新 | update | 更新, 同步 | English | daily | all | 有消息 update 我。
+工作 | confirm | \bconfirm(?:ed)?\b | 确定；一定 | confirm; for sure | 确认, 肯定 | English | daily | all | 他 confirm 不来的。
+工作 | cancel | \bcancel(?:led)?\b | 取消 | cancel | 取消 | English | daily | all | 他们临时 cancel。
+工作 | settle | \bsettled?\b | 处理好 | get it done | 搞定 | English | daily | all | 这个我来 settle。
+工作 | check | (?<!pek )(?<!pe )\bcheck(?:ing)?\b(?! ?in) | 检查，查一下 | check | 查, 核对 | English | daily | all | 你 check 一下账。
+工作 | book | \bbook(?:ing|ed)?\b(?=了|到|位|酒店|机票|房|票|不到|定|好)|(?:先|要|去|可以|没|再|帮我|帮你|怎么) ?book(?:ing|ed)?\b | 预订 | book, reserve | 预订 | English | daily | all | 我 book 了八点的位。
+工作 | order | \border(?:s|ed|ing)?\b | 点餐；下单 | order | 点单, 下单 | English | daily | all | 你们 order 了没有？
+工作 | print | \bprint\b | 打印 | print | 打印 | English | daily | all | 帮我 print 两张。
+工作 | photostat | \bphotosta(?:t|te)\b|\bfotostat\b|影印 | 复印 | photocopy | 复印 | English | daily | all | IC 要 photostat 两份。
+工作 | send | \bsend\b | 发送；送货 | send | 发, 寄 | English | daily | all | 你 send 给我看。
+工作 | share | \bshared?\b | 分享；一起分 | share | 分享, 拼 | English | daily | all | 大家帮忙 share 出去。
+工作 | sample | \bsamples?\b | 样品 | sample | 样品 | English | daily | all | 先拿 sample 给你看。
+工作 | supplier | \bsuppliers?\b | 供应商 | supplier | 供应商 | English | daily | all | Supplier 又起价。
+工作 | customer | \bcustomers?\b | 顾客 | customer | 客户 | English | daily | all | 有 customer 等了很久。
+工作 | quotation | \bquotations?\b|\bquote\b | 报价单 | quotation | 报价单 | English | daily | all | 先给 quotation 才做。
+工作 | invoice | \binvoices?\b|\binvois\b | 账单，发票 | invoice | 发票, 账单 | English | daily | all | 做完才开 invoice。
+工作 | target | \btarget\b | 目标 | target | 目标 | English | daily | all | 这个月 target 还差两万。
+工作 | commission | \bcomm(?:ission)?s?\b|\bkomisen\b | 佣金 | commission | 提成 | English | daily | all | 卖一架车有多少 commission？
+工作 | part time | \bpart-? ?time(?:r)?\b | 兼职 | part time | 兼职 | English | daily | all | 他读书的时候做 part time。
+工作 | freelance | \bfreelanc(?:e|er|ing)\b | 自由职业 | freelance | 自由职业 | English | daily | all | 现在很多人做 freelance。
+工作 | sales（做 sales） | \bsales\b | 做销售；生意额 | salesperson; sales | 销售 | English | daily | all | 他以前做 sales。
+工作 | agent | \bagents?\b | 中介 | agent | 中介, 保险代理人 | English | daily | all | 找 agent 带你看屋。
+工作 | supervisor | \bsupervisors?\b | 主管 | supervisor | 主管 | English | daily | all | Supervisor 在盯着。
+工作 | manager | \bmanagers?\b | 经理 | manager | 经理 | English | daily | all | 找你们 manager 出来。
+工作 | HR | (?<![0-9个] )(?<![0-9个])\bhr\b(?! ?-? ?v\b) | 人事部 | human resources | 人事 | English | daily | all | 去问 HR 有几天假。
+工作 | office | \boffice\b | 办公室 | office | 办公室 | English | daily | all | 我还在 office。
+工作 | training | \btraining\b | 培训 | training | 培训 | English | daily | all | 新 staff 有三天 training。
+工作 | project | \bprojects?\b | 项目 | project | 项目 | English | daily | all | 这个 project 做了半年。
+工作 | budget | \bbudget\b | 预算 | budget | 预算 | English | daily | all | 你的 budget 多少？
+工作 | package | \bpackages?\b|\bpakej\b | 配套 | package | 套餐 | English | daily | all | 旅行 package 有包早餐。
+工作 | 配套 | 配套(?!设施|政策|措施) | 套餐，优惠组合 | package deal | 套餐 | Local | daily | all | 这个电话配套一个月三十块。
+工作 | service（服务） | \bservice\b(?=很|好|差|不|真|的|也|都|，) | 服务 | service | 服务 | English | daily | all | 那间餐厅 service 很好。
+工作 | stock | (?<!can )\bstocks?\b(?! ?photo) | 存货 | stock | 库存, 货 | English | daily | all | 没有 stock 了，下个礼拜到。
+工作 | delivery | \bdeliver(?:y|ed)?\b | 送货 | delivery | 配送 | English | daily | all | 有 delivery 吗？
+工作 | intern | \bintern(?:ship)?s?\b | 实习 | intern | 实习 | English | daily | all | 公司请了两个 intern。
+工作 | 合约 | 合约 | 合同 | contract | 合同 | South | daily | all | 合约签两年。
+工作 | chop（盖章） | \bchop\b(?= ?(?:了|名|章|在|passport))|(?:盖|要|公司) ?chop\b | 盖章 | company stamp | 盖章 | Malay, English | daily | all | 这张 form 要公司 chop。
+工作 | form / borang | \bborang\b|填 ?form|\bforms?\b(?=[\u4e00-\u9fff]) | 表格 | form | 表格 | English, Malay | daily | all | 先填 form 才拿号码。
+工作 | 开档 / 收档 | 开档|收档 | 开店、关店 | open or close the stall | 出摊, 收摊 | Cantonese | daily | all | 他们下午两点就收档。
+工作 | 小贩 | 小贩|\bhawkers?\b | 摆摊卖吃的人 | hawker | 摊贩 | South | daily | all | 做小贩真的很辛苦。
+工作 | 顶手 | 顶手|顶让|\btake ?over\b | 接手别人的店 | take over a shop | 转让 | Cantonese | daily | all | 那间店要顶手。
+钱 | 令吉 | 令吉|\bringgit\b | 马来西亚的钱 | ringgit | 林吉特 | Malay | formal | all | 票价三十令吉。
+钱 | 马币 | 马币 | 马来西亚的钱 | Malaysian ringgit | 林吉特 | Local | daily | all | 一百新币换三百多马币。
+钱 | 仙 | (?:[0-9一两二三四五六九十几]|个)仙(?!女|人|境|井)|\bsen\b | 分 | sen, cent | 分 | English | daily | all | 起了二十仙。
+钱 | 角 | (?:块|令吉)[一二三四五六七八九]角(?!战)|[一两二三五六八九]角(?:钱|半)|[1-9]0 ?角(?!形|度|落|色|战) | 毛 | ten sen | 毛 | Hokkien | daily | all | 加蛋一块五角。
+钱 | 巴仙 | (?<!沙)巴仙 | 百分之 | per cent | 百分之 | English | daily | all | 折扣二十巴仙。
+钱 | 十千 | (?:十|二十|三十|四十|五十|六十|八十|几十|百)千(?!万|米|克|瓦|卡)|(?<![0-9.,])[1-9][0-9]{1,2} ?千(?!万|米|克|瓦|卡|元) | 大数目用「千」来数：一万讲「十千」，十五万讲「150千」 | ten thousand as 'ten thousands' | 一万, 十五万 | English | daily | all | 这架车要八十千。
+钱 | k（千） | \b[0-9.]+k\b | 一千 | thousand (k) | 千 | English | daily | all | 一个月 3k 够用吗？
+钱 | lui / duit | \blui\b|镭|\bduit\b | 钱 | money | 钱 | Malay | casual | all | 没有 lui 就在家吃。
+钱 | 起价 | (?:又|要|会|再|大|都|全面|准备|在|东西|油|等下|没有|不)起价(?!格)|起价(?=了|咯|啦|潮)|起到(?=很贵|这样|酱|这么贵) | 涨价 | price increase | 涨价 | Cantonese | daily | all | 鸡蛋又起价了。
+钱 | discount | \bdiscounts?\b|\bdisc\b | 折扣 | discount | 打折 | English | daily | all | 可以给一点 discount 吗？
+钱 | offer | \boffer(?:s|ing)?\b | 优惠；给出条件 | offer | 优惠, 开价 | English | daily | all | 这几天有 offer。
+钱 | promotion | \bpromo(?:tion)?s?\b | 促销 | promotion | 促销 | English | daily | all | 双十二有 promotion。
+钱 | worth it | (?:很|不|真的|超|蛮|最|够|几|太|更) ?worth\b|\bworth it\b | 值得 | worth it | 划算 | English | casual | all | 这个价钱很 worth it。
+钱 | 平（便宜） | (?:很|几|比较|好|真的|更|够|超)平(?=[，,。！!？? ]|$|啊|咯|啦|哦|过)|平过(?=外|别|其|网|超)|平靓正 | 便宜 | cheap | 便宜 | Cantonese | daily | central | 巴刹买比较平。
+钱 | belanja | \bbelanja\b | 请客 | treat someone | 请客 | Malay | casual | all | 今天我 belanja。
+钱 | 户口 | 户口(?!本|簿|调|登)|\bakaun\b|\baccount\b | 银行账户，不是中国的户籍 | bank account | 账户 | Cantonese | daily | all | 钱进了你的户口。
+钱 | 过钱 | (?<!赚)(?<!验)过钱(?=给|去|到|来)|(?:先|要|直接|可以|帮我)过钱 | 转账 | transfer money | 转账 | Cantonese | daily | all | 我等下过钱给你。
+钱 | transfer | \btransfer(?:red)?\b(?! ?wise) | 转账；调职 | transfer | 转账 | English | daily | all | 我 transfer 给你了。
+钱 | 按钱 | 按钱 | 去 ATM 拿钱 | withdraw cash | 取钱 | Cantonese | daily | all | 等我一下，我去按钱。
+钱 | TNG | \btng\b|touch ?(?:'?n'?|and|&)? ?go | 马来西亚最多人用的电子钱包 | Touch 'n Go e-wallet | 无（马来西亚的电子钱包，像支付宝） | Local | daily | all | 可以用 TNG 还吗？
+钱 | e-wallet | \be-? ?wallets?\b|电子钱包 | 手机付款 | e-wallet | 移动支付 | English | daily | all | 现在小贩也收 e-wallet。
+钱 | QR | \bqr\b | 扫码付款 | QR pay | 扫码 | English | daily | all | 有没有 QR？
+钱 | cash | \bcash\b(?! ?(?:back|trust|reward|out|converter)) | 现金 | cash | 现金 | English | daily | all | 他们只收 cash。
+钱 | free | \bfree\b | 免费；有空 | free | 免费, 有空 | English | daily | all | 买一 free 一。
+钱 | 供（车、屋） | (?<![提])供(?:车|屋|房|到|款|期|不起|完|多少|楼|九|三十)|月供|每个月供|还要供 | 每月还贷款 | pay monthly instalments | 还贷 | Cantonese | daily | all | 这架车还要供七年。
+钱 | loan | \bloans?\b | 贷款 | loan | 贷款 | English | daily | all | Loan 批了没有？
+钱 | 头期 / 首期 | 头期|首期 | 首付 | down payment | 首付 | English | daily | all | 头期要十巴仙。
+钱 | deposit | \bdeposits?\b|抵押金|按柜金 | 押金；订金 | deposit | 押金, 定金 | English | daily | all | 租屋要两个月 deposit。
+钱 | installment | \binst?all?ments?\b|\bansuran\b | 分期付款 | instalment | 分期 | English | daily | all | 可以 installment 十二个月。
+钱 | credit card | \bcredit ?cards?\b|\bdebit ?cards?\b | 信用卡 | credit card | 信用卡 | English | daily | all | 还 credit card 有加钱吗？
+钱 | cash back | \bcash ?back\b|现金回扣 | 刷卡后退回一点钱 | cash back | 返现 | English | daily | all | 这张卡 cash back 五巴仙。
+钱 | charge | \bcharge(?:s|d)?\b | 收费；充电 | charge | 收费, 充电 | English | daily | all | 他们 charge 你多少？
+钱 | deal | \bdeals?\b | 优惠；谈条件 | deal | 谈, 优惠 | English | daily | all | 你跟银行 deal 看。
+钱 | 大耳窿 | 大耳窿|阿窿|\bah ?long\b | 放高利贷的人 | loan shark | 放高利贷的 | Cantonese | daily | all | 千万不要跟大耳窿借钱。
+钱 | 老千 | 老千 | 骗子 | con man | 骗子 | Cantonese | daily | all | 遇到老千，三千块没了。
+钱 | scam | \bscam(?:mer|med|s)?\b | 诈骗 | scam | 诈骗 | English | daily | all | 这种 call 一定是 scammer。
+钱 | 找吃 | 找吃|赚吃|\bcari ?makan\b|揾食 | 讨生活；也讲到处找好吃的 | earn a living; hunt for food | 讨生活 | Hokkien, Malay | daily | all | 大家出来找吃罢了。
+钱 | 蚀本 | 蚀本|\brugi\b|蚀钱 | 亏钱 | lose money | 赔本 | Cantonese | daily | all | 这样卖会蚀本。
+钱 | 有赚 | (?<!没)有赚(?=[，,。！!？? ]|$|就|啊|咯|啦|头|吗)|\buntung\b | 赚到钱 | profitable | 赚了 | Cantonese | daily | all | 薄利多销，有赚就好。
+钱 | 马票 / 万字 | 马票|万字|买字|\btoto\b|\b4d\b|\bmagnum\b | 买四个号码的彩票 | 4-digit lottery | 彩票 | Local | daily | all | 梦到车牌就去买万字。
+钱 | angpow | \bang ?pa?o?w?\b|\bangpao\b | 红包 | red packet | 红包 | Hokkien | daily | all | 结了婚要包 angpow。
+钱 | 派 | 派(?:红包|钱|\bang|传单|糖|礼物|米|花红) | 发给大家 | give out | 发 | Cantonese | daily | all | 新年老板派红包。
+钱 | 抵 | 很抵|抵吃|抵买|抵不抵|抵玩|超抵|抵啦|好抵|几抵|真抵 | 划算 | good value | 划算 | Cantonese | casual | central | 午餐配套很抵吃。
+钱 | 津贴 | 津贴|\bsubsid(?:y|i)\b|\bbantuan\b | 政府的补贴 | subsidy | 补贴 | South | daily | all | 汽油津贴减少了。
+钱 | 百物涨价 | 百物 | 什么都起价 | everything costs more | 物价上涨 | South | formal | all | 百物涨价，薪水没有起。
+钱 | FD / 定期存款 | \bfd\b|fixed ?deposit|定期存款|定存 | 银行定期 | fixed deposit | 定期 | English | daily | all | 有钱先放 FD。
+钱 | 信托基金 | 信托基金|信托|unit ?trust | 银行或公司代你投资的基金 | unit trust | 公募基金 | Local | daily | all | 银行一直叫我买信托基金。
+钱 | 报穷 | 报穷|\bbankrupt\b | 破产 | bankrupt | 破产 | Cantonese | daily | all | 还不起贷款会报穷。
+钱 | SST / GST | \bsst\b|\bgst\b|消费税 | 买东西的税 | sales and service tax | 增值税 | Local | daily | all | 价钱还没有加 SST。
+钱 | 屋价 | 屋价 | 房价 | house prices | 房价 | South | daily | all | 屋价起到年轻人买不起。
+政府社会 | 首相 | 首相 | 政府的最高领导人，不叫总理 | prime minister | 总理 | Local | formal | all | 首相宣布新的津贴。
+政府社会 | YB | \byb\b | 国会议员、州议员的称呼 | elected representative | 议员 | Malay | formal | all | 路烂了，找 YB 投诉。
+政府社会 | 希盟 / 国阵 / 国盟 | 希盟|国阵|国盟|\bph\b|\bbn\b | 主要政党联盟 | political coalitions | 无 | Local | formal | all | 希盟和国阵一起组政府。
+政府社会 | 大选 | 大选 | 全国选举 | general election | 选举 | Local | formal | all | 大选要回家乡投票。
+政府社会 | 友族 | 友族 | 其他种族的朋友，礼貌的讲法 | friends of other races | 无（意思是其他种族的朋友，多数指马来人） | Local | formal | all | 友族也来吃，要准备 halal 的。
+政府社会 | 华裔 / 印裔 | 华裔|印裔 | 马来西亚的华人、印度人 | Malaysians of Chinese or Indian descent | 华裔马来西亚人, 印度裔马来西亚人 | Local | formal | all | 大马华裔讲三四种话很平常。
+政府社会 | 华社 | 华社|华团|华基 | 华人社会 | Chinese community | 华人圈 | Local | formal | all | 华社很重视华文教育。
+政府社会 | 华语 | 华语 | 普通话 | Mandarin | 普通话 | Local | daily | all | 我在家讲华语。
+政府社会 | 华文 | 华文 | 中文，读书的科目 | Chinese (subject, written) | 语文, 中文 | Local | daily | all | 他华文考 A。
+政府社会 | 马来文 / BM | 马来文|\bbm\b | 马来语是国家的语言，「国语」不是普通话 | Malay, the national language | 马来语 | Local | daily | all | 他的马来文讲到很流利。
+政府社会 | 福建话 / 广东话 | 福建话|广东话|客家话|潮州话|海南话|福州话 | 祖籍的方言，福建话指闽南话 | dialects; 福建话 means Hokkien | 闽南话, 粤语 | Local | daily | all | 槟城人讲福建话，怡保人讲广东话。
+政府社会 | 华小 | (?<!中)华小(?!吃|镇|姐|伙|岛) | 用华语教书的小学 | Chinese primary school | 无 | Local | daily | all | 很多友族也读华小。
+政府社会 | 国中 | (?<![中美建韩泰法英德外全各一两多十我])国中(?!国|期|文|央|部|小|餐|秋|华|药|医|学|车|产|企) | 政府中学，用马来文教 | national secondary school | 公立中学 | Local | daily | all | 华小毕业读国中还是独中？
+政府社会 | 独中 | 独中 | 华文独立中学 | independent Chinese secondary school | 私立中学 | Local | daily | all | 独中生考统考。
+政府社会 | SPM | \bspm\b|\bstpm\b | 中五的大考 | national exam at Form 5 | 无（中学毕业考试，不等于高考） | Malay | daily | all | 考完 SPM 就去打工。
+政府社会 | 统考 | 统考|\buec\b | 独中的毕业考试 | UEC exam | 无 | Local | daily | all | 统考文凭可以去台湾读大学。
+政府社会 | 中五（Form 5） | 中[一二三四五六](?=[，,。！!？? ]|$|的|就|毕|开|时|生|读|那|了)|\bform ?[1-6]\b | 中学年级 | secondary school year | 高二 | Local | daily | all | 我中五就开始打工。
+政府社会 | college | \bcollege\b | 学院、大学 | college, university | 大学 | English | daily | all | 他在 college 认识女朋友。
+政府社会 | 补习 | 补习|\btuition\b | 课外上课 | tuition class | 补课, 辅导班 | South | daily | all | 放学就去补习。
+政府社会 | 功课 | (?:抄|交|写|补|赶|批改|学校|老师|孩子|教).{0,3}功课|功课(?:没|还没|多|本|簿|写完|做完)|\bhomework\b | 作业 | homework | 作业 | South | daily | all | 功课还没有做完。
+政府社会 | pass up | \bpass ?up\b|\bhantar\b | 交功课、交文件 | hand in | 交作业 | English | daily | all | 功课明天要 pass up。
+政府社会 | cikgu | \bcikgu\b | 老师 | teacher | 老师 | Malay | casual | all | Cikgu 今天没有来。
+政府社会 | IC | \bic\b|\bmykad\b | 身份证 | identity card | 身份证 | English | daily | all | 忘记带 IC 不可以进。
+政府社会 | 公假 | 公假|\bpublic ?holidays?\b|公共假期 | 法定假日 | public holiday | 法定节假日 | Local | daily | all | 礼拜一公假，大塞车。
+政府社会 | EPF | \bepf\b|\bkwsp\b|公积金 | 员工公积金，退休用 | Employees Provident Fund | 养老金 | Local | daily | all | 老板要给 EPF 的。
+政府社会 | SOCSO | \bsocso\b|\bperkeso\b|社险 | 工伤保险 | social security | 工伤保险 | Local | daily | all | 请 staff 要还 SOCSO。
+政府社会 | LHDN / 所得税 | \blhdn\b|所得税|\bincome ?tax\b|\bcukai\b | 内陆税收局；个人所得税 | tax office; income tax | 税务局, 个税 | Malay | daily | all | 每年四月要报所得税。
+政府社会 | 拿督 | 拿督(?!公)|\bdato'?(?![a-z])|\bdatuk\b(?! ?(?:公|kong))|丹斯里|\btan ?sri\b|\bdatin\b|拿汀 | 封给有贡献的人的头衔 | honorary title | 无 | Malay | formal | all | 那位拿督捐了一百万。
+政府社会 | 拿督公 | 拿督公(?!司)|\bdatuk ?kong\b | 本地的土地神 | local guardian spirit | 土地公 | Malay, Local | daily | all | 工地要拜拿督公。
+政府社会 | Raya | (?<!pilihan )(?<!jalan )\braya\b | 开斋节，有些人叫马来新年 | Hari Raya | 开斋节 | Malay | daily | all | Raya 大家都回甘榜。
+政府社会 | 屠妖节 | 屠妖节|\bdeepavali\b|\bdiwali\b | 印度教的光明节 | Deepavali | 排灯节 | Local | daily | all | 屠妖节去印度朋友家吃饭。
+政府社会 | 马打 | (?<![大来牛人])马打(?!工|败|了|电|造|算|破|开|击|寮|楼|扮|卡|包|底) | 警察 | police | 警察 | Malay | old | north, south | 看到马打就慢慢驾。
+政府社会 | 咖啡钱 | 咖啡钱|\bkopi ?(?:duit|money)\b|\bduit ?kopi\b | 贿赂 | bribe | 红包, 好处费 | Malay | casual | all | 不可以给咖啡钱。
+政府社会 | JPJ | \bjpj\b|陆路交通局 | 管车和驾照的部门 | road transport department | 车管所 | Malay | daily | all | 换车主要去 JPJ。
+政府社会 | 市议会 / 市政厅 | 市议会|市政厅|市政局 | 管地方事务的部门 | city council | 市政府 | Local | daily | all | 摆档要跟市议会拿执照。
+政府社会 | 固打 | 固打|\bquota\b | 名额，常常指按种族分的名额 | quota | 名额 | English | formal | all | 大学固打的问题讲了很多年。
+政府社会 | 土著 | 土著|\bbumi(?:putera)?s?\b | 马来人和原住民，买屋有折扣 | bumiputera | 无 | Malay | formal | all | 土著买屋有折扣。
+政府社会 | MCO（行管令） | \bmco\b|行管令|行动管制 | 疫情时的封锁 | movement control order | 封城 | Local | daily | all | MCO 的时候很多店收掉。
+政府社会 | Merdeka | \bmerdeka\b(?! ?(?:118|mall|square|plaza|stadium|tower))|默迪卡 | 八月三十一日国庆 | Independence Day | 国庆节 | Malay | daily | all | Merdeka 晚上看烟花。
+政府社会 | 国油 | \bpetronas\b|国油 | 国家石油公司 | Petronas | 马来西亚国家石油公司, 马石油 | Local | daily | all | 国油的油站有厕所。
+政府社会 | bomba / 消拯局 | \bbomba\b|消拯 | 消防局；消防员 | fire and rescue | 消防队 | Malay | daily | all | 打给 bomba 来捉蛇。
+政府社会 | PR | \bpr\b(?=身份|卡|们|证|的人)|新加坡 ?pr\b|拿 ?pr\b|申请 ?pr\b | 永久居民 | permanent resident | 绿卡 | English | daily | all | 他拿了新加坡 PR。
+政府社会 | 三大种族 | 三大种族|三大民族|各大种族|各族 | 马来人、华人、印度人 | the three main ethnic groups | 无 | Local | formal | all | 三大种族一起吃一餐。

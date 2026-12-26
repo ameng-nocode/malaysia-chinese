@@ -1,0 +1,884 @@
+{
+ "讲（代替「说」）": {
+  "malaysian": 35,
+  "other": 50,
+  "malaysian_with_comments": 45,
+  "other_with_comments": 53,
+  "other_form": "说、告诉大家"
+ },
+ "冷气": {
+  "malaysian": 13,
+  "other": 1,
+  "malaysian_with_comments": 26,
+  "other_with_comments": 8,
+  "other_form": "空调"
+ },
+ "塞车": {
+  "malaysian": 11,
+  "other": 3,
+  "malaysian_with_comments": 20,
+  "other_with_comments": 7,
+  "other_form": "堵车"
+ },
+ "驾车": {
+  "malaysian": 22,
+  "other": 18,
+  "malaysian_with_comments": 30,
+  "other_with_comments": 27,
+  "other_form": "开车"
+ },
+ "载": {
+  "malaysian": 6,
+  "other": 3,
+  "malaysian_with_comments": 15,
+  "other_with_comments": 5,
+  "other_form": "开车送人、接送"
+ },
+ "德士": {
+  "malaysian": 4,
+  "other": 0,
+  "malaysian_with_comments": 4,
+  "other_with_comments": 2,
+  "other_form": "出租车、打车"
+ },
+ "巴士": {
+  "malaysian": 15,
+  "other": 5,
+  "malaysian_with_comments": 19,
+  "other_with_comments": 6,
+  "other_form": "公交车、大巴"
+ },
+ "搭": {
+  "malaysian": 10,
+  "other": 6,
+  "malaysian_with_comments": 12,
+  "other_with_comments": 12,
+  "other_form": "坐车、坐飞机"
+ },
+ "电单车": {
+  "malaysian": 1,
+  "other": 5,
+  "malaysian_with_comments": 1,
+  "other_with_comments": 12,
+  "other_form": "摩托车"
+ },
+ "脚车": {
+  "malaysian": 6,
+  "other": 3,
+  "malaysian_with_comments": 9,
+  "other_with_comments": 7,
+  "other_form": "自行车、单车"
+ },
+ "罗里": {
+  "malaysian": 8,
+  "other": 4,
+  "malaysian_with_comments": 16,
+  "other_with_comments": 9,
+  "other_form": "卡车、货车"
+ },
+ "泊车": {
+  "malaysian": 0,
+  "other": 10,
+  "malaysian_with_comments": 4,
+  "other_with_comments": 14,
+  "other_form": "停车"
+ },
+ "打油": {
+  "malaysian": 7,
+  "other": 1,
+  "malaysian_with_comments": 11,
+  "other_with_comments": 2,
+  "other_form": "去加油（车）"
+ },
+ "油站": {
+  "malaysian": 8,
+  "other": 2,
+  "malaysian_with_comments": 11,
+  "other_with_comments": 4,
+  "other_form": "加油站"
+ },
+ "highway": {
+  "malaysian": 4,
+  "other": 7,
+  "malaysian_with_comments": 10,
+  "other_with_comments": 11,
+  "other_form": "高速"
+ },
+ "轻快铁": {
+  "malaysian": 4,
+  "other": 6,
+  "malaysian_with_comments": 4,
+  "other_with_comments": 7,
+  "other_form": "地铁"
+ },
+ "巴刹": {
+  "malaysian": 11,
+  "other": 5,
+  "malaysian_with_comments": 16,
+  "other_with_comments": 7,
+  "other_form": "菜市场"
+ },
+ "档口": {
+  "malaysian": 11,
+  "other": 4,
+  "malaysian_with_comments": 13,
+  "other_with_comments": 6,
+  "other_form": "摊位"
+ },
+ "茶室": {
+  "malaysian": 12,
+  "other": 0,
+  "malaysian_with_comments": 15,
+  "other_with_comments": 0,
+  "other_form": "小吃店"
+ },
+ "屋子": {
+  "malaysian": 11,
+  "other": 12,
+  "malaysian_with_comments": 21,
+  "other_with_comments": 21,
+  "other_form": "房子"
+ },
+ "屋价": {
+  "malaysian": 0,
+  "other": 4,
+  "malaysian_with_comments": 4,
+  "other_with_comments": 8,
+  "other_form": "房价"
+ },
+ "冲凉": {
+  "malaysian": 3,
+  "other": 7,
+  "malaysian_with_comments": 8,
+  "other_with_comments": 10,
+  "other_form": "洗澡"
+ },
+ "做工": {
+  "malaysian": 11,
+  "other": 22,
+  "malaysian_with_comments": 24,
+  "other_with_comments": 27,
+  "other_form": "上班（口语）"
+ },
+ "放工": {
+  "malaysian": 3,
+  "other": 8,
+  "malaysian_with_comments": 10,
+  "other_with_comments": 17,
+  "other_form": "下班"
+ },
+ "出粮": {
+  "malaysian": 1,
+  "other": 0,
+  "malaysian_with_comments": 5,
+  "other_with_comments": 0,
+  "other_form": "发工资"
+ },
+ "薪水": {
+  "malaysian": 14,
+  "other": 0,
+  "malaysian_with_comments": 19,
+  "other_with_comments": 10,
+  "other_form": "工资"
+ },
+ "花红": {
+  "malaysian": 6,
+  "other": 0,
+  "malaysian_with_comments": 7,
+  "other_with_comments": 0,
+  "other_form": "年终奖"
+ },
+ "合约": {
+  "malaysian": 4,
+  "other": 1,
+  "malaysian_with_comments": 9,
+  "other_with_comments": 6,
+  "other_form": "合同"
+ },
+ "配套": {
+  "malaysian": 9,
+  "other": 4,
+  "malaysian_with_comments": 13,
+  "other_with_comments": 4,
+  "other_form": "套餐（电话、旅行、美容、gym）"
+ },
+ "补习": {
+  "malaysian": 8,
+  "other": 0,
+  "malaysian_with_comments": 13,
+  "other_with_comments": 0,
+  "other_form": "补课、上辅导班"
+ },
+ "功课": {
+  "malaysian": 2,
+  "other": 2,
+  "malaysian_with_comments": 5,
+  "other_with_comments": 5,
+  "other_form": "作业"
+ },
+ "巴仙": {
+  "malaysian": 1,
+  "other": 2,
+  "malaysian_with_comments": 8,
+  "other_with_comments": 3,
+  "other_form": "百分之"
+ },
+ "令吉": {
+  "malaysian": 16,
+  "other": 11,
+  "malaysian_with_comments": 18,
+  "other_with_comments": 16,
+  "other_form": "元（马来西亚的钱）"
+ },
+ "户口": {
+  "malaysian": 11,
+  "other": 0,
+  "malaysian_with_comments": 16,
+  "other_with_comments": 0,
+  "other_form": "银行账户"
+ },
+ "transfer": {
+  "malaysian": 1,
+  "other": 2,
+  "malaysian_with_comments": 2,
+  "other_with_comments": 4,
+  "other_form": "转账、打款"
+ },
+ "按钱": {
+  "malaysian": 0,
+  "other": 0,
+  "malaysian_with_comments": 4,
+  "other_with_comments": 2,
+  "other_form": "取钱"
+ },
+ "供（车、屋）": {
+  "malaysian": 4,
+  "other": 0,
+  "malaysian_with_comments": 10,
+  "other_with_comments": 0,
+  "other_form": "还房贷、还车贷"
+ },
+ "头期 / 首期": {
+  "malaysian": 3,
+  "other": 0,
+  "malaysian_with_comments": 5,
+  "other_with_comments": 0,
+  "other_form": "首付"
+ },
+ "起价": {
+  "malaysian": 2,
+  "other": 5,
+  "malaysian_with_comments": 6,
+  "other_with_comments": 9,
+  "other_form": "涨价（商品、店）"
+ },
+ "discount": {
+  "malaysian": 6,
+  "other": 2,
+  "malaysian_with_comments": 10,
+  "other_with_comments": 6,
+  "other_form": "打折、立减"
+ },
+ "塑胶袋": {
+  "malaysian": 0,
+  "other": 0,
+  "malaysian_with_comments": 2,
+  "other_with_comments": 2,
+  "other_form": "塑料袋"
+ },
+ "华语": {
+  "malaysian": 22,
+  "other": 1,
+  "malaysian_with_comments": 36,
+  "other_with_comments": 13,
+  "other_form": "普通话、汉语"
+ },
+ "华文": {
+  "malaysian": 9,
+  "other": 1,
+  "malaysian_with_comments": 22,
+  "other_with_comments": 4,
+  "other_form": "语文、中文课"
+ },
+ "马来文 / BM": {
+  "malaysian": 15,
+  "other": 8,
+  "malaysian_with_comments": 23,
+  "other_with_comments": 19,
+  "other_form": "马来语"
+ },
+ "华人": {
+  "malaysian": 34,
+  "other": 0,
+  "malaysian_with_comments": 45,
+  "other_with_comments": 3,
+  "other_form": "华侨"
+ },
+ "首相": {
+  "malaysian": 12,
+  "other": 4,
+  "malaysian_with_comments": 16,
+  "other_with_comments": 5,
+  "other_form": "总理"
+ },
+ "IC": {
+  "malaysian": 5,
+  "other": 0,
+  "malaysian_with_comments": 7,
+  "other_with_comments": 4,
+  "other_form": "身份证"
+ },
+ "EPF": {
+  "malaysian": 5,
+  "other": 0,
+  "malaysian_with_comments": 8,
+  "other_with_comments": 0,
+  "other_form": "养老金"
+ },
+ "公假": {
+  "malaysian": 2,
+  "other": 0,
+  "malaysian_with_comments": 4,
+  "other_with_comments": 0,
+  "other_form": "法定节假日"
+ },
+ "礼拜": {
+  "malaysian": 10,
+  "other": 6,
+  "malaysian_with_comments": 23,
+  "other_with_comments": 8,
+  "other_form": "周一、周六"
+ },
+ "个钟": {
+  "malaysian": 4,
+  "other": 36,
+  "malaysian_with_comments": 8,
+  "other_with_comments": 42,
+  "other_form": "小时（讲多久）"
+ },
+ "新年（春节）": {
+  "malaysian": 17,
+  "other": 3,
+  "malaysian_with_comments": 19,
+  "other_with_comments": 4,
+  "other_form": "春节"
+ },
+ "年尾 / 年头": {
+  "malaysian": 6,
+  "other": 8,
+  "malaysian_with_comments": 15,
+  "other_with_comments": 14,
+  "other_form": "年底、月底"
+ },
+ "蛮": {
+  "malaysian": 18,
+  "other": 8,
+  "malaysian_with_comments": 35,
+  "other_with_comments": 20,
+  "other_form": "挺"
+ },
+ "影片": {
+  "malaysian": 35,
+  "other": 18,
+  "malaysian_with_comments": 46,
+  "other_with_comments": 43,
+  "other_form": "视频"
+ },
+ "留言": {
+  "malaysian": 24,
+  "other": 9,
+  "malaysian_with_comments": 39,
+  "other_with_comments": 26,
+  "other_form": "评论（动词）"
+ },
+ "订阅": {
+  "malaysian": 26,
+  "other": 11,
+  "malaysian_with_comments": 34,
+  "other_with_comments": 32,
+  "other_form": "关注（频道）"
+ },
+ "按赞": {
+  "malaysian": 4,
+  "other": 4,
+  "malaysian_with_comments": 16,
+  "other_with_comments": 20,
+  "other_form": "点赞"
+ },
+ "TNG": {
+  "malaysian": 7,
+  "other": 2,
+  "malaysian_with_comments": 10,
+  "other_with_comments": 2,
+  "other_form": "支付宝、微信支付"
+ },
+ "uncle": {
+  "malaysian": 11,
+  "other": 11,
+  "malaysian_with_comments": 23,
+  "other_with_comments": 14,
+  "other_form": "大爷、大叔"
+ },
+ "auntie（安娣）": {
+  "malaysian": 10,
+  "other": 9,
+  "malaysian_with_comments": 18,
+  "other_with_comments": 14,
+  "other_form": "大妈、阿姨"
+ },
+ "靓仔 / 靓女": {
+  "malaysian": 3,
+  "other": 3,
+  "malaysian_with_comments": 9,
+  "other_with_comments": 7,
+  "other_form": "小哥哥、小姐姐"
+ },
+ "全部人": {
+  "malaysian": 12,
+  "other": 6,
+  "malaysian_with_comments": 18,
+  "other_with_comments": 15,
+  "other_form": "所有人、大伙儿"
+ },
+ "不要紧": {
+  "malaysian": 3,
+  "other": 0,
+  "malaysian_with_comments": 7,
+  "other_with_comments": 0,
+  "other_form": "没事儿"
+ },
+ "丢（代替「扔」）": {
+  "malaysian": 13,
+  "other": 2,
+  "malaysian_with_comments": 20,
+  "other_with_comments": 7,
+  "other_form": "扔"
+ },
+ "番茄": {
+  "malaysian": 7,
+  "other": 0,
+  "malaysian_with_comments": 13,
+  "other_with_comments": 0,
+  "other_form": "西红柿"
+ },
+ "马铃薯": {
+  "malaysian": 2,
+  "other": 1,
+  "malaysian_with_comments": 5,
+  "other_with_comments": 3,
+  "other_form": "土豆"
+ },
+ "黄梨": {
+  "malaysian": 3,
+  "other": 2,
+  "malaysian_with_comments": 3,
+  "other_with_comments": 2,
+  "other_form": "菠萝"
+ },
+ "宵夜": {
+  "malaysian": 7,
+  "other": 0,
+  "malaysian_with_comments": 10,
+  "other_with_comments": 0,
+  "other_form": "夜宵"
+ },
+ "快熟面": {
+  "malaysian": 2,
+  "other": 0,
+  "malaysian_with_comments": 3,
+  "other_with_comments": 0,
+  "other_form": "方便面"
+ },
+ "幼稚园": {
+  "malaysian": 4,
+  "other": 2,
+  "malaysian_with_comments": 5,
+  "other_with_comments": 5,
+  "other_form": "幼儿园"
+ },
+ "老千": {
+  "malaysian": 4,
+  "other": 4,
+  "malaysian_with_comments": 7,
+  "other_with_comments": 7,
+  "other_form": "骗子"
+ },
+ "好彩": {
+  "malaysian": 0,
+  "other": 0,
+  "malaysian_with_comments": 7,
+  "other_with_comments": 4,
+  "other_form": "幸亏"
+ },
+ "够力": {
+  "malaysian": 12,
+  "other": 3,
+  "malaysian_with_comments": 29,
+  "other_with_comments": 14,
+  "other_form": "给力、够呛"
+ },
+ "这样（代替「这么」）": {
+  "malaysian": 19,
+  "other": 27,
+  "malaysian_with_comments": 28,
+  "other_with_comments": 39,
+  "other_form": "这么贵、这么多"
+ },
+ "那样（代替「那么」）": {
+  "malaysian": 1,
+  "other": 0,
+  "malaysian_with_comments": 5,
+  "other_with_comments": 0,
+  "other_form": "没那么难"
+ },
+ "怎样（代替「怎么」）": {
+  "malaysian": 21,
+  "other": 46,
+  "malaysian_with_comments": 24,
+  "other_with_comments": 49,
+  "other_form": "怎么用、怎么做"
+ },
+ "几时": {
+  "malaysian": 7,
+  "other": 10,
+  "malaysian_with_comments": 28,
+  "other_with_comments": 25,
+  "other_form": "什么时候"
+ },
+ "没有 + 动作": {
+  "malaysian": 34,
+  "other": 36,
+  "malaysian_with_comments": 46,
+  "other_with_comments": 49,
+  "other_form": "没去、没吃"
+ },
+ "不要（代替「别」）": {
+  "malaysian": 33,
+  "other": 17,
+  "malaysian_with_comments": 45,
+  "other_with_comments": 29,
+  "other_form": "别买、别等了"
+ },
+ "有 + 动作": {
+  "malaysian": 26,
+  "other": 0,
+  "malaysian_with_comments": 40,
+  "other_with_comments": 0,
+  "other_form": "我跟他说过了"
+ },
+ "有没有 + 动作": {
+  "malaysian": 6,
+  "other": 0,
+  "malaysian_with_comments": 17,
+  "other_with_comments": 0,
+  "other_form": "你吃了吗"
+ },
+ "下次才 / 明天才": {
+  "malaysian": 0,
+  "other": 0,
+  "malaysian_with_comments": 1,
+  "other_with_comments": 0,
+  "other_form": "明天再弄"
+ },
+ "……先（放后面）": {
+  "malaysian": 10,
+  "other": 0,
+  "malaysian_with_comments": 14,
+  "other_with_comments": 0,
+  "other_form": "我先吃"
+ },
+ "拿多一个（动作 + 多）": {
+  "malaysian": 14,
+  "other": 0,
+  "malaysian_with_comments": 31,
+  "other_with_comments": 0,
+  "other_form": "多拿一个"
+ },
+ "吃少一点（动作 + 少）": {
+  "malaysian": 1,
+  "other": 0,
+  "malaysian_with_comments": 1,
+  "other_with_comments": 0,
+  "other_form": "少吃一点"
+ },
+ "不懂（不知道）": {
+  "malaysian": 13,
+  "other": 0,
+  "malaysian_with_comments": 34,
+  "other_with_comments": 0,
+  "other_form": "我不知道他去哪"
+ },
+ "给（代替「被」）": {
+  "malaysian": 0,
+  "other": 0,
+  "malaysian_with_comments": 5,
+  "other_with_comments": 0,
+  "other_form": "被人骗了"
+ },
+ "去到": {
+  "malaysian": 17,
+  "other": 0,
+  "malaysian_with_comments": 29,
+  "other_with_comments": 0,
+  "other_form": "到了那儿"
+ },
+ "等下": {
+  "malaysian": 11,
+  "other": 7,
+  "malaysian_with_comments": 25,
+  "other_with_comments": 18,
+  "other_form": "待会儿、回头"
+ },
+ "过后": {
+  "malaysian": 28,
+  "other": 28,
+  "malaysian_with_comments": 36,
+  "other_with_comments": 40,
+  "other_form": "之后"
+ },
+ "一路来": {
+  "malaysian": 2,
+  "other": 6,
+  "malaysian_with_comments": 7,
+  "other_with_comments": 17,
+  "other_form": "一直以来"
+ },
+ "没有得 + 动作": {
+  "malaysian": 3,
+  "other": 2,
+  "malaysian_with_comments": 7,
+  "other_with_comments": 5,
+  "other_form": "没得选、不能退"
+ },
+ "形容词 + 一下的": {
+  "malaysian": 4,
+  "other": 0,
+  "malaysian_with_comments": 7,
+  "other_with_comments": 0,
+  "other_form": "挺严重的、还蛮远的"
+ },
+ "当时候": {
+  "malaysian": 5,
+  "other": 24,
+  "malaysian_with_comments": 10,
+  "other_with_comments": 38,
+  "other_form": "当时、那时候"
+ },
+ "一次过": {
+  "malaysian": 12,
+  "other": 9,
+  "malaysian_with_comments": 21,
+  "other_with_comments": 14,
+  "other_form": "一次性、一口气"
+ },
+ "动作 + 回": {
+  "malaysian": 4,
+  "other": 0,
+  "malaysian_with_comments": 16,
+  "other_with_comments": 0,
+  "other_form": "还是用旧的"
+ },
+ "十千": {
+  "malaysian": 14,
+  "other": 13,
+  "malaysian_with_comments": 24,
+  "other_with_comments": 17,
+  "other_form": "一万、十五万（讲出来）"
+ },
+ "多一次": {
+  "malaysian": 1,
+  "other": 1,
+  "malaysian_with_comments": 4,
+  "other_with_comments": 1,
+  "other_form": "再说一次、再试一次"
+ },
+ "迟（代替「晚」）": {
+  "malaysian": 10,
+  "other": 0,
+  "malaysian_with_comments": 16,
+  "other_with_comments": 1,
+  "other_form": "太晚了、来晚了"
+ },
+ "搞到": {
+  "malaysian": 8,
+  "other": 0,
+  "malaysian_with_comments": 17,
+  "other_with_comments": 0,
+  "other_form": "搞得我很累"
+ },
+ "……到（形容程度）": {
+  "malaysian": 18,
+  "other": 0,
+  "malaysian_with_comments": 32,
+  "other_with_comments": 0,
+  "other_form": "辣得我流眼泪"
+ },
+ "……到要死": {
+  "malaysian": 0,
+  "other": 0,
+  "malaysian_with_comments": 2,
+  "other_with_comments": 1,
+  "other_form": "热死了"
+ },
+ "间（量词）": {
+  "malaysian": 16,
+  "other": 0,
+  "malaysian_with_comments": 30,
+  "other_with_comments": 2,
+  "other_form": "一家店、一所学校"
+ },
+ "架（量词）": {
+  "malaysian": 4,
+  "other": 2,
+  "malaysian_with_comments": 9,
+  "other_with_comments": 2,
+  "other_form": "一台冷气、一部手机"
+ },
+ "粒（量词）": {
+  "malaysian": 12,
+  "other": 0,
+  "malaysian_with_comments": 21,
+  "other_with_comments": 0,
+  "other_form": "一个苹果、一颗蛋"
+ },
+ "叫（点菜）": {
+  "malaysian": 1,
+  "other": 0,
+  "malaysian_with_comments": 2,
+  "other_with_comments": 2,
+  "other_form": "点菜、点外卖"
+ },
+ "试下": {
+  "malaysian": 2,
+  "other": 14,
+  "malaysian_with_comments": 10,
+  "other_with_comments": 25,
+  "other_form": "试试"
+ },
+ "讲真的": {
+  "malaysian": 10,
+  "other": 1,
+  "malaysian_with_comments": 20,
+  "other_with_comments": 10,
+  "other_form": "说实话、不瞒你说"
+ },
+ "听讲": {
+  "malaysian": 4,
+  "other": 8,
+  "malaysian_with_comments": 8,
+  "other_with_comments": 26,
+  "other_form": "听说"
+ },
+ "啦": {
+  "malaysian": 45,
+  "other": 45,
+  "malaysian_with_comments": 51,
+  "other_with_comments": 51,
+  "other_form": "啦"
+ },
+ "咯": {
+  "malaysian": 35,
+  "other": 35,
+  "malaysian_with_comments": 45,
+  "other_with_comments": 45,
+  "other_form": "咯"
+ },
+ "咩": {
+  "malaysian": 17,
+  "other": 17,
+  "malaysian_with_comments": 31,
+  "other_with_comments": 31,
+  "other_form": "咩"
+ },
+ "咧": {
+  "malaysian": 19,
+  "other": 20,
+  "malaysian_with_comments": 30,
+  "other_with_comments": 35,
+  "other_form": "咧、leh"
+ },
+ "hor": {
+  "malaysian": 0,
+  "other": 7,
+  "malaysian_with_comments": 3,
+  "other_with_comments": 24,
+  "other_form": "hor"
+ },
+ "罢了": {
+  "malaysian": 17,
+  "other": 17,
+  "malaysian_with_comments": 36,
+  "other_with_comments": 36,
+  "other_form": "罢了"
+ },
+ "……的啦": {
+  "malaysian": 26,
+  "other": 26,
+  "malaysian_with_comments": 34,
+  "other_with_comments": 34,
+  "other_form": "的啦"
+ },
+ "价钱": {
+  "malaysian": 16,
+  "other": 26,
+  "malaysian_with_comments": 27,
+  "other_with_comments": 33,
+  "other_form": "价格"
+ },
+ "提早": {
+  "malaysian": 12,
+  "other": 10,
+  "malaysian_with_comments": 19,
+  "other_with_comments": 18,
+  "other_form": "提前"
+ },
+ "水准": {
+  "malaysian": 6,
+  "other": 8,
+  "malaysian_with_comments": 16,
+  "other_with_comments": 20,
+  "other_form": "水平（好不好）"
+ },
+ "品质": {
+  "malaysian": 4,
+  "other": 6,
+  "malaysian_with_comments": 19,
+  "other_with_comments": 23,
+  "other_form": "质量"
+ },
+ "透过": {
+  "malaysian": 10,
+  "other": 13,
+  "malaysian_with_comments": 19,
+  "other_with_comments": 23,
+  "other_form": "通过（用某个方法）"
+ },
+ "丢脸": {
+  "malaysian": 6,
+  "other": 0,
+  "malaysian_with_comments": 14,
+  "other_with_comments": 1,
+  "other_form": "丢人"
+ },
+ "课题": {
+  "malaysian": 11,
+  "other": 9,
+  "malaysian_with_comments": 18,
+  "other_with_comments": 21,
+  "other_form": "话题（新闻、社会）"
+ },
+ "分别（区别）": {
+  "malaysian": 4,
+  "other": 3,
+  "malaysian_with_comments": 14,
+  "other_with_comments": 9,
+  "other_form": "区别"
+ },
+ "讲法": {
+  "malaysian": 6,
+  "other": 5,
+  "malaysian_with_comments": 9,
+  "other_with_comments": 19,
+  "other_form": "说法"
+ }
+}

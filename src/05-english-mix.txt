@@ -1,0 +1,120 @@
+英文夹杂 | actually | \bactually\b | 其实 | actually | 其实 | English | casual | all | Actually 我也不会。
+英文夹杂 | basically | \bbasically\b | 基本上 | basically | 基本上 | English | casual | all | Basically 就是这样做。
+英文夹杂 | so | (?:^|[，。！？/ ])so\b(?=[，, ]*(?:我|你|他|她|就|这|那|如|现|大家|今|其)) | 所以 | so | 所以 | English | casual | all | So，我们先去吃饭。
+英文夹杂 | but | \bbut\b | 但是 | but | 但是 | English | casual | all | 好吃，but 要等很久。
+英文夹杂 | then | \bthen\b(?=[，, ]*(?:我|你|他|她|就|这|那|现|大家|之后)) | 然后 | then | 然后 | English | casual | all | Then 他就走了。
+英文夹杂 | last minute | \blast ?min(?:ute)?s?\b | 临时，最后一刻 | last minute | 临时 | English | casual | all | 他每次 last minute 才讲。
+英文夹杂 | on the way | \bon ?the ?way\b|\botw\b | 在路上了 | on the way | 在路上 | English | casual | all | 我 on the way 了，十分钟到。
+英文夹杂 | sorry | \bsorry\b | 对不起 | sorry | 不好意思 | English | daily | all | Sorry，我迟到。
+英文夹杂 | thank you / tq | \bthank ?(?:you|u|q)\b|\bthanks?\b|\btq\b|\bthx\b | 谢谢 | thank you | 谢谢 | English | daily | all | Tq，boss。
+英文夹杂 | please | \bpls\b|\bplz\b|\bplease\b | 拜托 | please | 麻烦, 拜托 | English | casual | all | Pls 帮我看一下。
+英文夹杂 | feel | \bfeel\b | 感觉 | feel, vibe | 感觉, 氛围 | English | casual | all | 这间店很有 feel。
+英文夹杂 | cute | \bcute\b | 可爱 | cute | 可爱 | English | casual | all | 那只猫很 cute。
+英文夹杂 | nice | \bnice\b | 好；好看；好吃 | nice | 不错 | English | casual | all | 这个颜色很 nice。
+英文夹杂 | best | \bbest\b | 很棒 | great | 绝了 | English | casual | all | 雨天吃咖喱面，best。
+英文夹杂 | blur | \bblur\b | 糊里糊涂，搞不清状况 | clueless, confused | 懵 | English | casual | all | 我第一天上班很 blur。
+英文夹杂 | chill | \bchill(?:ing)?\b | 放松 | relax | 放松 | English | casual | all | 晚上找个地方 chill。
+英文夹杂 | relax | \brelax\b | 放松 | relax | 放松 | English | casual | all | Relax 啦，还有时间。
+英文夹杂 | stress | \bstress(?:ed|ful)?\b | 压力大 | stressed | 压力大 | English | casual | all | 月尾特别 stress。
+英文夹杂 | tension | \btension\b | 紧张，压力 | tense, stressed | 紧张, 上火 | English | casual | all | 老板一 tension，大家都怕。
+英文夹杂 | fail | \bfail(?:ed)?\b | 不及格，失败 | fail | 挂科, 失败 | English | casual | all | 驾照考 fail 两次。
+英文夹杂 | pass | \bpass(?:ed)?\b(?! ?up) | 及格；拿给 | pass | 通过; 递 | English | casual | all | 这科 pass 就好。
+英文夹杂 | try | \btry\b | 试试 | try | 试试 | English | casual | all | 你 try 一下啦。
+英文夹杂 | join | \bjoin\b | 参加 | join | 参加, 加入 | English | casual | all | 你要不要 join 我们？
+英文夹杂 | ready | (?<!get )\bready\b(?! ?to) | 准备好了 | ready | 准备好 | English | casual | all | Ready 了跟我讲。
+英文夹杂 | start | \bstart(?:ed)?\b | 开始；发动车子 | start | 开始; 打火 | English | casual | all | 车子 start 不到。
+英文夹杂 | normal | \bnormal\b | 正常，普通 | normal | 正常 | English | casual | all | 塞两个钟很 normal。
+英文夹杂 | content | \bcontents?\b | 内容 | content | 内容 | English | online | all | 他拍的 content 很好笑。
+英文夹杂 | video | \bvideos?\b | 视频 | video | 视频 | English | online | all | 看完这个 video 再讲。
+英文夹杂 | channel | \bchannels?\b | 频道 | channel | 账号, 频道 | English | online | all | 记得 subscribe 我的 channel。
+英文夹杂 | subscribe | (?<!eng )(?<!cc )\bsub(?:scribe)?(?:d|r|rs)?\b(?! ?title) | 订阅 | subscribe | 关注 | English | online | all | 还没有 subscribe 的快点按。
+英文夹杂 | 订阅 | 订阅 | 关注频道 | subscribe | 关注 | South | online | all | 喜欢就订阅。
+英文夹杂 | follow | \bfollow(?:er|ers|ing)?\b(?! ?-?up) | 关注；跟着 | follow | 关注; 跟着 | English | online | all | 我 follow 他很久了。
+英文夹杂 | like（按赞） | (?:个|按|给|点|多|帮) ?likes?\b | 点赞 | like | 点赞 | English | online | all | 给个 like 啦。
+英文夹杂 | 按赞 | 按赞|按like|按个?赞 | 点赞 | like a post | 点赞 | South | online | all | 觉得有用就按赞。
+英文夹杂 | 留言 | 留言 | 写评论 | leave a comment | 评论 | South | online | all | 在下面留言跟我讲。
+英文夹杂 | comment | \bcomments?\b | 评论 | comment | 评论 | English | online | all | 看 comment 就知道大家想什么。
+英文夹杂 | post | \bpost(?:ed)?\b(?! ?(?:pandemic|covid|malone)) | 发文；帖子 | post | 发帖, 帖子 | English | online | all | 他刚 post 上 FB。
+英文夹杂 | live | \blive\b(?! ?(?:photo|house|band|show|action)) | 直播 | live stream | 直播 | English | online | all | 晚上八点开 live。
+英文夹杂 | 面子书 / FB | 面子书|\bfb\b | Facebook | Facebook | 脸书, Facebook | Local | online | all | 在面子书看到的。
+英文夹杂 | IG | \big\b|\binstagram\b | Instagram | Instagram | ins | English | online | all | 你有 IG 吗？
+英文夹杂 | WhatsApp | \bwhats ?app\b|\bws\b(?=我|你|group|给) | 大马人最常用的聊天软件 | WhatsApp | WhatsApp（中国多数用微信，是另一个 app） | English | daily | all | 你 WhatsApp 我。
+英文夹杂 | link | \blinks?\b | 链接 | link | 链接 | English | online | all | Link 放在下面。
+英文夹杂 | online | \bonline\b | 网上 | online | 线上, 网上 | English | daily | all | 现在大家 online 买。
+英文夹杂 | line / data | (?:没有|没|很多|够|开|买|用|有)(?:line|data)\b|\bline\b(?=很|不|慢|好|差|断|烂)|\bdata\b | 手机信号；流量 | signal; mobile data | 信号, 流量 | English | daily | all | 山上没有 line。
+英文夹杂 | photo | (?<!stock )\bphotos?\b(?! ?prank)|\bselfies?\b|\bwefie\b | 照片，自拍 | photo, selfie | 照片, 自拍 | English | daily | all | 来，拍张 photo。
+英文夹杂 | surprise | \bsurprised?\b | 惊喜 | surprise | 惊喜 | English | casual | all | 朋友给我 surprise 庆生。
+英文夹杂 | style | \bstyles?\b | 风格 | style | 风格 | English | casual | all | 这个不是我的 style。
+英文夹杂 | that's why | that'?s ?why | 所以咯 | that's why | 所以说嘛 | English | casual | all | That's why 我讲不要去。
+英文夹杂 | support | \bsupport(?:ing|er)?\b | 支持 | support | 支持 | English | casual | all | 大家 support 一下本地品牌。
+英文夹杂 | respect | \brespect\b | 佩服 | respect | 佩服, 瑞思拜 | English | casual | all | 八十岁还开档，respect。
+英文夹杂 | real | \breal\b | 真实 | real | 真实 | English | casual | all | 演到很 real。
+英文夹杂 | idea | \bideas?\b | 主意 | idea | 点子 | English | casual | all | 这个 idea 不错。
+英文夹杂 | point | \bpoints?\b | 重点；积分 | point | 重点; 积分 | English | casual | all | 讲 point 就好。
+英文夹杂 | sponsor | \bsponsor(?:ed)?\b | 赞助 | sponsor | 赞助 | English | casual | all | 午餐公司 sponsor。
+英文夹杂 | problem | \bproblems?\b | 问题 | problem | 问题, 毛病 | English | casual | all | No problem 啦。
+英文夹杂 | serious | \bserious(?:ly)?\b | 认真；严重 | serious | 认真, 严重 | English | casual | all | 你 serious 的？
+英文夹杂 | easy | \beasy\b | 容易 | easy | 简单 | English | casual | all | 这个很 easy 罢了。
+英文夹杂 | power | \bpower\b(?=啊|咯|啦|的|了|到|哦|！)|(?:很|好|真的|够|超|太|更|最|几|蛮|不) ?power\b|\bpadu\b | 厉害；有力 | powerful, awesome | 牛, 给力 | English, Malay | casual | all | 他煮的咖喱很 power。
+英文夹杂 | happy | \bhappy\b | 开心 | happy | 开心 | English | casual | all | 你 happy 就好。
+英文夹杂 | sad | \bsad\b | 难过 | sad | 难过, emo | English | casual | all | 店收掉了，很 sad。
+英文夹杂 | shock | (?<!pure )\bshock(?:ed)?\b | 吓到 | shocked | 震惊 | English | casual | all | 看到价钱 shock 到。
+英文夹杂 | crazy | \bcrazy\b(?! ?(?:catch|deal|sale)) | 疯狂 | crazy | 疯狂 | English | casual | all | 排队的人 crazy 多。
+英文夹杂 | original | \bori(?:ginal)?\b | 正版的；原味 | original | 正版, 原装 | English | daily | all | 这个是 ori 的，不是 fake。
+英文夹杂 | brand | \bbrand(?:ed|ing|s)?\b | 名牌；品牌 | brand, branded | 大牌, 品牌 | English | daily | all | 他全身 branded。
+英文夹杂 | design | \bdesigns?\b | 设计 | design | 设计 | English | daily | all | 这个 design 要改。
+英文夹杂 | pattern | 很多 ?pattern|\bpattern\b(?=很?多) | 花样多，难伺候 | fussy, full of tricks | 事儿多 | English | casual | all | 你很多 pattern 咧。
+英文夹杂 | level | \blevels?\b | 水平；楼层 | level | 水平, 层 | English | casual | all | 他的广东话是母语 level。
+英文夹杂 | experience | \bexperiences?\b | 经验 | experience | 经验, 体验 | English | casual | all | 没有 experience 也可以做。
+英文夹杂 | chance | \bchances?\b | 机会 | chance | 机会 | English | casual | all | 给多一次 chance。
+英文夹杂 | single | \bsingle\b | 单身 | single | 单身 | English | casual | all | 我还 single。
+英文夹杂 | gf / bf | \b[gb]f\b(?![0-9])|\bgirl ?friend\b|\bboy ?friend\b | 女朋友、男朋友 | girlfriend, boyfriend | 对象 | English | casual | all | 他带 gf 回家吃饭。
+英文夹杂 | friend | \bfriends?\b | 朋友；「不 friend」是绝交 | friend | 哥们, 朋友 | English | casual | all | 我们不 friend 了。
+英文夹杂 | bro | \bbros?\b|\bbrader\b|\bbrother\b | 称呼男生 | bro | 哥们 | English | casual | all | Bro，借过一下。
+英文夹杂 | sis | \bsis\b(?=[，,！!]|啊|你|我) | 称呼女生 | sis | 姐妹, 小姐姐 | English | casual | all | Sis，这件有大号吗？
+英文夹杂 | uncle | \buncle\b|安哥 | 称呼年纪大的男人 | friendly address to an older man | 大爷, 叔叔 | English | daily | all | Uncle，打包两包杂饭。
+英文夹杂 | auntie（安娣） | \baunt(?:y|ie)s?\b|安娣|安地 | 称呼年纪大的女人 | friendly address to an older woman | 大妈, 阿姨 | English | daily | all | 安娣，这个怎样卖？
+英文夹杂 | parents | \bparents?\b | 爸妈 | parents | 爸妈 | English | casual | all | 我还跟 parents 住。
+英文夹杂 | family | \bfamily\b(?! ?mart) | 家人 | family | 家里人 | English | casual | all | 礼拜天是 family day。
+英文夹杂 | baby | \bbab(?:y|ies)\b(?! ?(?:shark|boss|milo)) | 宝宝 | baby | 宝宝 | English | casual | all | 他们刚生 baby。
+英文夹杂 | kids | \bkids?\b | 孩子 | kids | 小孩 | English | casual | all | 带 kids 去海边。
+英文夹杂 | doctor | \bdoctors?\b | 医生 | doctor | 医生 | English | daily | all | Doctor 讲要多休息。
+英文夹杂 | teacher | \bteachers?\b | 老师 | teacher | 老师 | English | daily | all | Teacher 打电话来。
+英文夹杂 | customer service | \bcustomer ?service\b|\bcs\b | 客服 | customer service | 客服 | English | daily | all | 打去 customer service 等了半个钟。
+英文夹杂 | hotel | \bhotels?\b | 酒店 | hotel | 酒店, 宾馆 | English | daily | all | Hotel 还没有 book。
+英文夹杂 | check in | \bcheck ?-?in\b | 入住；打卡 | check in | 入住, 打卡 | English | daily | all | 三点才可以 check in。
+英文夹杂 | trip | \btrips?\b | 旅行 | trip | 旅行 | English | daily | all | 年尾有 company trip。
+英文夹杂 | shopping | \bshopping\b(?! ?(?:mall|cent)) | 买东西 | shopping | 逛街, 购物 | English | daily | all | 周末去 shopping。
+英文夹杂 | shop | (?<!tiktok )(?<!co-)\bshops?\b(?! ?lot) | 店 | shop | 店 | English | daily | all | 那间 shop 今天没有开。
+英文夹杂 | menu | \bmenu\b | 菜单 | menu | 菜单 | English | daily | all | 给我看 menu。
+英文夹杂 | set | (?:餐|一|两|这|那|几) ?set\b(?! ?up)|\bset\b(?=餐|午|很) | 套餐 | set meal | 套餐 | English | daily | all | 午餐 set 有送饮料。
+英文夹杂 | lunch / dinner | (?<!annual )\b(?:lunch|dinner|breakfast|brunch)\b(?! ?set) | 午餐、晚餐、早餐 | lunch, dinner, breakfast | 午饭, 晚饭 | English | daily | all | 一起吃 lunch 吗？
+英文夹杂 | cafe | \bcafes?\b|\bcafé\b | 新式咖啡馆 | modern coffee shop | 咖啡馆 | English | daily | all | 拍照去 cafe，吃饱去 kopitiam。
+英文夹杂 | buffet | \bbuffet\b | 自助餐 | buffet | 自助餐 | English | daily | all | 酒店 buffet 一个人九十八块。
+英文夹杂 | party | (?<!1st )(?<!3rd )(?<!third )(?<!action )\bpart(?:y|ies)\b | 聚会 | party | 派对, 聚会 | English | casual | all | 生日 party 在家里开。
+英文夹杂 | game | \bgam(?:e|es|ing|er)\b | 游戏 | game | 游戏 | English | casual | all | 整天打 game。
+英文夹杂 | group | \bgroups?\b(?=里|聊|叫)|(?:个|开|进|加|我们|whatsapp|ws|telegram|fb) ?groups?\b | 聊天群；一组人 | chat group; team | 群, 小组 | English | daily | all | 开个 group 比较方便。
+英文夹杂 | number | (?:电话|phone|你的|我的|ic|给|个) ?numbers?\b | 号码 | number | 号码 | English | daily | all | 给我你的 number。
+英文夹杂 | wedding | \bweddings?\b|\bmarr(?:y|ied|iage)\b | 婚礼，结婚 | wedding | 婚礼 | English | casual | all | 他们的 wedding 在 KL。
+英文夹杂 | business | \bbusiness\b|\bbiz\b | 生意 | business | 生意, 创业 | English | daily | all | 他自己做 business。
+英文夹杂 | local | \blocals?\b | 本地的 | local | 本地 | English | casual | all | 吃 local 的比较便宜。
+英文夹杂 | high class | \bhigh ?class\b|\blow ?class\b | 高级 | high class | 高档 | English | casual | all | 这间很 high class。
+英文夹杂 | fresh | \bfresh\b(?! ?(?:grad|graduate|mart)) | 新鲜 | fresh | 新鲜 | English | casual | all | 海鲜很 fresh。
+英文夹杂 | spicy | (?:很|太|超|extra|不|够|最|好|more|less) ?spicy\b(?! ?[0-9]) | 辣 | spicy | 辣 | English | casual | all | 不要太 spicy。
+英文夹杂 | full | \bfull\b | 满了；全部的、顶配的（full loan, full spec） | full | 满了 | English | casual | all | Parking full 了。
+英文夹杂 | OMG | \bomg\b|oh ?my ?god | 天啊 | oh my god | 天哪 | English | online | all | OMG，这样快就卖完。
+英文夹杂 | btw | \bbtw\b|by ?the ?way | 顺便讲 | by the way | 对了 | English | online | all | Btw，明天公假。
+英文夹杂 | podcast | \bpodcasts?\b | 对谈节目 | podcast | 播客 | English | online | all | 驾车的时候听 podcast。
+英文夹杂 | quality | \bquality\b | 质量 | quality | 质量 | English | daily | all | 这个牌子 quality 比较稳。
+英文夹杂 | on time | \bon ?time\b | 准时 | on time | 准时, 准点 | English | casual | all | 巴士难得 on time。
+英文夹杂 | value | \bvalue\b | 价值 | value | 价值 | English | casual | all | 这架车的二手 value 很好。
+英文夹杂 | test drive | \btest ?drive\b | 试驾 | test drive | 试驾 | English | daily | all | 礼拜六去 test drive。
+英文夹杂 | pro | (?:很|好|真的|够|超|太|更|最|几|蛮|这么|这样|那么) ?pro\b | 专业，很会 | pro, skilled | 专业 | English | casual | all | 你剪片很 pro。
+英文夹杂 | bank | \bbank(?:ing)?\b | 银行 | bank | 银行 | English | daily | all | Bank 三点半就关。
+英文夹杂 | apply | \bapply\b(?! ?leave) | 申请 | apply | 申请 | English | daily | all | 上网 apply 就可以。
+英文夹杂 | drama | \bdramas?\b | 连续剧；夸张的事 | drama | 电视剧; 戏精 | English | casual | all | 不要这样 drama。
+英文夹杂 | camera / CCTV | \bcameras?\b|\bcctv\b | 相机、闭路电视 | camera, CCTV | 相机, 监控 | English | daily | all | 门口有 CCTV。
+英文夹杂 | fans | \bfans?\b | 粉丝；风扇 | fans; fan | 粉丝, 风扇 | English | online | all | 他有十万 fans。
+英文夹杂 | condition | \bcondition\b | 状况 | condition | 成色, 状况 | English | daily | all | 二手车看 condition。
+英文夹杂 | bonus | \bbonus\b | 花红；额外的好处 | bonus | 年终奖; 福利 | English | daily | all | 今年 bonus 有两个月。
+英文夹杂 | bill | (?:电|水|电话|水电|还|付|张|的) ?bills?\b|\bbills?\b(?=很|了|要|来|太) | 账单 | bill | 账单 | English | daily | all | 这个月电 bill 很高。

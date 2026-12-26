@@ -1,0 +1,149 @@
+马来借词 | boleh | \bboleh\b | 可以 | can | 行, 可以 | Malay | casual | all | 明天去 boleh 吗？
+马来借词 | tak boleh | \btak ?boleh\b | 不可以；不 | cannot; not | 不行 | Malay | casual | all | Tak boleh，老板会骂。
+马来借词 | suka | \bsuka\b | 喜欢 | like | 喜欢 | Malay | casual | all | 你 suka 就好。
+马来借词 | makan | \bmakan\b | 吃，吃饭 | eat | 吃饭 | Malay | casual | all | 走，去 makan。
+马来借词 | minum | \bminum\b | 喝 | drink | 喝 | Malay | casual | all | Minum 什么？
+马来借词 | jalan-jalan | \bjalan[- ]?jalan\b | 去逛逛，到处走走 | walk around | 逛逛, 溜达 | Malay | daily | all | 晚上去 jalan jalan。
+马来借词 | cuti | \bcuti\b | 放假 | leave, holiday | 放假 | Malay | casual | all | 下个礼拜 cuti。
+马来借词 | tolong | \btolong\b | 请，拜托 | please help | 拜托 | Malay | casual | all | Tolong 啦，帮我一次。
+马来借词 | kacau | \bkacau\b | 打扰，捣乱 | disturb | 捣乱 | Malay | casual | all | 不要 kacau 他做工。
+马来借词 | gaduh | \bgaduh\b | 吵架 | quarrel | 吵架 | Malay | casual | all | 他们又 gaduh 了。
+马来借词 | tahan | \btahan\b|大汉(?=不|吗) | 忍受；耐用 | endure | 忍, 扛得住 | Malay | casual | all | 这样热，我不 tahan。
+马来借词 | kantoi | \bkantoi\b | 被发现，穿帮 | busted | 露馅 | Malay | casual | all | 偷吃 kantoi 了。
+马来借词 | lepak | \blepak\b | 没事坐着聊天 | hang out | 闲坐 | Malay | casual | all | 晚上去 mamak lepak。
+马来借词 | sombong | \bsombong\b | 骄傲，不理人 | arrogant | 高冷, 傲慢 | Malay | casual | all | 他不是 sombong，是没有看到你。
+马来借词 | malu | \bmalu\b | 害羞，丢脸 | shy, ashamed | 害羞, 丢人 | Malay | casual | all | 唱歌走音，很 malu。
+马来借词 | gila | \bgila\b | 疯了；非常 | crazy | 疯了 | Malay | casual | all | 三百块一碗面？gila。
+马来借词 | bodoh | \bbodoh\b | 笨 | stupid | 笨 | Malay | rude | all | 不要当人家 bodoh。
+马来借词 | pandai | \bpandai\b|班代 | 聪明，会做 | clever | 聪明 | Malay | casual | all | 你很 pandai 讲话。
+马来借词 | susah | \bsusah\b | 难，麻烦 | difficult | 难 | Malay | casual | all | 找 parking 很 susah。
+马来借词 | senang | \bsenang\b | 容易；得空 | easy; free | 容易 | Malay | casual | all | 这个很 senang 做。
+马来借词 | habis | \bhabis\b | 完了，没了 | finished | 没了 | Malay | casual | all | 椰浆饭 habis 了。
+马来借词 | rosak | \brosak\b | 坏了 | spoilt | 坏了 | Malay | casual | all | 冷气 rosak，叫人来看。
+马来借词 | agak agak | \bagak(?:[- 2]*agak)?\b|aga ?aga | 大概，凭感觉 | roughly | 大概, 估摸着 | Malay | casual | all | 盐 agak agak 放就好。
+马来借词 | macam | \bmacam(?:[- ]?macam|2)?\b | 好像；各种各样 | like; all sorts | 好像, 各种 | Malay | casual | all | 你 macam 没有睡觉这样。
+马来借词 | bukan | \bbukan\b | 不是 | not | 不是 | Malay | casual | all | Bukan 我，是他。
+马来借词 | kawan | \bkawan\b | 朋友 | friend | 朋友 | Malay | casual | all | 大家都是 kawan。
+马来借词 | abang | \babang\b(?! ?johari) | 哥哥；叫马来大哥 | elder brother | 大哥 | Malay | casual | all | Abang，一包烟。
+马来借词 | kakak | \bkakak\b|\bkak\b | 姐姐；叫比自己大的马来女生，也叫家里的印尼帮佣 | elder sister | 大姐, 阿姨 | Malay | casual | all | 问那个 kakak 厕所在哪里。
+马来借词 | adik | \badik\b | 弟弟妹妹 | younger sibling | 小弟, 小妹 | Malay | casual | all | Adik，你几岁？
+马来借词 | makcik / pakcik | \bma?k ?cik\b|\bpa?k ?cik\b | 马来阿姨、马来大叔 | auntie, uncle | 大妈, 大叔 | Malay | casual | all | Makcik 卖的糕最好吃。
+马来借词 | kaki（搭子） | \bkaki\b(?! ?(?:bola|lima)) | 一起做某件事的伴 | buddy for an activity | 搭子 | Malay, Hokkien | casual | all | 我们是羽球 kaki。
+马来借词 | geng | \bgeng\b | 很厉害；也讲一群人 | very good at it; a gang | 厉害, 牛, 一伙人 | Malay, Cantonese | casual | all | 他打羽球很 geng。
+马来借词 | terima kasih | \bterima ?kasih\b | 谢谢 | thank you | 谢谢 | Malay | daily | all | Terima kasih，boss。
+马来借词 | selamat | \bselamat\b | 祝福语的开头 | greeting word | ……快乐 | Malay | daily | all | Selamat Hari Raya！
+马来借词 | cantik | \bcantik\b | 漂亮 | beautiful | 漂亮 | Malay | casual | all | 哇，今天 cantik。
+马来借词 | jom | \bjom\b | 走吧 | let's go | 走起 | Malay | casual | all | Jom，去吃宵夜。
+马来借词 | tapi | \btapi\b|\btetapi\b | 但是 | but | 但是 | Malay | casual | all | 好吃，tapi 贵。
+马来借词 | semua | \bsemua\b | 全部 | all | 全部 | Malay | casual | all | Semua 二十块。
+马来借词 | lagi | \blagi\b | 还，再 | more, again | 还, 再 | Malay | casual | all | 要 lagi 一包吗？
+马来借词 | setuju | \bsetuju\b | 同意 | agree | 同意 | Malay | casual | all | 我 setuju，不要再等。
+马来借词 | jangan | \bjangan\b|\bjgn\b | 不要 | don't | 别 | Malay | casual | all | Jangan 吵啦。
+马来借词 | ada | \bada\b | 有 | have | 有 | Malay | casual | all | 还 ada 吗？
+马来借词 | mana | \bmana\b | 哪里 | where | 哪儿 | Malay | casual | all | 你在 mana？
+马来借词 | sini / sana | \bsini\b|\bsana\b|\bsitu\b | 这里、那里 | here, there | 这儿, 那儿 | Malay | casual | all | 过来 sini。
+马来借词 | apa | \bapa\b(?! ?(?:bakar|khabar|kabar)) | 什么 | what | 什么 | Malay | casual | all | Apa？再讲一次。
+马来借词 | betul | \bbetul\b | 对，真的 | correct | 没错 | Malay | casual | all | 你讲的 betul。
+马来借词 | bagus | \bbagus\b | 很好 | good | 不错 | Malay | casual | all | 这次做得 bagus。
+马来借词 | teruk | \bteruk\b | 很糟，很惨 | terrible | 糟糕 | Malay | casual | all | 今天塞车很 teruk。
+马来借词 | panas | \bpanas\b | 热；生气 | hot | 热 | Malay | casual | all | 外面很 panas。
+马来借词 | sedap | (?<!mi )(?<!mee )(?<!mie )\bsedap\b | 好吃 | tasty | 好吃 | Malay | casual | all | 这个参巴很 sedap。
+马来借词 | murah / mahal | \bmurah\b|\bmahal\b | 便宜、贵 | cheap, expensive | 便宜, 贵 | Malay | casual | all | 这间比较 murah。
+马来借词 | kedai | \bkedai\b | 店 | shop | 店 | Malay | casual | all | 楼下 kedai 有卖。
+马来借词 | rumah | \brumah\b | 屋子 | house | 家 | Malay | casual | all | 回 rumah 才吃。
+马来借词 | kereta | \bkereta\b | 车 | car | 车 | Malay | casual | all | Kereta 拿去洗了。
+马来借词 | pening | \bpening\b | 头晕，烦 | giddy, troubled | 头疼 | Malay | casual | all | 看到账单就 pening。
+马来借词 | tipu | \btipu\b | 骗 | cheat | 骗 | Malay | casual | all | 他 tipu 你的啦。
+马来借词 | geli | \bgeli\b | 恶心；怕痒 | disgusting; ticklish | 恶心, 怕痒 | Malay | casual | all | 看到蟑螂很 geli。
+马来借词 | botak | \bbotak\b(?! ?(?:chin|鱼头|鱼|肉骨茶)) | 光头 | bald | 光头 | Malay | casual | all | 天气太热，他剪到 botak。
+马来借词 | longkang / 龙沟 | \blongkang\b|龙沟 | 水沟 | drain | 下水道, 水沟 | Malay, Hokkien | daily | all | 车轮掉进龙沟。
+马来借词 | kuih | \bkuih\b|\bkueh\b | 本地糕点 | local cakes | 糕点 | Malay | daily | all | 下午茶吃 kuih。
+马来借词 | alang alang | \balang\b | 反正都这样了，就顺便 | since we are already at it | 来都来了 | Malay | casual | east | Alang alang 出门了，去吃煎蕊。
+马来借词 | tu（那个） | \btuh?\b(?=[\u4e00-\u9fff ，。]|$) | 沙巴人用来指东西或加强语气 | that; Sabah emphasis | 那个 | Malay | casual | east | 很远 tu，不要去。
+马来借词 | syiok sendiri | s[yh]iok ?sendiri|自己爽|\bss\b(?=[\u4e00-\u9fff]) | 自我感觉良好 | full of oneself | 自嗨 | Malay | casual | all | 他是 syiok sendiri。
+马来借词 | berapa | \bberapa\b | 多少 | how much | 多少 | Malay | casual | all | 一公斤 berapa？
+马来借词 | baru | \bbaru\b(?=[\u4e00-\u9fff])(?!新|市|村) | 新的；刚刚 | new; just | 刚 | Malay | casual | all | 我 baru 到。
+马来借词 | balik kampung | \bbalik ?kampung\b | 过年过节回老家 | go back to hometown | 回老家 | Malay | daily | all | 大年二十八就 balik kampung。
+马来借词 | lobang | \blobang\b|\blubang\b | 洞；赚钱或好康的机会 | hole; good lead | 门路 | Malay | casual | all | 有好 lobang 要叫我。
+马来借词 | buaya | \bbuaya\b | 鳄鱼；花花公子 | womaniser | 渣男 | Malay | casual | all | 他是 buaya，你小心。
+福建借词 | paiseh | \bpai ?seh?\b|歹势|拍谢|派谢|拍谁 | 不好意思 | sorry, embarrassed | 不好意思 | Hokkien | casual | all | Paiseh，我迟到。
+福建借词 | kiasu | \bkiasu(?:ism)?\b|惊输 | 怕吃亏，什么都要抢先 | afraid of losing out | 怕吃亏 | Hokkien | casual | all | 五点就去排队，太 kiasu 了。
+福建借词 | kiasi | \bkiasi\b|惊死 | 怕死，太小心 | overly cautious | 胆小 | Hokkien | casual | all | 他很 kiasi，不敢坐过山车。
+福建借词 | bojio | \bbo ?jio\b|没有jio|没揪 | 有好事没有叫我 | didn't invite me | 不叫我 | Hokkien | casual | all | 去吃好料 bojio！
+福建借词 | bo pian | \bbo ?bian\b|\bbo ?pian\b | 没办法 | no choice | 没辙 | Hokkien | casual | all | Bo pian，老板叫我去。
+福建借词 | siao | \bsiao\b|\bxiao(?= ?的|啊)\b|起肖 | 疯了 | crazy | 有病 | Hokkien | rude | all | 你 siao 啊，这样晚还打来。
+福建借词 | sian | \bsian\b|\bsien\b|很先啊 | 很闷，没有力 | bored, fed up | 没劲 | Hokkien | casual | all | 礼拜一很 sian。
+福建借词 | jialat | \bjia ?lat\b | 惨了，很严重 | terrible, in trouble | 惨了 | Hokkien | casual | all | Jialat，忘记带 lesen。
+福建借词 | kaypoh | \bkay ?poh?\b|\bkpo+\b|\bkepoh?\b|鸡婆|\bbusy ?body\b | 八卦，多管闲事 | busybody | 多管闲事 | Hokkien | casual | all | 不要这样 kaypoh。
+福建借词 | cincai | \bcin ?cai\b|\bchin ?chai\b|\bincai\b|清采|凊彩 | 随便 | anyhow, up to you | 随便 | Hokkien | casual | all | Cincai 啦，我都可以。
+福建借词 | lansi | \blan ?si\b|懒屎|懒si|\bhiao ?lan\b | 嚣张，欠打 | cocky | 拽, 欠揍 | Hokkien, Cantonese | rude | all | 他讲话很 lansi。
+福建借词 | ah beng / ah lian | \bah ?beng\b|\bah ?lian\b | 打扮和讲话很江湖的男生、女生，有看不起人的意思 | flashy street boy or girl | 精神小伙, 精神小妹 | Hokkien | casual | all | 他以前是 ah beng。
+福建借词 | paikia | \bpai ?ki?a\b|歹囝|歹仔 | 小混混 | street gangster type | 小混混 | Hokkien | casual | all | 他样子像 paikia，其实很有礼貌。
+福建借词 | ang moh | \bang ?mo+h?\b|红毛(?!丹|猩|狗|猫) | 洋人 | Westerner | 老外 | Hokkien | casual | all | 他嫁给 ang moh。
+福建借词 | suay | \bsuay\b|\bsui\b(?=啊|了|到) | 倒霉 | unlucky | 倒霉 | Hokkien | casual | all | 今天很 suay，车又死火。
+福建借词 | heng | \bheng\b(?= ?(?:ong|你|我|他|没|有|啊|到|就|，))|很 ?heng\b | 幸好；也讲兴旺（新年祝福 heng ong huat） | lucky, luckily | 幸亏 | Hokkien | casual | all | Heng 你提醒我，不然就迟到了。
+福建借词 | huat | \bhuat\b|\bheng ?ong\b|发啊 | 发财，喊出来的 | prosper! | 发财 | Hokkien | casual | all | 新年快乐，huat 啊！
+福建借词 | sibeh | \bsi ?beh\b|\bsibei\b | 非常 | very, damn | 超级, 非常 | Hokkien, Teochew | rude | all | 今天 sibeh 热。
+福建借词 | xia suay | \bx?s?ia ?s[ou][iae]y?\b|下衰|泻衰|卸衰|\bmalu ?fey\b | 丢脸 | shameful | 丢人 | Hokkien | casual | all | 在外面吵架，很 xia suay。
+福建借词 | bo liao | \bbo ?liao\b | 无聊，做无谓的事 | pointless, bored | 无聊 | Hokkien | casual | all | Bo liao 才去跟他吵。
+福建借词 | 不 tahan | \b(?:buay|beh|boh?|mai) ?tahan\b|不 ?tahan|北达汉|北大汉|北打喊|被打喊|北大罕 | 受不了 | can't stand it | 受不了 | Hokkien, Malay | casual | all | 这个味道我不 tahan。
+福建借词 | kiam siap | \b(?:kiam|giam) ?siap\b|咸涩 | 小气 | stingy | 抠门 | Hokkien | casual | all | 不要这样 kiam siap。
+福建借词 | lao sai | \blao? ?sai\b|\blausai\b|烙赛|漏屎|落屎|漏赛 | 拉肚子 | diarrhoea | 拉肚子 | Hokkien | casual | all | 吃太辣，整晚 lao sai。
+福建借词 | kut（kòk） | (?<!bak )(?<!bah )(?<=[\u4e00-\u9fff ])kut\b | 北马人放在句尾，大概是「吧」 | northern sentence ending, 'I guess' | 吧 | Hokkien | casual | north | 他去吃饭了 kut。
+福建借词 | 公司（分享） | 一起公司|(?<![全个间家])公司(?:吃|喝)|公私(?:吃|/)|\bkongsi\b | 一起分着吃、分着用 | share together | 拼着吃 | Hokkien, Malay | casual | all | 这碗很大，我们公司吃。
+福建借词 | 落跑 | 落跑 | 逃走 | run away | 溜了 | Hokkien | casual | all | 要还钱的时候他就落跑。
+福建借词 | 好康 | 好康 | 好处，优惠 | a good deal | 福利, 好处 | Hokkien | casual | all | 有好康记得分享。
+福建借词 | 阿嫲 | 阿嫲|阿嬷|\bah ?ma\b | 奶奶、外婆 | grandmother | 奶奶, 姥姥 | Hokkien | daily | all | 阿嫲煮的最好吃。
+福建借词 | 阿公 | 阿公|\bah ?gong\b|\bah ?kong\b | 爷爷、外公 | grandfather | 爷爷, 姥爷 | Hokkien | daily | all | 阿公每天去茶室喝咖啡。
+福建借词 | 婆婆 / 公公 | 公公婆婆|婆婆公公 | 外公、外婆；有些家庭叫爷爷奶奶也用 | grandma, grandpa | 姥姥, 姥爷, 奶奶, 爷爷 | Cantonese | daily | central | 放假回去看公公婆婆。
+福建借词 | atas | \batas\b | 高级，有钱人的感觉 | posh | 高大上 | Malay | casual | all | 这间餐厅看起来很 atas。
+福建借词 | suaku | \bsua ?ku\b|\bsuagu\b|山龟 | 没见过世面 | country bumpkin | 土包子 | Hokkien | casual | all | 我很 suaku，第一次坐商务舱。
+福建借词 | chio | \bchio\b(?!u) | 漂亮的女生 | pretty (girl) | 漂亮 | Hokkien | casual | all | 他女朋友很 chio。
+福建借词 | gao dim | \bgao ?d[ie]m\b|\bgao ?tim\b|搞掂 | 搞定 | get it done | 搞定 | Cantonese | casual | all | 十分钟 gao dim。
+福建借词 | yaya papaya | \bya ?ya\b|\byaya ?papaya\b | 爱炫耀 | show-off | 嘚瑟 | Malay, Hokkien | casual | all | 不要 yaya，等下跌倒。
+广东借词 | 够力 | 够力|勾力|\bkao ?lat\b|\bgao ?lat\b | 很厉害；很严重 | intense, serious | 够劲, 够呛 | Hokkien, Cantonese | casual | all | 今天塞车塞到够力。
+广东借词 | 够胆 | 够胆 | 有胆量 | dare to | 有种, 敢 | Cantonese | casual | all | 够胆你就试。
+广东借词 | 衰 | (?:很|太|真|够|这样|这么|酱|最|好|又)衰|衰(?:到|仔|啊|鬼|人|神|运|佬|咯) | 倒霉；坏 | unlucky; bad | 倒霉 | Cantonese | casual | all | 今天很衰，跌了钱包。
+广东借词 | 阴功 | 阴功|\byam ?gong\b | 可怜，造孽 | poor thing | 造孽 | Cantonese | casual | central | 阴功，这么小就要打工。
+广东借词 | ponteng / 走堂 | 走堂|\bponteng\b | 逃课 | skip class | 翘课 | Malay, Cantonese | casual | all | 以前常常 ponteng 去打机。
+广东借词 | 拍拖 | 拍拖|\bpak ?tor?\b | 谈恋爱 | dating | 谈恋爱, 处对象 | Cantonese | daily | all | 他们拍拖八年了。
+广东借词 | 孤寒 | 孤寒 | 小气 | stingy | 抠门 | Cantonese | casual | all | 老板很孤寒，茶水都要算钱。
+广东借词 | 吹水 | 吹水|车大炮|\bchui ?sui\b | 聊天；讲大话 | chit-chat; boast | 聊天, 吹牛 | Cantonese | casual | all | 晚上去 mamak 吹水。
+广东借词 | 放飞机 | 放飞机|放我飞机|放人飞机|\bffk\b|\bfong ?fei ?kei\b | 约好了不来 | stand someone up | 放鸽子 | Cantonese | casual | all | 他又放我飞机。
+广东借词 | 有没有搞错 | 有没有搞错|有冇搞错|没有搞错 | 太过分了吧 | are you serious | 开什么玩笑 | Cantonese | casual | all | 一杯水八块，有没有搞错？
+广东借词 | 黐线 | 黐线|痴线|\bchi ?sin\b|七仙(?!女|岭)|黐孖筋 | 神经病 | crazy | 有病吧 | Cantonese | casual | all | 黐线，半夜三点还在唱歌。
+广东借词 | 激气 | 激气|激到|激死 | 令人生气 | infuriating | 气人 | Cantonese | casual | central | 讲来讲去都不听，激气。
+广东借词 | 搞搞震 | 搞搞震 | 捣蛋 | mess around | 瞎折腾 | Cantonese | casual | all | 不要在店里搞搞震。
+广东借词 | 顶不顺 | 顶不顺|顶唔顺 | 受不了 | can't take it | 受不了 | Cantonese | casual | all | 这样热，我顶不顺。
+广东借词 | 收皮 | 收皮|\bsau ?pei\b | 没有希望了，算了吧；也用来叫人滚开，不礼貌 | call it a day; give up | 没戏了, 滚开 | Cantonese | rude | central | 这个价钱卖不出，收皮啦。
+广东借词 | 执 | 执(?:到|好|一下|东西|垃圾|屋|生|头|死|笠|包袱|漏) | 收拾；捡到 | tidy up; pick up | 收拾, 捡 | Cantonese | daily | central | 出门前执好东西。
+广东借词 | 大佬 | 大佬|\bdai ?lo\b | 大哥，老大 | big brother, boss | 大哥 | Cantonese | casual | all | 大佬，帮帮忙啦。
+广东借词 | 老友 | 老友(?!记|粉|鬼|们) | 很熟的朋友 | old friend | 老朋友 | Cantonese | casual | all | 我们是三十年老友。
+广东借词 | 头先 | 头先|\btau ?sin\b | 刚才 | just now | 刚才 | Cantonese | daily | central | 头先你讲要去哪里？
+广东借词 | 论尽 | 论尽|论尊|轮尽|\bl[ue]n ?ch?z?[uo]n\b | 笨手笨脚 | clumsy | 毛手毛脚 | Cantonese | casual | central | 我很论尽，常常打破杯子。
+广东借词 | 阻住 | 阻住|阻到|阻碍我 | 挡着 | block, get in the way | 挡着 | Cantonese | daily | central | 你的车阻住人家。
+广东借词 | 大把 | (?<![着着一])大把(?!年|头|钱|大把) | 很多 | plenty | 一大堆 | Cantonese | casual | all | 这种店大把，慢慢找。
+广东借词 | 抵死 | 抵死 | 活该；好笑得过瘾 | serves you right; wickedly funny | 活该 | Cantonese | casual | central | 自己不听，抵死。
+广东借词 | 鬼懂 | 鬼(?:知道|懂|要|叫|理|想|信)|谁鬼 | 谁知道、谁要 | who knows, who cares | 鬼知道 | Local | casual | all | 鬼懂他去了哪里。
+广东借词 | 识 | (?:不|会|我|你|都|也|很|才)识(?:讲|听|做|吃|去|的|看|得|货)|识做|识货|识讲 | 会、懂 | know how to | 会, 懂 | Cantonese | casual | central | 你识做的啦。
+广东借词 | 成日 | 成日|\bseng ?yat\b | 整天，常常 | always, all day | 老是 | Cantonese | casual | central | 他成日讲要减肥。
+广东借词 | 求其 | 求其|\bkau ?kei\b | 随便 | anyhow | 随便 | Cantonese | casual | central | 求其吃一点就好。
+广东借词 | 发梦 | 发梦 | 做梦 | dream | 做梦 | Cantonese | casual | all | 中头奖？你发梦啦。
+广东借词 | 粗口 | 粗口 | 脏话 | swear words | 脏话 | Cantonese | daily | all | 不要在小孩面前讲粗口。
+广东借词 | 帮衬 | 帮衬 | 光顾 | patronise | 光顾 | Cantonese | daily | all | 谢谢老客户一直来帮衬。
+广东借词 | 帮手 | (?<!好)帮手(?=做|搬|看|拿|煮|卖|洗|一下|顾|推|弄)|(?:来|去|要|会|可以|叫我|叫你)帮手 | 帮忙；助手 | help; helper | 帮忙 | Cantonese | daily | all | 过年大家回来帮手。
+广东借词 | 手信 | 手信 | 旅行带回来的礼物 | souvenir, edible gifts | 特产, 伴手礼 | Cantonese | daily | all | 去怡保买鸡仔饼做手信。
+广东借词 | 生性 | (?:很|好|更|最|这么|那么|要|会)生性|生性(?=一点|的孩|了|啊)|生生性性 | 懂事 | well-behaved, sensible | 懂事 | Cantonese | casual | central | 孩子生性，妈妈就开心。
+广东借词 | 讲笑 | 讲笑(?!话) | 开玩笑 | joking | 开玩笑 | Cantonese | daily | all | 讲笑罢了，不要当真。
+广东借词 | 走佬 | 走佬|\bchao ?lo\b|\bcabut\b | 溜走，跑路 | run off | 跑路 | Cantonese | casual | central | 欠钱的人走佬了。
+广东借词 | oligadai | \boli(?:ga|ka|gu|ko)\w*|阿弥揭谛|阿弥吉帝 | 幸好，谢天谢地 | thank goodness | 谢天谢地 | Cantonese | old | all | 找到钱包，oligadai。
+广东借词 | 没眼看 | 没眼看|冇眼睇|no ?eye ?see | 看不下去 | can't bear to look | 辣眼睛 | Cantonese | casual | all | 他跳舞跳到没眼看。
+广东借词 | 靓仔 / 靓女 | 靓仔|靓女|\bleng ?zai\b|\bleng ?lui\b | 帅哥、美女，做生意的人也这样叫客人 | handsome, pretty; friendly address | 帅哥, 美女 | Cantonese | casual | all | 靓仔，要喝什么？
+广东借词 | 靓 | 靓(?!仔|女|颖|丽) | 漂亮，质量好 | nice, good quality | 漂亮 | Cantonese | casual | all | 今天的菜很靓。
+广东借词 | 边皮 | 边皮|\bbin ?pei\b | 旁边 | the side | 旁边 | Cantonese | casual | central | 放在边皮就好。
+广东借词 | 仆街 | 仆街|扑街|\bpok ?kai\b|\bpokai\b | 没钱；也是骂人的话 | broke; also a curse | 完蛋 | Cantonese | rude | all | 生意仆街了，要从头来过。
+广东借词 | kena | \bkena\b|肯那 | 碰到不好的事，被…… | get hit by something bad | 被, 遭, 摊上 | Malay | casual | all | 他泊在路边 kena saman。
+广东借词 | potong / 斩 | \bpotong\b|斩(?:到我|客|头价) | 被斩：被算贵；切 | get overcharged; cut | 宰客 | Malay, Cantonese | casual | all | 游客区吃海鲜，被斩到很惨。
+广东借词 | 傻的 | (?<!傻)傻的(?:啊|咩|吗|啦|哦|咯)|你傻的|是傻的|傻仔|傻佬 | 笑对方笨，熟人之间用 | silly, teasing | 傻瓜 | Cantonese | casual | all | 你傻的，半夜去买榴梿。
+广东借词 | 太得空 | (?:太|很|这么|这样|酱)得空|吃饱没事|吃太饱|吃饱太 | 太闲，做无谓的事 | nothing better to do | 吃饱了撑的 | Hokkien, Cantonese | casual | all | 吃饱没事做，去跟陌生人吵架。
+福建借词 | 山芭 | (?<!半)山芭 | 偏僻的地方 | remote rural place | 山沟, 乡下 | Local | casual | all | 以前这边是山芭，现在起了 condo。

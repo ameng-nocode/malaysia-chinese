@@ -1,0 +1,212 @@
+[
+ {
+  "word": "小伙伴",
+  "channels": 2,
+  "own_words": 1,
+  "use": "大家、朋友",
+  "note": ""
+ },
+ {
+  "word": "家人们（叫观众）",
+  "channels": 0,
+  "own_words": 0,
+  "use": "大家",
+  "note": ""
+ },
+ {
+  "word": "亲（叫客人）",
+  "channels": 3,
+  "own_words": 0,
+  "use": "你、老板",
+  "note": ""
+ },
+ {
+  "word": "绝绝子",
+  "channels": 1,
+  "own_words": 0,
+  "use": "真的很好吃、真的很美",
+  "note": ""
+ },
+ {
+  "word": "小票",
+  "channels": 0,
+  "own_words": 0,
+  "use": "receipt、单",
+  "note": ""
+ },
+ {
+  "word": "服务区（高速）",
+  "channels": 1,
+  "own_words": 1,
+  "use": "休息站、R&R",
+  "note": ""
+ },
+ {
+  "word": "次日",
+  "channels": 1,
+  "own_words": 0,
+  "use": "第二天；知道是几号就写日期",
+  "note": ""
+ },
+ {
+  "word": "立减",
+  "channels": 1,
+  "own_words": 0,
+  "use": "扣、减",
+  "note": ""
+ },
+ {
+  "word": "包邮",
+  "channels": 3,
+  "own_words": 1,
+  "use": "免邮",
+  "note": ""
+ },
+ {
+  "word": "办卡、月卡（健身房、美容院）",
+  "channels": 0,
+  "own_words": 0,
+  "use": "报名、一个月的 membership、配套",
+  "note": "卖点那一句最容易漏掉"
+ },
+ {
+  "word": "订购",
+  "channels": 1,
+  "own_words": 0,
+  "use": "下单、order",
+  "note": "「下单」大马人也讲"
+ },
+ {
+  "word": "困（想睡）",
+  "channels": 0,
+  "own_words": 0,
+  "use": "想睡、很累",
+  "note": ""
+ },
+ {
+  "word": "对象（男女朋友）",
+  "channels": 5,
+  "own_words": 1,
+  "use": "男朋友、女朋友",
+  "note": "不知道是男是女，不要自己猜：聊天写「带个人回来给我看」，其他留着「对象」"
+ },
+ {
+  "word": "媳妇（指太太）",
+  "channels": 0,
+  "own_words": 0,
+  "use": "老婆、太太",
+  "note": "在大马「媳妇」是儿子的太太"
+ },
+ {
+  "word": "大伙儿",
+  "channels": 2,
+  "own_words": 0,
+  "use": "大家",
+  "note": ""
+ },
+ {
+  "word": "咱们",
+  "channels": 3,
+  "own_words": 0,
+  "use": "我们",
+  "note": ""
+ },
+ {
+  "word": "啥",
+  "channels": 25,
+  "own_words": 7,
+  "use": "什么",
+  "note": ""
+ },
+ {
+  "word": "忒、贼（很）",
+  "channels": 0,
+  "own_words": 0,
+  "use": "很、超",
+  "note": ""
+ },
+ {
+  "word": "性价比",
+  "channels": 14,
+  "own_words": 12,
+  "use": "很值得、很划算",
+  "note": ""
+ },
+ {
+  "word": "小区",
+  "channels": 4,
+  "own_words": 2,
+  "use": "住宅区、taman、condo",
+  "note": "「小区楼下」写「在住宅区里面」，自己的家写「我家楼下」"
+ },
+ {
+  "word": "下单",
+  "channels": 10,
+  "own_words": 4,
+  "use": "order",
+  "note": ""
+ },
+ {
+  "word": "给力",
+  "channels": 12,
+  "own_words": 3,
+  "use": "够力、厉害",
+  "note": ""
+ },
+ {
+  "word": "牛（厉害）",
+  "channels": 10,
+  "own_words": 3,
+  "use": "厉害、很强",
+  "note": ""
+ },
+ {
+  "word": "特别（+ 形容词）",
+  "channels": 17,
+  "own_words": 3,
+  "use": "很",
+  "note": ""
+ },
+ {
+  "word": "还是得、就得",
+  "channels": 15,
+  "own_words": 4,
+  "use": "还是要、就要",
+  "note": ""
+ },
+ {
+  "word": "人工智能",
+  "channels": 2,
+  "own_words": 1,
+  "use": "AI",
+  "note": ""
+ },
+ {
+  "word": "评论区",
+  "channels": 8,
+  "own_words": 1,
+  "use": "留言区",
+  "note": ""
+ },
+ {
+  "word": "私信",
+  "channels": 0,
+  "own_words": 0,
+  "use": "PM、发讯息",
+  "note": ""
+ },
+ {
+  "word": "精装修、拎包入住",
+  "channels": 0,
+  "own_words": 0,
+  "use": "全部装修好了、fully furnished",
+  "note": ""
+ },
+ {
+  "word": "平米、平方米（房子）",
+  "channels": 1,
+  "own_words": 0,
+  "use": "方尺",
+  "note": "数字不要自己换，写在「要你决定的」：95 平方米大约 1,023 方尺"
+ }
+]

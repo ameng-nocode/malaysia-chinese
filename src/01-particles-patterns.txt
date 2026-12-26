@@ -1,0 +1,77 @@
+语气词 | 啦 | 啦(?!啦) | 句尾，语气放软或者肯定，大马用得特别多 | softener or emphasis at the end | 了, 吧 | South | daily | all | 没有问题的啦。
+语气词 | 咯 | 咯 | 理所当然，「就是这样啊」 | obviously, that is how it is | 呗, 喽 | Cantonese | daily | all | 不够钱就不要买咯。
+语气词 | lor | \blor+\b|\blo\b(?= *(?:$|[，,。！!？?/~])) | 「咯」的写法，网上和讯息常用 | the same as 咯, in chats | 呗 | Cantonese | online | all | 他不来就算了 lor。
+语气词 | 咩 | 咩(?!咩) | 反问，不太相信 | is it? really? | 吗, 难道 | Cantonese | daily | all | 你以为钱从天上掉下来的咩？
+语气词 | meh | \bmeh+\b | 「咩」的写法 | the same as 咩, in chats | 吗 | Cantonese | online | all | 这样也可以 meh？
+语气词 | lah | \blah+\b|\bla+\b | 「啦」的写法 | the same as 啦, in chats | 啦 | Malay, South | online | all | 不要紧 lah。
+语气词 | leh | \bleh+\b | 有点不满，或者反问 | mild protest or doubt | 呢, 呀 | Hokkien | online | all | 我也想去 leh。
+语气词 | 咧 | 咧 | 「呢」的讲法，追问或者反驳 | what about; then what | 呢 | Hokkien | daily | all | 我的份咧？
+语气词 | hor | \bhor+\b | 要对方同意，或者停一下 | right? you see... | 对吧 | Hokkien | casual | all | 你记得 hor，不要迟到。
+语气词 | weh / wei | \bweh+\b|\bwoi+\b|\bwei\b(?=[，,！!？?]) | 叫人，或者表示惊讶 | hey, oh man | 喂, 哎 | Cantonese, Malay | casual | all | Weh，真的假的？
+语气词 | walao | wa+h? ?la+[ou]+|哇佬|哇唠|哇捞|\bwah? ?liew\b | 惊讶或者受不了的感叹 | wow, oh my goodness | 我去, 天哪 | Hokkien | casual | all | Walao，这样也能排两个钟。
+语气词 | aiyo | \bai ?yo+h?\b|\baiya+h?\b|\baiyer\b | 可惜、心疼、受不了 | oh dear | 哎呀 | South | casual | all | Aiyo，又忘记带锁匙。
+语气词 | alamak | \balama+k+\b|阿拉妈 | 糟糕，忘记了 | oh no | 糟了 | Malay | casual | all | Alamak，钱包放在家。
+语气词 | choi | \bcho+i+\b|啋|大吉利是 | 听到不吉利的话马上讲的 | touch wood | 呸呸呸 | Cantonese | casual | all | Choi！不要乱讲。
+语气词 | 罢了 | 罢了 | 就这样，没有更多，放在句尾 | only, just | 而已 | South | daily | all | 三块钱罢了。
+语气词 | 吧了 | 吧了 | 「罢了」的另一种写法 | another spelling of 罢了 | 而已 | Local | online | all | 开玩笑吧了。
+语气词 | ……的啦 | 的啦 | 安慰或者肯定 | reassuring or certain | 的 | South | daily | all | 可以的啦，不用怕。
+语气词 | ……了啦 | 了啦 | 有点不耐烦，或者催人 | already lah | 了 | South | daily | all | 够了啦，吃不完。
+语气词 | ……来的 | (?:什么|东西|车|人|领袖|这个|古董|真|假)(?:货)?来的(?!时候|朋友|人) | 说明这个是什么 | it is a ... | 是…… | Cantonese | daily | all | 这个是什么东西来的？
+语气词 | 是咩 | 是咩|是 ?meh | 真的吗，有点怀疑 | is it? | 是吗 | Cantonese | casual | all | 是咩？我怎么没听过。
+语气词 | 对咯 | 对咯|是咯|对 ?lor|yalor|ya ?lor|yea ?loh? | 就是这样，同意 | exactly | 对啊 | Cantonese | daily | all | 对咯，我早就讲了。
+语气词 | 好咯 | 好咯|好 ?lor|ok ?lor|ok咯 | 好吧，有点勉强 | fine then | 好吧 | Cantonese | daily | all | 好咯，听你的。
+语气词 | OK 啦 | ok ?(?:啦|la+h?\b|的啦) | 还可以；没问题 | it's fine | 还行 | English | casual | all | 味道 OK 啦，不会很特别。
+语气词 | 酱 | (?<![鲜辣甜虾茄豆椰花肉巴麻面蚝鱼黑果沙蘸酱蒜芝])酱(?=[，,。！!？? ]|$|啊|咯|的|就|也|讲|做|子|啦|吗|咩|会)|是酱|要酱|酱子 | 「这样」讲快了变成一个字 | like this (short for 这样) | 这样 | South | online | all | 酱就可以了啊？
+语气词 | 酱 + 形容词 | 酱(?:多|贵|久|快|好|大|美|早|晚|迟|难|远|辣|便宜|厉害|容易|衰|热|小|少|高|帅|可爱|恐怖|论|夸张|简单|严重|重|累|笨|惨) | 「这么……」 | so (expensive...) | 这么 | South | online | all | 酱贵，抢钱咩？
+语气词 | 酿 | 酿(?:多|贵|久|快|好|大|难|远|厉害|容易|简单)|没有酿 | 「那样」讲快了变成一个字 | short for 那样 | 那么 | South | online | all | 没有酿难啦。
+语气词 | liao | \bliao\b | 福建话的「了」，表示已经 | already | 了 | Hokkien | casual | all | 吃饱 liao，走咯。
+句型 | ……先（放后面） | (?<![首优领祖事原率预])(?:去|吃|喝|看|讲|走|做|等|买|拿|凉|休息|睡|问|试|算|回|洗|来|停|放|下|饭|水|厕所|车|油|钱)先(?=[，,。！!？? ]|$|啦|咯|啊|才) | 「先」放在动作后面 | do this first | 先…… | Cantonese | daily | all | 等下，我去厕所先。
+句型 | 有 + 动作 | (?:我|你|他|她|们|家|人|都|也|真的)有(?:看|听|去|做|问|讲|吃|买|试|跟|学|拍|放|写|用|来(?!自)|带|拿|叫|打|发|开)(?!法|点|力|意|门|关|头|病) | 用「有」表示已经做了 | did (something) | ……了, ……过 | Hokkien | daily | all | 我有跟他讲。
+句型 | 有没有 + 动作 | 有没有(?:看|听|去|做|问|讲|吃|买|试|来|带|拿|跟|开|写|打|用|睡)(?!过) | 问做了没有 | did you...? | ……了吗 | Hokkien | daily | all | 你有没有带雨伞？
+句型 | 讲（代替「说」） | (?:我|你|他|她|们|人|家|要|会|想|都|有|先|再|来|就|他妈|别人|人家|老板|妈|不要|没有|一直|乱|敢|够)讲(?!座|师|究|义|解|话|台|堂|道) | 说话一律用「讲」 | say, tell | 说 | Cantonese, Hokkien | daily | all | 他昨天跟我讲不来了。
+句型 | 不懂（不知道） | 不懂(?:为什么|为何|是不是|要|怎样|怎么|他|你|她|什么|哪|几|谁|有没有|可以|会|去|在|能|是|自己|从|还|这|那|跑|到底) | 「不懂」就是「不知道」 | don't know | 不知道 | Local | daily | all | 我不懂他几时回来。
+句型 | 几时 | 几时 | 什么时候 | when | 什么时候 | Cantonese, Hokkien | daily | all | 你几时得空？
+句型 | 几多 | 几多(?!年来) | 多少 | how much, how many | 多少 | Cantonese | casual | central | 这个几多钱？
+句型 | 做么 | 做么|做莫|做 ?mo\b|zuo ?mo\b|做mo|\bzomok?\b | 为什么；怎么了 | why; what's wrong | 为什么, 干嘛 | Cantonese | daily | all | 你做么不讲话？
+句型 | 会贵 / 不会贵 | 会贵(?!族|宾|州|重|妇)|会不会贵(?!族|宾|州|重) | 用「会」问或者讲感觉 | is it (expensive)? it isn't | 贵吗, 不贵 | Hokkien | daily | all | 会很贵吗？不会贵啦。
+句型 | 不够 + 名词 | 不够(?:钱|位|人|时间|水|料|力|睡|地方|油|票|货) | 「不够」放前面 | not enough (money...) | 钱不够 | Cantonese | daily | all | 不够位坐，要等。
+句型 | 多过 | 多过 | 比……多 | more than | 比……多 | Cantonese | daily | all | 看的人多过买的人。
+句型 | 好过 | 好过(?!了|来|年|的|吗|一点|些) | 比……好 | better than | 比……好 | Cantonese | daily | all | 有做好过没有做。
+句型 | 去到 | 去到 | 到了某个地方或者某个程度 | reach | 到了 | Cantonese | daily | all | 去到那边已经关门了。
+句型 | 搞到 | 搞到(?!底|手|钱|了$)|弄到(?=我|他|你|很|酱|这样|整) | 结果变成这样 | end up, cause | 搞得, 弄得 | Cantonese | daily | all | 搞到我整晚没睡。
+句型 | 等下 | 等下(?!次|一|个) | 过一阵子 | later, in a while | 待会儿 | South | daily | all | 等下我打给你。
+句型 | 不用紧 | 不用紧 | 没关系 | never mind | 没关系 | Local | daily | all | 不用紧，下次才算。
+句型 | 没有 + 动作 | 没有(?:看|听|去|做|问|讲|吃|买|来|拿|开|用|睡|换|写|带|放|中|跟|打|骗|叫|教|读|学)(?!法|意|点|力) | 口语也讲完整的「没有」 | didn't | 没 | South | daily | all | 我没有看，不知道。
+句型 | 才来 + 动作 | 才来(?:讲|做|买|怪|后悔|抱怨|找|看|学|哭|救|想|担心|问|补) | 太迟才做 | only (do it) when too late | 才 | South | daily | all | 出事了才来后悔。
+句型 | 下次才 / 明天才 | (?:下次|明天|等下|迟点|后天|今天|礼拜.|过年|以后)才(?:来|去|讲|做|买|吃|看|还|算|拿|给|问|打) | 用「才」表示往后推 | (do it) then, later | 再 | Local | daily | all | 今天很累，明天才做。
+句型 | 迟点 | 迟点|迟一点|迟些 | 晚一点 | later on | 晚点 | Cantonese | daily | all | 我迟点到，你们先吃。
+句型 | 迟（代替「晚」） | (?:太|很|这样|这么|酱|会|不会|最|更|比较|已经|来)迟(?!早|钝|疑|到)|迟了 | 晚了 | late | 晚 | Cantonese | daily | all | 太迟了，店关了。
+句型 | 乱乱 + 动作 | 乱乱(?:来|讲|做|买|吃|写|放|丢|走|开|花|骂|搞|跑|拍|弄|猜|按|唱|画|去|教|停|投) | 没有想好就做 | do it carelessly | 瞎……, 乱…… | Local | daily | all | 不要乱乱讲。
+句型 | ……到要死 | 到要死(?!要活)|到会死 | 非常 | to death, extremely | ……死了 | Cantonese, Hokkien | casual | all | 热到要死。
+句型 | ……到（形容程度） | (?:吓|笑|累|气|热|冷|痛|忙|做|等|塞|吃|讲|哭|辣|贵)到(?:我|他|你|要死|半死|不行|不要不要|很|傻|哭|笑|酱|醉|饱) | 用「到」不用「得」 | so ... that | 得 | Cantonese, Hokkien | daily | all | 辣到我流眼泪。
+句型 | 够 + 形容词 | 够(?:难|美|帅|辣|贵|爽|恐怖|白|笨|衰|惨|好笑|xia|癫|可怜|狠|臭|恶心|远|热|傻|大胆|脏|正) | 「够」当「真的很」 | really (something) | 真……, 够……的 | Cantonese | casual | all | 走到那边，够远咯。
+句型 | 有够 | 有够 | 真的很 | really, so | 真够 | Hokkien | casual | all | 这间有够难停车。
+句型 | 蛮 | 蛮(?:好|多|贵|大|难|辣|远|有|不错|便宜|累|特别|久|喜欢|重|开心|cute|fun|常|搞笑|可爱|像|准|厉害|可惜|快) | 相当 | quite | 挺 | South | daily | all | 这间蛮好吃的。
+句型 | 几（挺） | 几(?:厉害|好|美|爽|好笑|好看|好吃|贵|大|难|搞笑)(?:下|咯|哦|吓|la|一下)|几好的|几厉害的 | 「几」当「挺」 | quite | 挺 | Cantonese | casual | central | 他煮的几好吃下。
+句型 | 不要（代替「别」） | 不要(?:这样|讲|吵|乱|怕|紧张|去|买|再|客气|骗|来|跟|看|酱|笑|给|忘记|担心|放弃|以为|小看|浪费|生气|哭|走|动) | 劝人停，用「不要」 | don't | 别 | South | daily | all | 不要吵，在开会。
+句型 | 拿多一个（动作 + 多） | (?:拿|给|买|做|吃|喝|放|等|加|赚|睡|叫|试|开|存|讲|学|拍|来|走|读|带|留|送|住|玩|写|用)多(?:一|两|三|几|点|些)(?!半|少) | 「多」放在动作后面 | one more | 多拿一个 | Cantonese | daily | all | 老板，拿多一双筷子。
+句型 | 吃少一点（动作 + 少） | (?:拿|给|买|做|吃|喝|放|加|赚|睡|叫|开|花|讲|用|玩|看|来)少(?:一|两|三|几|点|些)(?!半) | 「少」放在动作后面 | a bit less | 少吃一点 | Cantonese | daily | all | 晚上吃少一点。
+句型 | 怎样（代替「怎么」） | 怎样(?=弄|做|赚|教|办|用|去|讲|走|算|写|开|买|玩|吃|来|看|选|知道|会) | 口语用「怎样」 | how | 怎么 | South | daily | all | 这个怎样用？
+句型 | 是怎样 | (?:是|要|到底)怎样(?= *(?:$|[，,。！!？?/~]|啊|咧|啦|咯)) | 放在句尾问情况，有时候带火气 | what is it like; what's going on | 怎么样, 怎么回事 | South | daily | all | 你现在是怎样？
+句型 | 这样（代替「这么」） | 这样(?:多|贵|大|快|久|难|远|辣|早|迟|便宜|好|厉害|少|小|高|简单|夸张|重|热|严重|恐怖|容易|美|累|笨|辛苦|便利|方便|可爱|惨|可怜|慢|强|认真|晚)(?!的话) | 「这样贵」就是「这么贵」 | so (this expensive) | 这么 | South | daily | all | 这样贵，不要买啦。
+句型 | 那样（代替「那么」） | 那样(?:多|贵|大|快|久|难|远|辣|早|厉害|小|高|简单|夸张|重|热|严重|容易|累|辛苦|方便|慢|强|好(?!像|呢)) | 「没有那样贵」就是「没那么贵」 | not that ... | 那么 | South | daily | all | 没有那样难，试了就懂。
+句型 | 好像……这样 | 好像[^，,。！!？?]{1,12}(?:这样|酱)(?![多大贵快子]) | 像……一样 | like, as if | 跟……似的 | South | daily | all | 他吃东西好像三天没吃饭这样。
+句型 | 给（代替「被」） | 给(?:人|人家)(?:骗|打|骂|笑|讲到|抓|捉|偷|吃掉|害|坑|撞) | 「给人骗」就是「被人骗」 | passive marker | 被 | Cantonese, Hokkien | daily | all | 他给人骗了两千块。
+句型 | 讲真的 | 讲真的|讲真(?=[，, ]|$) | 我说认真的 | seriously, honestly | 说真的 | Cantonese | daily | all | 讲真的，这个价钱不贵。
+句型 | 老实讲 | 老实讲 | 说实话 | to be honest | 说实话 | South | daily | all | 老实讲，我也不懂。
+句型 | 不是讲 | (?<![而并])不是讲(?!究)|不是有讲 | 「不是说……吗」 | didn't you say | 不是说 | South | daily | all | 你不是讲六点到？
+句型 | 讲到 | 讲到(?!底) | 提起；讲得 | speaking of; the way you put it | 说到, 说得 | South | daily | all | 讲到吃，槟城人最会。
+句型 | 讲起来 | 讲起来 | 说起来，提到一件事 | speaking of it | 说起来 | Cantonese | daily | all | 讲起来，我也很久没有见到他了。
+句型 | 听讲 | 听讲(?!座|话|课|解) | 听说 | I heard | 听说 | Cantonese | daily | all | 听讲那边要起 mall。
+句型 | 看先 | (?<!未)看先(?!赞|暂|过|生)|看看先|看下先|想看先|试看先|想想先 | 先看一看再决定 | see first | 先看看 | Cantonese | daily | all | 不用急，看先。
+句型 | 试下 | 试下|试一下下 | 试一试 | give it a try | 试试 | Cantonese | daily | all | 你试下，不好吃不用给钱。
+句型 | 看下 | 看下(?![面去来个一方]) | 看一看 | take a look | 看看 | Cantonese | daily | all | 我看下几点。
+句型 | 一下下 | 一下下 | 很短的时间 | just a moment | 一会儿 | Hokkien | casual | all | 等我一下下。
+句型 | can 吗 / cannot | \bcan ?(?:吗|咩|啦|咯|的|meh|lah?|lor|not)\b?|\bcannot\b | 可以、不可以 | can or cannot | 行吗, 不行 | English | casual | all | 明天去 can 吗？
+语气词 | eh / 诶 | \be+h\b(?=[，,。！!？? \u4e00-\u9fff]|$) | 叫人、惊讶、或者放句尾 | hey; surprise | 哎 | South | casual | all | Eh，等我一下。
+语气词 | wor / 喎 | \bwo+r\b|喎 | 转述或者提醒，「是这样的哦」 | so it seems; reminder | 哦 | Cantonese | casual | central | 他讲不来了 wor。

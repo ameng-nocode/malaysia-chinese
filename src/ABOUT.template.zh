@@ -1,0 +1,56 @@
+# 这个词库怎样做出来的
+
+[回去看词库](README.md)
+
+AI 写的中文，不是中国腔就是台湾腔，大马人一听就知道。这个 project 用真实的证据来改，不靠感觉。有些字我们以为大马人不讲，例如「性价比」，数了才知道大约 10 个大马频道自己都有讲，所以 skill 不会讲你写错。
+
+## 里面有什么
+
+| 文件 | 是什么 |
+|:-|:-|
+| [`README.md`](README.md)、[`data/words.json`](data/words.json) | 最简单的版本：中国怎样讲，大马怎样讲 |
+| [`skill/malaysia-chinese/`](skill/malaysia-chinese/SKILL.md) | Skill 本身。给它 script，它改成大马华语，有 3 种程度 |
+| [`skill/malaysia-chinese/references/terms.md`](skill/malaysia-chinese/references/terms.md) | 完整词库，好读的版本，每个词都有出处 |
+| [`data/terms.json`](data/terms.json)、[`data/terms.csv`](data/terms.csv) | 同一份词库的 data 版本，CSV 可以用 Excel 或 Google Sheets 开 |
+| [`data/also.json`](data/also.json) | 同一个意思有几种讲法（yam cha、饮茶、喝茶），每种有几个频道在讲 |
+| [`data/habits.json`](data/habits.json) | 真人讲话的习惯：啦、咯、讲还是说、英文夹多少 |
+| [`unproven.md`](unproven.md) | 我们相信有人讲、但是还没有找到证据的词。欢迎帮忙 |
+
+## 数字
+
+{{NUMBERS_ZH}}
+
+## 一个词怎样才可以进来
+
+1. 用自己的 PC 听大马频道的公开影片（语音转文字），也看标题和公开留言。
+2. 用程式在这些真实的文字里找每一个词。只认大马的讲法，大陆的讲法不算。
+3. 至少在 **2 个不同的频道** 找到，才算「有证据」。找不到就放去 `unproven.md`。
+4. 差不多每个词都有影片 link，有几个没有放，因为那则留言的内容敏感。如果是听到的，link 会直接跳到那一秒。
+
+逐字稿和留言没有放进来，因为那是别人的东西。我们只放词、自己写的意思、自己写的例句，还有 link。
+
+## 测试
+
+25 篇中国味很重的 script：广告、客户通知、诈骗提醒、搞笑对话、新闻。一个新的 AI 只看 skill 来改，另一个 AI 打分，看事实有没有变、字是不是大马真的有人讲、读起来顺不顺。
+
+- 其中 15 篇，写 skill 的时候完全没有用过。第一次有 14 篇过。
+- 没过的是健身房广告，「办卡」「月卡」没有改到，也没有提醒。规则改了，再换一个 AI 重做，过了。
+- 另外 10 篇是边测边改规则用的，所以全过不算厉害。
+- **打分的是 AI，不是人。** 你读到怪的地方，欢迎讲。
+
+原稿在 [`tests/originals.md`](tests/originals.md)，改好的在 [`tests/rewrites.md`](tests/rewrites.md)，成绩在 [`tests/result.json`](tests/result.json)。
+
+## 老实讲，弱点在这里
+
+- 语音转文字遇到马来话、福建话、广东话常常听错。这些词很多是靠留言证明的，不是靠声音。词库里有写：「听」是讲话听到的，「题」是影片标题，「留」是公开留言。留言可以是任何国家的人写的，所以证据比较弱。
+- 2 个频道的门槛不高。看「频道」那个数字，越多就越普遍。
+- 很多词新加坡、香港、台湾、中国南方也有人讲。这个词库讲的是「大马人会这样讲」，不是「只有大马人这样讲」。
+- 地区（north、central、south、east）是我们自己判断的，没有量过。
+- 频道多数来自雪隆、槟城、柔佛。沙巴、砂拉越的比较少。
+- 粗话有标明 `rude`。骂种族的字，我们故意不收。
+
+## 想加词
+
+在 `src/` 里面的文件加一行就可以，格式在 [`src/README.md`](src/README.md)。每个词要有 2 个大马频道的证据，开 pull request 的时候附上影片 link。
+
+想自己从头跑一次，要有 Python 3.10 以上、`yt-dlp`、`ffmpeg`、`faster-whisper`。步骤在 [`AGENTS.md`](AGENTS.md)。

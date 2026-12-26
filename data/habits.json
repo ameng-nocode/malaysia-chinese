@@ -1,0 +1,224 @@
+{
+ "lines": 13036,
+ "chinese_characters": 160992,
+ "pairs": [
+  {
+   "malaysia": "讲",
+   "other": "说",
+   "a": 602,
+   "b": 423
+  },
+  {
+   "malaysia": "这样(+形容词)",
+   "other": "这么",
+   "a": 21,
+   "b": 82
+  },
+  {
+   "malaysia": "怎样",
+   "other": "怎么",
+   "a": 110,
+   "b": 95
+  },
+  {
+   "malaysia": "几时",
+   "other": "什么时候",
+   "a": 8,
+   "b": 8
+  },
+  {
+   "malaysia": "没有(+动作)",
+   "other": "没(+动作)",
+   "a": 108,
+   "b": 27
+  },
+  {
+   "malaysia": "不要",
+   "other": "别",
+   "a": 154,
+   "b": 7
+  },
+  {
+   "malaysia": "跟",
+   "other": "和",
+   "a": 467,
+   "b": 191
+  },
+  {
+   "malaysia": "礼拜",
+   "other": "星期/周",
+   "a": 14,
+   "b": 32
+  },
+  {
+   "malaysia": "蛮",
+   "other": "挺",
+   "a": 30,
+   "b": 7
+  },
+  {
+   "malaysia": "等下",
+   "other": "待会/一会",
+   "a": 54,
+   "b": 4
+  },
+  {
+   "malaysia": "刚刚",
+   "other": "刚才",
+   "a": 56,
+   "b": 51
+  },
+  {
+   "malaysia": "驾车",
+   "other": "开车",
+   "a": 8,
+   "b": 7
+  },
+  {
+   "malaysia": "塞车",
+   "other": "堵车",
+   "a": 5,
+   "b": 0
+  },
+  {
+   "malaysia": "冷气",
+   "other": "空调",
+   "a": 13,
+   "b": 0
+  },
+  {
+   "malaysia": "做工",
+   "other": "上班",
+   "a": 24,
+   "b": 19
+  },
+  {
+   "malaysia": "放工",
+   "other": "下班",
+   "a": 4,
+   "b": 5
+  },
+  {
+   "malaysia": "便宜",
+   "other": "实惠",
+   "a": 33,
+   "b": 0
+  },
+  {
+   "malaysia": "厉害",
+   "other": "牛",
+   "a": 39,
+   "b": 1
+  },
+  {
+   "malaysia": "打包",
+   "other": "外卖/外带",
+   "a": 2,
+   "b": 0
+  },
+  {
+   "malaysia": "电话",
+   "other": "手机",
+   "a": 15,
+   "b": 17
+  },
+  {
+   "malaysia": "老婆",
+   "other": "媳妇",
+   "a": 7,
+   "b": 0
+  },
+  {
+   "malaysia": "痛",
+   "other": "疼",
+   "a": 46,
+   "b": 5
+  },
+  {
+   "malaysia": "丢",
+   "other": "扔",
+   "a": 19,
+   "b": 2
+  },
+  {
+   "malaysia": "屋子",
+   "other": "房子",
+   "a": 5,
+   "b": 9
+  },
+  {
+   "malaysia": "华语",
+   "other": "普通话/中文",
+   "a": 2,
+   "b": 0
+  }
+ ],
+ "particles": [
+  {
+   "particle": "啦",
+   "end_of_phrase": 426,
+   "per_1000_characters": 2.65
+  },
+  {
+   "particle": "咯",
+   "end_of_phrase": 158,
+   "per_1000_characters": 0.98
+  },
+  {
+   "particle": "啊",
+   "end_of_phrase": 721,
+   "per_1000_characters": 4.48
+  },
+  {
+   "particle": "哦",
+   "end_of_phrase": 410,
+   "per_1000_characters": 2.55
+  },
+  {
+   "particle": "嘛",
+   "end_of_phrase": 147,
+   "per_1000_characters": 0.91
+  },
+  {
+   "particle": "咩",
+   "end_of_phrase": 22,
+   "per_1000_characters": 0.14
+  },
+  {
+   "particle": "呢",
+   "end_of_phrase": 291,
+   "per_1000_characters": 1.81
+  },
+  {
+   "particle": "吗",
+   "end_of_phrase": 372,
+   "per_1000_characters": 2.31
+  },
+  {
+   "particle": "吧",
+   "end_of_phrase": 106,
+   "per_1000_characters": 0.66
+  },
+  {
+   "particle": "叻|咧|leh",
+   "end_of_phrase": 47,
+   "per_1000_characters": 0.29
+  },
+  {
+   "particle": "吼|hor",
+   "end_of_phrase": 0,
+   "per_1000_characters": 0.0
+  },
+  {
+   "particle": "耶",
+   "end_of_phrase": 67,
+   "per_1000_characters": 0.42
+  },
+  {
+   "particle": "哈",
+   "end_of_phrase": 35,
+   "per_1000_characters": 0.22
+  }
+ ],
+ "english_words_per_1000_characters": 24.2
+}

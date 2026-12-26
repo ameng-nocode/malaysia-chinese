@@ -1,0 +1,143 @@
+常用讲法 | 你爽就好 | 你爽就好|你开心就好|随你啦 | 我不管了，你决定 | up to you | 你看着办 | Local | casual | all | 我讲完了，你爽就好。
+常用讲法 | where got（哪里有） | where ?got|哪里有(?:啦|这样|酱|得) | 否认，「才没有」 | no such thing | 才没有, 哪儿啊 | Local | casual | all | 哪里有这样便宜？
+常用讲法 | 顾 | (?<![照兼看不回])顾(?:孩子|小孩|店|摊|档|老人|baby|kids|孙|仔|家里|屋) | 照顾，看着 | look after | 看(孩子), 照看 | Hokkien | daily | all | 妈妈在家顾孩子。
+常用讲法 | 黑脸 | (?<![当唱脸])黑脸(?!的)|(?:又|就|给我)黑面 | 脸色很难看 | sulky face | 板着脸, 摆臭脸 | Cantonese, Hokkien | daily | all | 问一句就黑脸。
+常用讲法 | 吃风 | 吃风|\bmakan ?angin\b | 去旅行，兜风 | go on a trip | 旅游, 兜风 | Hokkien, Malay | old | all | 学校假期去云顶吃风。
+常用讲法 | 马劳 | 马劳|过新加坡做工|在新加坡做工 | 去新加坡工作的大马人 | Malaysians working in Singapore | 无 | Local | daily | south | 马劳凌晨四点就出门。
+常用讲法 | 年尾 / 年头 | 年尾|(?<![这个些])年头(?!好) | 年底、年初；月底、月初 | end or start of the year or month | 年底, 年初 | Cantonese | daily | all | 年尾机票很贵。
+常用讲法 | 考车牌 / 考到 | 考车牌|考到(?:车牌|驾照|lesen|执照|a|他|文凭)|\bp牌\b|\bl牌\b|考lesen | 考驾照 | take the driving test | 考驾照 | Cantonese | daily | all | 十七岁就可以考车牌。
+常用讲法 | 新年（春节） | 华人新年|农历新年|新年歌|新年饼|过年饼|\bcny\b | 春节，大马叫「新年」 | Chinese New Year | 春节 | Local | daily | all | 新年歌十二月就开始播。
+常用讲法 | 捞生 | 捞生|捞鱼生|\blou? ?sang\b|\byee ?sang\b|鱼生 | 新年大家站着捞鱼生，讲好话 | prosperity toss | 无 | Cantonese | daily | all | 公司开工要捞生。
+常用讲法 | 开年 / 开工饭 | 开年饭|开年菜|开工饭 | 开年饭：新年初二的第一餐；开工饭：新年后第一天开工一起吃的饭 | first meal of the new year | 无 | Cantonese | daily | central | 初二一早吃开年饭。
+常用讲法 | 年饼 | (?<!百)年饼(?!家|店)|黄梨挞|黄梨塔|\bkuih ?kapit\b | 新年饼干，黄梨挞最多人爱 | festive cookies | 年货点心 | Local | daily | all | 妈妈做的年饼最好吃，尤其是黄梨挞。
+常用讲法 | 打麻将 | 打麻将|\bmahjong\b|开枱|开台 | 新年一定有的活动 | play mahjong | 搓麻 | South | daily | all | 初一晚上开枱。
+常用讲法 | 游神 | 游神(?!秘|话|圣|奇|器|州) | 神明出巡 | temple procession | 神像巡游 | South | daily | south | 古庙游神那天整条街封路。
+常用讲法 | 新币换马币 | 对马币|换马币|兑马币 | 换钱，马劳最关心的 | exchange rate talk | 汇率 | Local | daily | south | 新币对马币又起了。
+常用讲法 | 讲华语 | 讲华语|讲福建|讲广东|讲英文|讲马来|讲中文 | 说某种语言用「讲」 | speak (a language) | 说普通话 | South | daily | all | 他跟顾客讲华语。
+常用讲法 | 大声小声 | 大声小声|大小声 | 大声骂人 | shout at someone | 嚷嚷 | Hokkien | casual | all | 有话好好讲，不要大声小声。
+常用讲法 | 一样一样 | 一样一样(?!坎|来|去|做|地)|\bsame ?same\b | 没有分别 | the same | 一样 | Local | casual | all | 两间都一样啦。
+常用讲法 | 不要紧 | 不要紧 | 没关系 | never mind | 没事 | South | daily | all | 不要紧，下次再来。
+常用讲法 | 讲粗话 / 骂粗口 | 骂粗|讲粗|爆粗|飙粗 | 说脏话 | swear | 说脏话 | Cantonese | casual | all | 塞车塞到想骂粗口。
+常用讲法 | 收掉 | (?<!被)收掉(?:店|档|了|不做)|店收掉|做到收掉 | 店关门不做了；「掉」放在动作后面 | close down; 掉 after verbs | 关门, 倒闭 | Local | daily | all | 那间老店收掉了。
+常用讲法 | 起（盖、涨） | 起(?:屋|楼|高楼|新屋|mall|condo|组屋|酒店|学校)|起了(?:一|两|几|很多|高) | 盖房子叫「起」 | build | 盖 | Cantonese | daily | all | 前面空地要起 mall。
+常用讲法 | 跌 | 跌(?:了|到)(?:钱|手机|电话|锁|东西)|跌钱 | 掉东西；摔倒 | drop, lose; fall | 掉, 摔 | Cantonese | daily | all | 我跌了钱包。
+常用讲法 | 捉 | (?<!捕)捉(?:到|我|他|人|鱼|蛇|住|鬼|小偷) | 抓 | catch | 抓 | Cantonese | daily | all | 警察捉到那个老千。
+常用讲法 | 讲话 | 讲话(?!稿) | 说话 | talk | 说话 | South | daily | all | 他讲话很快。
+常用讲法 | 讲古 | 讲古(?!田|代|人|典|晋|城|时) | 说故事 | tell stories | 讲故事 | Hokkien | casual | all | 阿公最会讲古。
+常用讲法 | 骗吃 | 骗吃|骗食|骗饮 | 靠骗过日子 | con one's way through | 混饭吃 | Hokkien | casual | all | 这种课程是骗钱的。
+常用讲法 | 华人 | 华人(?!民共) | 有华人血统的马来西亚人 | ethnic Chinese in Malaysia | 海外华人, 马来西亚华人 | Local | daily | all | 大马华人过年很热闹。
+常用讲法 | 新币 | 新币|\bsgd\b|坡币 | 新加坡的钱 | Singapore dollar | 新加坡元 | Local | daily | all | 他领新币，花马币。
+常用讲法 | biàng（躲） | \bbi?ang\b(?=起|到|在|去|哪)|\bbing\b(?=起来|到|在|去)|病起来|病到哪|病去哪|病在哪 | 躲起来、收起来，音像「病」 | hide | 躲, 藏 | Cantonese | casual | all | 你把我的笔 biàng 到哪里去了？
+常用讲法 | 老牙（lao ya） | 老牙|老丫|\blao? ?yah?\b|\blaoyah\b | 质量很差的东西 | poor quality | 山寨, 质量差 | Hokkien | casual | all | 用两天就坏，很老牙。
+吃喝 | 水草（吸管） | 水草(?!缸|鱼) | 喝饮料用的吸管 | drinking straw | 吸管 | Cantonese | daily | all | 老板，拿一支水草。
+吃喝 | 豆水 | 豆水|豆腐水|豆浆水|豆花水 | 豆浆 | soy milk | 豆浆 | Local | daily | all | 夜市的豆水很香。
+吃喝 | 豆腐花 | 豆腐花|豆花(?!水) | 甜的，不是咸的豆腐脑 | sweet tofu pudding | 豆腐脑 | Cantonese | daily | all | 怡保豆腐花很滑。
+吃喝 | 水樽 | 水樽 | 装水的瓶子 | water bottle | 水杯, 水壶 | Cantonese | daily | all | 孩子忘记带水樽。
+政府社会 | 马打寮 | 马打寮|马打楼|\bbalai ?polis\b | 警察局 | police station | 派出所 | Malay | old | north, south | 掉了 IC 要去马打寮报案。
+常用讲法 | 跳飞机 | 跳飞机|跳机 | 去外国没有准证偷偷打工 | work overseas without a permit | 打黑工 | Local | casual | all | 以前很多人去英国跳飞机。
+常用讲法 | 香蕉人 | 香蕉人 | 不会讲华语的华人 | Chinese who cannot speak Chinese | ABC | Local | casual | all | 他是香蕉人，只会讲英文。
+常用讲法 | goyang kaki | goyang ?kaki|摇脚 | 什么都不用做，很轻松 | relax, do nothing | 躺平 | Malay | casual | all | 退休就 goyang kaki。
+常用讲法 | 康头 | 康头 | 花样；赚钱的门路 | trick; money-making lead | 花样, 门路 | Hokkien | casual | all | 他很多康头。
+常用讲法 | 三八 | 三八(?!节|妇|线|大盖|度) | 讲人八婆、疯疯癫癫 | silly, gossipy | 二百五 | Hokkien | rude | all | 他很三八，什么都敢讲。
+常用讲法 | touch wood | \btouch ?wood\b | 讲了不吉利的话，要求平安 | touch wood | 呸呸呸 | English | casual | all | Touch wood，不要乱讲。
+常用讲法 | terbalik | \bterbalik\b|哆巴哩|得巴里 | 颠倒、放反了 | upside down, the wrong way | 反了, 颠倒 | Malay | casual | all | 你的衣服 terbalik 了。
+福建借词 | abuden | \babu ?d[aei]+n\b | 不然咧，不是这样还能怎样 | what else would it be | 不然呢 | Hokkien, English | casual | all | Abuden，当然是真的。
+福建借词 | pekcek | \bpe[kh]+ ?ch?[ei]+k\b | 很烦、火大 | frustrated | 烦死了, 窝火 | Hokkien | casual | all | 塞两个小时，很 pekcek。
+福建借词 | wa piang | \bwa?h? ?p[il]+[ae]+n?g?\b | 哇，太夸张了（新加坡人比较多） | wow, oh no | 我去 | Hokkien | casual | south | Wa piang，这样贵。
+马来借词 | diam | \bdiam\b|\bdiam ?diam\b | 安静，不要讲话 | be quiet | 闭嘴, 安静 | Malay | casual | all | Diam 啦，在看戏。
+马来借词 | geram | \bgeram\b | 很气，又拿他没办法 | annoyed, itching to hit | 牙痒痒 | Malay | casual | all | 看到就 geram。
+马来借词 | jaga | \bjaga\b | 看门的保安；看着 | guard; look after | 保安, 门卫 | Malay | casual | all | 门口有 jaga 不用怕。
+马来借词 | tu dia | \btu ?dia\b | 来了来了；你看，厉害吧 | there it is | 来了 | Malay | casual | north | Tu dia，讲人人到。
+马来借词 | lelong | \blelong\b | 大减价；拍卖 | big sale; auction | 甩卖, 拍卖 | Malay | casual | all | 夜市收档前大 lelong。
+英文夹杂 | claim | \bclaim(?:ing|ed)?\b | 报销、领回 | claim money back | 报销, 理赔 | English | daily | all | 油钱可以跟公司 claim。
+英文夹杂 | delay | \bdelay(?:ed)?\b | 迟了、延后 | delay | 延误, 延期 | English | daily | all | 飞机又 delay。
+英文夹杂 | unit | \bunits?\b | 房子或东西的单位 | unit | 套, 台 | English | daily | all | 这个 condo 剩三个 unit。
+英文夹杂 | feedback | \bfeedback\b | 意见 | feedback | 反馈 | English | office | all | 客户的 feedback 不错。
+英文夹杂 | spec | \bspecs?\b | 规格 | specs | 配置, 参数 | English | casual | all | 这架的 spec 比较高。
+广东借词 | 好彩 | 好彩 | 幸好 | luckily | 幸亏, 还好 | Cantonese | casual | all | 好彩有带雨伞。
+钱 | 价钱 | 价钱 | 价格 | price | 价格 | South | daily | all | 价钱先讲好。
+常用讲法 | 提早 | 提早 | 比原来的时间早 | earlier than planned | 提前 | South | daily | all | 过年要提早买票。
+常用讲法 | 水准 | 水准 | 好不好的程度 | standard, level | 水平 | South | daily | all | 这间茶室的水准没有掉。
+常用讲法 | 品质 | 品质 | 质量 | quality | 质量 | South | daily | all | 贵一点，但是品质好。
+常用讲法 | 透过 | 透过 | 用某个方法、经过某个人 | through, by means of | 通过 | South | formal | all | 可以透过网站报名。
+常用讲法 | 丢脸 | 丢脸 | 没面子 | lose face | 丢人 | South | casual | all | 跌倒在巴刹很丢脸。
+政府社会 | 课题 | 课题 | 大家在谈的事，常常是新闻 | issue, topic in the news | 话题, 议题 | Local | formal | all | 水灾的课题每年都讲。
+生活 | 住家 | 住家(?!人|的?人) | 自己家里的；家常的 | home, home-style | 家里, 家常 | Cantonese | daily | all | 她卖的是住家饭。
+常用讲法 | 突然间 | 突然间 | 突然 | suddenly | 突然 | South | casual | all | 突然间下大雨。
+句型 | 敢敢 + 动作 | 敢敢(?=来|去|做|讲|买|试|吃|冲|拍|跟|给|拿|开|问|挑|放|驾|玩) | 不用怕，放胆去做 | go ahead boldly | 大胆…… | Local | casual | all | 有问题敢敢问。
+句型 | 硬硬 + 动作 | 硬硬(?=要|来|去|吃|讲|做|塞|冲|买|给|拍|叫|拉|撑) | 硬要，勉强做 | insist, force it | 硬要……, 硬着头皮 | Local | casual | all | 吃不下还硬硬要吃完。
+句型 | 顺顺 | (?<!顺)顺顺(?!利|顺|当|着|溜) | 很顺利，没有卡住 | smoothly | 顺顺利利 | Local | casual | all | 希望新年顺顺。
+句型 | 单单 | (?<!简)单单(?!元|位) | 只是这一样，就…… | just this alone | 光是 | South | casual | all | 单单 parking 就二十块。
+生活 | 荷包 | 荷包(?!蛋) | 装钱的包；自己的钱 | wallet; one's money | 钱包 | South | daily | all | 出门忘记带荷包。
+常用讲法 | 排长龙 | 排长龙|大排长龙|排长长 | 很多人排队 | a long queue | 排长队 | South | daily | all | 那档云吞面天天排长龙。
+常用讲法 | 资讯 | 资讯 | 消息、资料 | information | 信息 | South | formal | all | 更多资讯在下面。
+常用讲法 | 推介 | 推介 | 正式推出；介绍好东西 | launch; recommend | 发布, 推荐 | Local | formal | all | 新车今天推介。
+政府社会 | 淹水 | 淹水|水淹 | 下大雨水进屋子 | flooding | 内涝, 被淹 | South | daily | all | 一下大雨那条路就淹水。
+政府社会 | 州选 | 州选|州选举 | 每一州自己的选举 | state election | 无 | Local | formal | all | 今年有三个州要州选。
+政府社会 | 国家元首 | (?:国家|最高)元首|元首(?=谕|陛下|御准|今|宣|受|接|说|是给) | 马来西亚的国王 | the King | 国王 | Local | formal | all | 国家元首祝贺全民新年快乐。
+政府社会 | 火箭（行动党） | 火箭(?!发|军|弹|升)|行动党|\bdap\b | 民主行动党，标志是火箭 | DAP, a political party | 无 | Local | casual | all | 这区是火箭的票仓。
+政府社会 | 巫统 | 巫统|\bumno\b | 一个马来人为主的政党 | UMNO, a political party | 无 | Local | formal | all | 巫统今天开大会。
+政府社会 | 财政预算案 | 财政预算案?|预算案 | 政府一年的用钱计划 | national budget | 财政预算 | Local | formal | all | 财政预算案下个星期公布。
+吃喝 | 鸡饭 | 鸡饭(?!盒) | 白斩鸡或烧鸡配油饭 | chicken rice | 海南鸡饭 | Local | daily | all | 午餐吃鸡饭加一粒蛋。
+吃喝 | 饼家 | 饼家|饼店 | 卖传统饼或面包的店 | bakery | 糕点店, 面包房 | Cantonese | daily | all | 怡保有很多老饼家。
+地方 | 云顶 | 云顶|\bgenting\b | 云顶高原，有赌场和乐园 | Genting Highlands | 无（地名） | Local | daily | central | 周末上云顶吹风。
+地方 | 金马伦 | 金马伦|\bcameron(?: highlands?)?\b | 种茶和菜的高原 | Cameron Highlands | 卡梅伦高原 | Local | daily | all | 去金马伦记得带外套。
+地方 | 雪州 / 森州 | 雪州|森州|雪隆|雪兰莪|森美兰 | 雪兰莪州、森美兰州的简称 | Selangor, Negeri Sembilan | 雪兰莪, 森美兰 | Local | daily | central | 雪州今天制水。
+英文夹杂 | mini mart | \bmini ?mart\b | 小超市 | small supermarket | 便利店, 小卖部 | English | daily | all | 楼下有 mini mart。
+英文夹杂 | event | \bevents?\b | 活动 | event | 活动 | English | office | all | 拜六有 event。
+英文夹杂 | EV | \bevs?\b | 电动车 | electric car | 新能源车, 电车 | English | daily | all | EV 去哪里充电？
+常用讲法 | 老水 | 老水(?!管|库|手) | 样子看起来比真的年纪老 | looks older than one's age | 显老 | Cantonese | casual | all | 这件衣服穿起来很老水。
+句型 | 等下先 | 等下先|等一下先|慢点先 | 先等一等，不要急 | wait a moment first | 先等一下 | Cantonese | casual | all | 等下先，我还没有好。
+福建借词 | hailat | \bhai ?lat\b | 惨了，很严重 | terrible, in trouble | 惨了, 坏了 | Hokkien | casual | all | 迟到又忘记带钱，hailat。
+句型 | 过后 | (?<![通经越穿路跳超])过后(?!来) | 之后，然后 | after that, then | 之后, 然后 | South | daily | all | 吃完过后去看戏。
+句型 | 一路来 | 一路来(?!到|的路|回|去|都是坐) | 从以前到现在都是 | all along | 一直以来 | Local | daily | all | 他一路来都很准时。
+句型 | 照 + 动作 | (?<![按参依拍护])照(?:讲|吃|买|去|拿|还|卖|用|开)(?!到|顾|片|相|始) | 不管怎样还是一样做 | still do it anyway | 照样……, 还是…… | Cantonese | casual | all | 很贵他也照买。
+句型 | 多一次 | (?:再|去|做|试|看|讲|来|问|拿|听|吃)(?:去|来|看|过|了)?多一次 | 再一次（「多」放后面） | one more time | 再……一次 | Cantonese | casual | all | 你讲多一次。
+常用讲法 | 分别（区别） | (?:有|没有|没|什么|大|的)分别(?!是|为|在|有|被|由|来|去|从|讲|说|拿|用|于) | 不一样的地方 | difference | 区别, 差别 | Cantonese | daily | all | 这两个有什么分别？
+常用讲法 | 讲法 | 讲法 | 讲的方式、一个人的解释 | way of saying; explanation | 说法 | South | daily | all | 每个人的讲法都不同。
+钱 | 还（付钱） | 还 ?(?:summon|saman|road ?tax|license|bill|水电|电费|水费|罚单)|还你的(?:license|root|road) | 付钱，不一定是欠债 | pay | 付, 交 | Local | daily | all | 去柜台还钱，拿收据。
+交通 | 唱机 | (?<!古老)唱机(?!票|词) | 车上听歌、看屏幕的那台机 | car stereo, head unit | 车机, 音响 | Local | daily | all | 换一个唱机要多少钱？
+吃喝 | 杂菜 | 杂菜 | 很多种菜煮在一起；也讲杂菜饭 | mixed vegetables | 什锦菜 | Cantonese | daily | all | 加一样杂菜就够了。
+生活 | 起身（起床） | (?:早上|几点|[0-9一二三四五六七八九十]点|早|还没|还没有|没有|睡到.{0,4})起身 | 早上醒来下床 | get up | 起床 | Cantonese | daily | all | 他睡到中午才起身。
+句型 | 一次过 | 一次过(?!去|了|来|年|关) | 一次全部做完 | all in one go | 一次性, 一口气 | Cantonese | daily | all | 一次过还完比较省。
+句型 | 动作 + 回 | (?:用|换|穿|驾|搬|戴|做|讲|放|开|装|选|买)回(?=[^来去到家国馆乡答报头复音应忆合想路马香台收归暖，。！？ 事信扣购厂本访班自]) | 变成跟以前一样，再用原本那个 | back to the one before | 还是……, 又……回去 | Cantonese | casual | all | 新的不好用，我用回旧的。
+常用讲法 | 不见掉 | 不见掉 | 弄丢了，突然没有了 | gone, lost | 不见了, 丢了 | Local | casual | all | 我的锁匙不见掉了。
+句型 | 形容词 + 过 | (?:便宜|好吃|好看|好喝|厉害|重要|贵|惨|少|大)过(?![年去来了的程敏度于分头关圣节期后时往境场奖渡错]) | 比……更（便宜、大） | more ... than | 比……更便宜 | Cantonese | casual | all | 网上买便宜过店里。
+生活 | 一间家 | (?:这|那|一|几|两|每|整)间家(?![具电居里庭乡长人]) | 一个家、一套房子 | a house, a home | 一套房, 一个家 | Local | casual | all | 我们存了五年钱才买到这间家。
+政府社会 | 充公 | 充公 | 当局或老师把东西拿走，不还你 | to confiscate | 没收 | Cantonese | daily | all | 上课玩手机会被老师充公。
+政府社会 | 投报 | 投报 | 向当局投诉或报告 | to lodge a report or complaint | 举报, 投诉 | Local | news | all | 居民向市政厅投报路灯坏了。
+政府社会 | 受委 | 受委 | 被委任做某个职位 | to be appointed | 被任命 | Local | news | all | 他受委为新的校长。
+政府社会 | 谕令 | 谕令 | 国家元首或苏丹的命令 | royal decree | 无（中国没有君主） | Local | news | all | 全体官员遵守元首的谕令。
+政府社会 | 延扣 | 延扣 | 法庭准许警方把人多关几天来查案 | remand | 刑事拘留 | Local | news | all | 警方申请延扣他三天。
+政府社会 | 面控 | 面控 | 上法庭听控状 | to be charged in court | 被起诉出庭 | Local | news | all | 他明天在推事庭面控。
+政府社会 | 行政议员 | 行政议员 | 州政府里管一个部门的议员 | state executive councillor (Exco) | 省厅长 | Local | news | all | 行政议员来看新的巴刹。
+政府社会 | 高庭 | 高庭 | 高等法庭 | High Court | 高级法院 | Local | news | all | 案件移交高庭处理。
+政府社会 | 起获 | 起获 | 警方或当局搜到东西 | to seize, to find in a raid | 查获 | Local | news | all | 官员在仓库起获一批假货。
+政府社会 | 乐龄 | 乐龄 | 年纪大的人，60 岁以上 | senior citizen | 老年人 | Singapore | daily | all | 乐龄人士买票有折扣。
+钱 | 发展商 | 发展商 | 建房子来卖的公司 | property developer | 开发商 | Hong Kong | daily | all | 这个 taman 的发展商很有名。
+生活 | 组屋 / 廉价屋 | 组屋|廉价屋|人民组屋 | 政府建的便宜高楼房子 | low-cost flat | 经济适用房, 保障房 | Local | daily | all | 他小时候住组屋。
+生活 | 主人房 | 主人房 | 屋子里最大的那间房间 | master bedroom | 主卧 | Hong Kong | daily | all | 主人房有自己的厕所。
+生活 | 独立式洋房 / 半独立 | 独立式洋房|半独立(?!国)|\bbungalow\b|\bsemi-?d\b | 单独一间，或两间连在一起的有地屋子 | bungalow, semi-D | 独栋别墅, 联排别墅 | Local | daily | all | 他从排屋搬去半独立。
+政府社会 | B40 / M40 / T20 | \bb40\b|\bm40\b|\bt20\b | 政府照收入分的三种家庭：低、中、高 | income groups | 低收入、中等收入、高收入家庭 | Local | daily | all | B40 家庭可以申请援助金。
+常用讲法 | 打工族 | 打工族 | 领薪水的人 | salaried worker | 上班族, 打工人 | Taiwan | casual | all | 打工族每年要记得报税。
+生活 | 脚软 / 脚酸 | (?<![鸡鸭车手])脚(?:软|酸(?!辣|柑)|麻|痛) | 腿没有力、腿酸；大马人把整条腿也叫脚 | weak or sore legs | 腿软, 腿酸 | Cantonese | casual | all | 站了一整天，脚很酸。
+常用讲法 | 当时候 | 当时候 | 那个时候 | at that time | 当时, 那时候 | Local | casual | all | 当时候一碗面才两块钱。
+句型 | 形容词 + 一下的 | (?:蛮|很|有点|挺|好|真的)(?:美|美观|严重|远|重要|贵|大|高|多|难|累|痛|辣|好吃|漂亮|厉害|复杂|特别|夸张|重|快|久)的?一下 | 有一点……、还蛮……的 | rather, quite | 挺……的 | Local | casual | all | 这个问题是蛮严重一下的。
+句型 | 没有得 + 动作 | 没有得(?=[选洗挑比控充吃玩换退买卖谈做看拿放睡住]) | 没有机会、没有办法做 | no way to, no chance to | 没得选, 不能选 | Cantonese | casual | all | 这种衣服没有得退的。
+句型 | 大间 / 小间（大小 + 量词） | (?:很|蛮|好|这么|这样|比较|小|大)(?:大|小)(?:间|粒|只|份|碗|包|架|盘)(?:的|，|。|啊|哦|咯| ) | 大小直接放在量词前面：很大间、小小间 | big or small + measure word | 很大的一间, 小小的 | Cantonese, Hokkien | casual | all | 他们的店很大间，不怕没有位。
+常用讲法 | 假假 | (?<!真)假假 | 假装 | to pretend | 假装, 装作 | Hokkien | casual | all | 他假假看不到我。
+政府社会 | 考试局 | 考试局 | 教育部里负责出考题的部门 | Examinations Syndicate | 教育考试院 | Local | news | all | 考试局公布新的考试日期。
+句型 | 几 + 形容词（问程度） | (?<![好没就一有怎十])几(?:大|高|重|远|美|贵|难|厉害|好吃|辣|久)(?=[？了啊呢， 。]|$) | 多大、多高、多久 | how big, how high, how long | 多大, 多高 | Cantonese | casual | all | 你等了几久？
+句型 | 先……先 | 先[^，。？！ ]{1,6}先(?=[，。？！啦咯 ]|$) | 前面和后面都放「先」 | first (said twice) | 先……再说 | Cantonese | casual | all | 我们先回家先。
+句型 | 动作 + 去 | (?:转|放|改|丢|换)去(?=[右左我你他她那这前后上下里外雪楼用韩新另别给]) | 去到某个地方或变成某样东西 | move or change to | 放到, 转到, 换成 | Cantonese | casual | all | 面包放去雪柜，不会发霉。
+句型 | 百多 / 千多（前面没有「一」） | (?<![0-9一二三四五六七八九两几近])[百千]多(?:块|万|千|个) | 一百多、一千多，不讲「一」 | a hundred plus, a thousand plus | 一百多, 一千多 | Cantonese | casual | all | 修一次要百多块。
+生活 | 边边 | 边边(?!角) | 最旁边的地方 | the edge, the side | 边上, 边缘 | Cantonese, Hokkien | casual | all | 车放边边就可以了。
+句型 | 动作 + 到完 | (?:做|换|吃|看|用|讲|读|玩|听)到完(?!整|美|全|成) | 从头到尾做完，一点不剩 | all the way to the end | ……完, 全部……完 | Local | casual | all | 这个影片要看到完。
+交通 | 煞车 | 煞车 | 让车停下来的东西或动作 | brake | 刹车 | Taiwan | daily | all | 下雨天煞车要早一点。
+英文夹杂 | PM（私下发讯息） | (?:来|去|请|我|直接|可以|自己|欢迎) ?pm(?![a-z0-9])|\bpm ?(?:我|你|他|她|给)(?!们) | 私下发讯息给一个人 | to send a private message | 私信 | English | casual | all | 要价钱的 PM 我。
+地方 | 方尺 | (?<!公)方尺|\bsq ?ft|(?:900|1000|1200)尺 | 算屋子多大，大马用平方尺 | square feet, the unit for house size | 平米, 平方米 | Local | daily | all | 这间 condo 有 900 方尺。
+生活 | 家私 | (?<![大买])家私(?!人|底|下) | 屋子里的桌椅、橱、床 | furniture | 家具 | Cantonese | daily | all | 新屋还没有买家私。
+生活 | 人龙 | 人龙(?!虎) | 很多人排成的长队 | a long queue of people | 长队, 排长队 | Cantonese | daily | all | 那间店门口整天有人龙。
+政府社会 | 环境局 | 环境局(?!长?部) | 管空气、河水和污染的政府部门 | Department of Environment (DOE) | 生态环境局 | Local | formal | all | 有人乱丢毒水，可以投报环境局。
+政府社会 | 宪报 | 宪报 | 政府正式公布法令的公报 | the government gazette | 政府公报 | Local | formal | all | 新法令要刊登宪报才生效。
+政府社会 | mata（警察） | \bmata\b(?! ?(?:kucing|air|wang)) | 警察 | police | 警察 | Malay | casual | all | 前面有 mata，慢一点。

@@ -1,0 +1,17 @@
+raw/
+*.m4a
+*.webm
+*.wav
+__pycache__/
+# private work notes
+GOAL.md
+PROGRESS.md
+MORNING.md
+COSTS.md
+tests/review.md
+tests/round*-rewrites.md
+tests/check-*.md
+tests/rewrites-c.md
+tests/result-c.json
+tests/result-first-try.json
+page/
