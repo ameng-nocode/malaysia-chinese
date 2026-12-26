@@ -46,7 +46,7 @@ def markdown(R):
     cell=lambda s:s.replace("|","/")
     O=["　".join(f"[{n}](#{n.replace('、','')})" for n in ORDER),""]
     for n in ORDER:
-        L=sorted(g[n],key=lambda o:o["china"]==NONE); ex=sum("example" in o for o in L)>len(L)/2   # the most common first, the words China does not have last
+        L=sorted(g[n],key=lambda o:o["china"]==NONE or o["china"].startswith("一样叫")); ex=sum("example" in o for o in L)>len(L)/2   # the most common first, the words China does not have last
         O+=[f"### {n}","","| 中国 | 大马 | 例子 |" if ex else "| 中国 | 大马 |","|:-|:-|:-|" if ex else "|:-|:-|"]
         O+=[f"| {cell(o['china'])} | {cell(' / '.join(o['malaysia']))} |"+(f" {cell(o.get('example',''))} |" if ex else "") for o in L]+[""]
     return "\n".join(O).rstrip()

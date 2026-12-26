@@ -8,7 +8,7 @@ Read `skill/malaysia-chinese/SKILL.md` and follow it. You need nothing else. Loo
 
 ## If the user wants to install the skill
 
-Copy the folder `skill/malaysia-chinese` to `~/.claude/skills/malaysia-chinese` (works in every project), or to `.claude/skills/malaysia-chinese` in one project. If a folder with that name is already there, ask before you replace it. No keys, no packages, nothing to run. Then tell the user: open a new session, paste a script, say 「改成大马华语」.
+Clone this project into a temporary folder. Copy its folder `skill/malaysia-chinese`, with `references/` inside, to `~/.claude/skills/malaysia-chinese` (works in every project), or to `.claude/skills/malaysia-chinese` in one project. If a folder with that name is already there, ask before you replace it. No keys, no packages, nothing to run. Then tell the user: open a new session, paste a script, say 「改成大马华语」.
 
 ## If the user wants to add words
 

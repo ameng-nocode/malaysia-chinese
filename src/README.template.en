@@ -38,7 +38,7 @@ AI writes Chinese like mainland China or Taiwan. A Malaysian hears it in one sec
 Set up this skill for me: https://github.com/ameng-nocode/malaysia-chinese
 ```
 
-By hand: copy the folder `skill/malaysia-chinese` into `.claude/skills/` in your project (or `~/.claude/skills/` for all projects). Then say: "改成大马华语" or "make this script sound Malaysian".
+By hand: download this project, then copy the folder `skill/malaysia-chinese` into `.claude/skills/` in your project (or `~/.claude/skills/` for all projects). Then say: "改成大马华语" or "make this script sound Malaysian".
 
 **ChatGPT, Gemini or any other AI:** open [`SKILL.md`](skill/malaysia-chinese/SKILL.md), copy everything into the chat or the custom instructions, then paste your script. For more words, add `references/terms.md` as a file.
 

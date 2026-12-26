@@ -14,7 +14,9 @@
 帮我装这个 skill：https://github.com/ameng-nocode/malaysia-chinese
 ```
 
-装好了，贴你的 script，讲「改成大马华语」就可以。
+装好了，开一个新的对话，贴你的 script，讲「改成大马华语」就可以。
+
+想自己装：下载这个 project，把 `skill/malaysia-chinese` 整个 folder 放进 `~/.claude/skills/`。步骤在 [AGENTS.md](AGENTS.md)。
 
 **ChatGPT、Gemini、其他 AI：** 打开 [SKILL.md](skill/malaysia-chinese/SKILL.md)，全部 copy 进去，再贴你的 script。
 
@@ -217,7 +219,6 @@
 
 | 中国 | 大马 |
 |:-|:-|
-| 一样叫肉骨茶 | 肉骨茶 |
 | 河粉 | 粿条 |
 | 好吃的 | 好料 |
 | 盒饭、快餐 | 杂饭 / 经济饭 / 菜饭 / 杂菜饭 |
@@ -236,7 +237,6 @@
 | 印度飞饼 | roti canai / 印度煎饼 / 煎饼 / roti |
 | 肠粉 | 猪肠粉 |
 | 什锦菜 | 杂菜 |
-| 一样叫美禄 | 美禄 |
 | 榴莲 | 榴梿 |
 | 聚聚 | yam cha / 饮茶 / 喝茶 |
 | 原味、空的 | kosong |
@@ -263,11 +263,13 @@
 | 虾酱 | 峇拉煎 |
 | 甜品 | 糖水 / 甜点 |
 | 串串香 | 碌碌 |
+| 一样叫肉骨茶 | 肉骨茶 |
 | 中国没有 | 椰浆饭 / nasi lemak |
 | 中国没有 | 猫山王 / musang king |
 | 中国没有 | 叻沙 / laksa |
 | 中国没有 | 福建面 |
 | 中国没有 | 娘惹 |
+| 一样叫美禄 | 美禄 |
 | 中国没有 | 煎蕊 / cendol |
 | 中国没有 | 白咖啡 |
 | 中国没有 | 曼煎糕 |

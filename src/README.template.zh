@@ -14,7 +14,9 @@
 帮我装这个 skill：https://github.com/ameng-nocode/malaysia-chinese
 ```
 
-装好了，贴你的 script，讲「改成大马华语」就可以。
+装好了，开一个新的对话，贴你的 script，讲「改成大马华语」就可以。
+
+想自己装：下载这个 project，把 `skill/malaysia-chinese` 整个 folder 放进 `~/.claude/skills/`。步骤在 [AGENTS.md](AGENTS.md)。
 
 **ChatGPT、Gemini、其他 AI：** 打开 [SKILL.md](skill/malaysia-chinese/SKILL.md)，全部 copy 进去，再贴你的 script。
 
